@@ -6,7 +6,8 @@
 //
 // Response shape — see ScrapeResult below. Image URLs returned here are
 // raw TikTok CDN URLs; the client should fetch them through
-// /api/proxy-tiktok-image to avoid hotlink protection.
+// /api/proxy-image (which sends TikTok's expected headers) to avoid
+// hotlink protection.
 
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 

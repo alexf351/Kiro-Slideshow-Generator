@@ -4,8 +4,12 @@
 // non-CORS host (Pinterest, most CDNs, scraped image sources). The
 // React side calls this endpoint on URL paste, gets the bytes back
 // with permissive CORS headers, stores the blob in the media bank,
-// and uses it as a data URL during render. Same trick as the
-// /api/proxy-tiktok-image function, just with an open URL space.
+// and uses it as a data URL during render.
+//
+// It also serves the old /api/proxy-tiktok-image URL (a vercel.json rewrite):
+// TikTok CDN hosts get a mobile UA + tiktok.com Referer, which their CDN
+// expects. That used to be its own function; folding it in here keeps the
+// deployment under the Hobby plan's 12-function cap.
 //
 // Abuse mitigations (this is a personal tool, not a public proxy):
 // - http/https only
@@ -26,6 +30,36 @@ const BLOCKED_HOSTNAMES = new Set([
   'metadata.google.internal',
 ]);
 
+const TIKTOK_CDN_PATTERNS: RegExp[] = [
+  /\.tiktokcdn\.com$/i,
+  /\.tiktokcdn-us\.com$/i,
+  /\.tiktokcdn-eu\.com$/i,
+  /\.tiktokv\.com$/i,
+  /\.bytedanceapi\.com$/i,
+  /\.ibyteimg\.com$/i,
+  /\.byteimg\.com$/i,
+  /\.muscdn\.com$/i,
+];
+
+function isTikTokCdn(hostname: string): boolean {
+  return TIKTOK_CDN_PATTERNS.some((re) => re.test(hostname));
+}
+
+const DESKTOP_HEADERS: Record<string, string> = {
+  'User-Agent':
+    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 ' +
+    '(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+  'Accept': 'image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8',
+};
+
+const TIKTOK_HEADERS: Record<string, string> = {
+  'User-Agent':
+    'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 ' +
+    '(KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1',
+  'Referer': 'https://www.tiktok.com/',
+  'Accept': 'image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8',
+};
+
 function isBlockedHost(hostname: string): boolean {
   const h = hostname.toLowerCase();
   if (BLOCKED_HOSTNAMES.has(h)) return true;
@@ -42,7 +76,7 @@ function isBlockedHost(hostname: string): boolean {
 // Fetch the upstream image, retrying transient failures. A fresh timeout is
 // used per attempt; network blips and upstream 5xx are retried, but an
 // AbortError (our own timeout) is surfaced immediately (no point waiting again).
-async function fetchUpstreamWithRetry(target: string): Promise<Response> {
+async function fetchUpstreamWithRetry(target: string, headers: Record<string, string>): Promise<Response> {
   const maxAttempts = 3;
   let lastErr: Error | null = null;
   for (let a = 0; a < maxAttempts; a++) {
@@ -50,12 +84,7 @@ async function fetchUpstreamWithRetry(target: string): Promise<Response> {
     const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
     try {
       const upstream = await fetch(target, {
-        headers: {
-          'User-Agent':
-            'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 ' +
-            '(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-          'Accept': 'image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8',
-        },
+        headers,
         signal: controller.signal,
         redirect: 'follow',
       });
@@ -101,7 +130,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   }
 
   try {
-    const upstream = await fetchUpstreamWithRetry(target);
+    const tiktok = isTikTokCdn(parsed.hostname);
+    const upstream = await fetchUpstreamWithRetry(target, tiktok ? TIKTOK_HEADERS : DESKTOP_HEADERS);
 
     if (!upstream.ok) {
       res.status(502).json({ error: `Upstream returned ${upstream.status}.` });
@@ -109,7 +139,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     }
 
     const contentType = upstream.headers.get('content-type') || 'image/jpeg';
-    if (!contentType.toLowerCase().startsWith('image/')) {
+    // TikTok's CDN sometimes labels images generically; the old dedicated
+    // TikTok proxy never checked, so neither do we for those hosts.
+    if (!tiktok && !contentType.toLowerCase().startsWith('image/')) {
       res.status(415).json({ error: `Upstream returned non-image content (${contentType}).` });
       return;
     }

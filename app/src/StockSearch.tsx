@@ -10,6 +10,7 @@ import {
   type StockProvider,
 } from './stockPhotos';
 import { addStockItem } from './mediaBank';
+import { listBoardPins, listBoards, readPanelToken, type PinterestBoard } from './pinterest';
 
 type Props = {
   // Keys live in the App-level Settings panel and are passed in here so the
@@ -32,6 +33,7 @@ const PROVIDER_LABEL: Record<StockProvider, string> = {
   pexels: 'Pexels',
   unsplash: 'Unsplash',
   pixabay: 'Pixabay',
+  pinterest: 'Pinterest',
 };
 
 const PROVIDER_NOTE: Record<StockProvider, string> = {
@@ -41,9 +43,10 @@ const PROVIDER_NOTE: Record<StockProvider, string> = {
   pexels: 'free · no attribution',
   unsplash: 'free · credit appreciated',
   pixabay: 'free · no attribution',
+  pinterest: 'your boards · panel token',
 };
 
-const PROVIDER_ORDER: StockProvider[] = ['openverse', 'wikimedia', 'artic', 'pexels', 'unsplash', 'pixabay'];
+const PROVIDER_ORDER: StockProvider[] = ['openverse', 'wikimedia', 'artic', 'pexels', 'unsplash', 'pixabay', 'pinterest'];
 
 export default function StockSearch({ pexelsKey, unsplashKey, pixabayKey, onImported, preset }: Props) {
   // Default to the creator's best available provider so manual searches +
@@ -58,19 +61,76 @@ export default function StockSearch({ pexelsKey, unsplashKey, pixabayKey, onImpo
   const [importing, setImporting] = useState<Set<string>>(new Set());
   const [imported, setImported] = useState<Set<string>>(new Set());
 
-  const keyFor = (p: StockProvider) => (p === 'pexels' ? pexelsKey : p === 'unsplash' ? unsplashKey : p === 'pixabay' ? pixabayKey : '');
+  // Pinterest boards (only when that provider is active). `boardMore` is the
+  // bookmark for the next page of the open board's pins.
+  const [boards, setBoards] = useState<PinterestBoard[] | null>(null);
+  const [boardsLoading, setBoardsLoading] = useState(false);
+  const [openBoard, setOpenBoard] = useState<string | null>(null);
+  const [boardMore, setBoardMore] = useState<string | null>(null);
+
+  // Pinterest's "key" is the Fastlane panel token, read fresh each time so
+  // pasting it in the Fastlane panel takes effect without a reload.
+  const keyFor = (p: StockProvider) => (p === 'pexels' ? pexelsKey : p === 'unsplash' ? unsplashKey : p === 'pixabay' ? pixabayKey : p === 'pinterest' ? readPanelToken() : '');
   const activeKey = keyFor(provider);
   const keyMissing = providerNeedsKey(provider) && !activeKey;
+
+  async function loadBoards() {
+    setBoardsLoading(true);
+    setError(null);
+    try {
+      const all: PinterestBoard[] = [];
+      let bookmark: string | undefined;
+      // A few pages covers any realistic board count without hammering the API.
+      for (let i = 0; i < 5; i++) {
+        const page = await listBoards(readPanelToken(), bookmark);
+        all.push(...page.items);
+        if (!page.bookmark) break;
+        bookmark = page.bookmark;
+      }
+      setBoards(all);
+      if (all.length === 0) setError('No boards on this Pinterest account yet. Save some photos to a board first.');
+    } catch (e) {
+      setError((e as Error).message || 'Could not load boards.');
+    } finally {
+      setBoardsLoading(false);
+    }
+  }
+
+  async function openPinterestBoard(boardId: string, bookmark?: string) {
+    setSearching(true);
+    setError(null);
+    try {
+      const page = await listBoardPins(readPanelToken(), boardId, bookmark);
+      setOpenBoard(boardId);
+      setResults((prev) => (bookmark ? [...prev, ...page.items] : page.items));
+      setBoardMore(page.bookmark);
+      if (!bookmark && page.items.length === 0) setError('That board has no photo pins.');
+    } catch (e) {
+      setError((e as Error).message || 'Could not load that board.');
+      if (!bookmark) setResults([]);
+    } finally {
+      setSearching(false);
+    }
+  }
+
+  useEffect(() => {
+    if (provider === 'pinterest' && boards === null && !boardsLoading && readPanelToken()) void loadBoards();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [provider]);
 
   async function runSearch(prov: StockProvider, q: string) {
     if (!q.trim()) return;
     const key = keyFor(prov);
     if (providerNeedsKey(prov) && !key) {
-      setError(`Add a ${PROVIDER_LABEL[prov]} API key in Settings (sidebar) before searching.`);
+      setError(prov === 'pinterest'
+        ? 'Paste your panel token into the Fastlane panel first. Pinterest uses the same one.'
+        : `Add a ${PROVIDER_LABEL[prov]} API key in Settings (sidebar) before searching.`);
       return;
     }
     setSearching(true);
     setError(null);
+    setOpenBoard(null);
+    setBoardMore(null);
     try {
       const photos = await searchStock(prov, q, key);
       setResults(photos);
@@ -164,7 +224,9 @@ export default function StockSearch({ pexelsKey, unsplashKey, pixabayKey, onImpo
             onKeyDown={(e) => {
               if (e.key === 'Enter') handleSearch();
             }}
-            placeholder={`Search ${PROVIDER_LABEL[provider]}…  (e.g. "moody bedroom")`}
+            placeholder={provider === 'pinterest'
+              ? 'Search your saved pins…  (or pick a board below)'
+              : `Search ${PROVIDER_LABEL[provider]}…  (e.g. "moody bedroom")`}
             className="flex-1 bg-[#070b18] border border-white/[0.10] rounded-lg px-3 py-2.5 text-sm text-gray-200 placeholder:text-gray-600 focus:border-[#00E5FF]/50 focus:outline-none"
           />
           <button
@@ -176,9 +238,44 @@ export default function StockSearch({ pexelsKey, unsplashKey, pixabayKey, onImpo
             {searching ? '…' : 'Search'}
           </button>
         </div>
-        {keyMissing && (
+        {keyMissing && provider !== 'pinterest' && (
           <div className="mt-2 text-xs text-amber-300/90">
             No {PROVIDER_LABEL[provider]} API key set. Add it under <strong>Settings</strong> in the sidebar.
+          </div>
+        )}
+        {keyMissing && provider === 'pinterest' && (
+          <div className="mt-2 text-xs text-amber-300/90">
+            Pinterest uses the <strong>Fastlane panel token</strong>. Paste it in the Fastlane panel, then come back. The server also needs <code>PINTEREST_ACCESS_TOKEN</code> (see PINTEREST_SETUP.md).
+          </div>
+        )}
+        {provider === 'pinterest' && !keyMissing && (
+          <div className="mt-3 flex items-center gap-2 overflow-x-auto custom-scrollbar pb-1">
+            {boardsLoading && <span className="text-xs text-gray-500">Loading boards…</span>}
+            {!boardsLoading && boards === null && (
+              <button type="button" onClick={() => void loadBoards()} className="px-3 py-1.5 rounded-lg text-xs font-bold bg-white/[0.06] text-gray-300 hover:bg-white/[0.1]">
+                Load my boards
+              </button>
+            )}
+            {(boards || []).map((b) => (
+              <button
+                key={b.id}
+                type="button"
+                onClick={() => void openPinterestBoard(b.id)}
+                className={
+                  'shrink-0 flex items-center gap-2 pl-1 pr-3 py-1 rounded-lg text-xs border transition-colors ' +
+                  (openBoard === b.id
+                    ? 'border-[#00E5FF] text-[#00E5FF] bg-[#00E5FF]/10'
+                    : 'border-white/10 text-gray-300 hover:border-white/30')
+                }
+                title={`${b.name} · ${b.pinCount} pins${b.secret ? ' · secret' : ''}`}
+              >
+                {b.coverUrl
+                  ? <img src={b.coverUrl} alt="" className="w-7 h-7 rounded object-cover" loading="lazy" />
+                  : <span className="w-7 h-7 rounded bg-white/[0.06]" />}
+                <span className="whitespace-nowrap">{b.name}</span>
+                <span className="text-gray-600">{b.pinCount}</span>
+              </button>
+            ))}
           </div>
         )}
         {error && !keyMissing && <div className="mt-2 text-xs text-red-400">{error}</div>}
@@ -233,6 +330,18 @@ export default function StockSearch({ pexelsKey, unsplashKey, pixabayKey, onImpo
                 </button>
               );
             })}
+          </div>
+        )}
+        {provider === 'pinterest' && openBoard && boardMore && (
+          <div className="mt-4 text-center">
+            <button
+              type="button"
+              onClick={() => void openPinterestBoard(openBoard, boardMore)}
+              disabled={searching}
+              className="px-4 py-2 rounded-lg text-xs font-bold bg-white/[0.06] text-gray-300 hover:bg-white/[0.1] disabled:opacity-50"
+            >
+              {searching ? '…' : 'Load more from this board'}
+            </button>
           </div>
         )}
       </div>

@@ -11,5 +11,11 @@
     "api/**/*.ts": {
       "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/proxy-tiktok-image",
+      "destination": "/api/proxy-image"
+    }
+  ]
 }

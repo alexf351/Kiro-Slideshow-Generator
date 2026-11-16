@@ -70,6 +70,7 @@ inside an iframe via `postMessage`.
 
 **Backgrounds & styling:**
 - Stock photos from **Openverse (keyless)**, Pexels, Unsplash, Pixabay.
+- Photos from **your own Pinterest boards** (Library → Search Stock → Pinterest); the token stays in Vercel (see [`PINTEREST_SETUP.md`](PINTEREST_SETUP.md)).
 - 23 **gradient** + 16 **solid** built-in backgrounds (no photo/API needed).
 - Per-photo crop/zoom, draggable **text & image overlays** (paste a photo onto a slide), one-tap text style presets.
 

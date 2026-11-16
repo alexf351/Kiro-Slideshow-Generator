@@ -10,7 +10,7 @@
 import { writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import esbuild from 'esbuild';
 
 const dir = mkdtempSync(join(tmpdir(), 'iro-test-'));
@@ -29,7 +29,7 @@ const rawStub = {
 
 async function load(rel) {
   const out = await esbuild.build({
-    entryPoints: [new URL(`../src/${rel}`, import.meta.url).pathname],
+    entryPoints: [fileURLToPath(new URL(`../src/${rel}`, import.meta.url))],
     bundle: true, platform: 'node', format: 'esm', write: false, plugins: [rawStub],
   });
   const file = join(dir, rel.replace(/[\/.]/g, '_') + '.mjs');
@@ -172,7 +172,7 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
   eq('ready skips broken + sorts newest first', buildReadyDecks({ 'decks/2026-01-01.json': deck(), 'decks/2026-02-01.json': deck(), 'decks/bad.json': '{nope' }, {}).map((x) => x.slug), ['2026-02-01', '2026-01-01']);
   // Every committed deck parses and lists.
   const { readdirSync, readFileSync } = await import('node:fs');
-  const folder = new URL('../../decks/', import.meta.url).pathname;
+  const folder = fileURLToPath(new URL('../../decks/', import.meta.url));
   const files = Object.fromEntries(readdirSync(folder).filter((f) => f.endsWith('.json')).map((f) => [f, readFileSync(folder + f, 'utf8')]));
   const listed = buildReadyDecks(files, {});
   ok('committed decks all list', listed.length === Object.keys(files).length && listed.every((x) => x.preset && x.slideCount > 2));
@@ -506,6 +506,112 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
   eq('fl compact', [compactNumber(undefined), compactNumber(950), compactNumber(4443), compactNumber(26600), compactNumber(1500000)], ['–', '950', '4.4K', '27K', '1.5M']);
 }
 
+// ---- pinterest (client normalizers) ----
+{
+  const { normalizePin, normalizeBoard, pickPinImages } = await load('pinterest.ts');
+  const images = {
+    '150x150': { url: 'https://i.pinimg.com/150x150/a.jpg', width: 150, height: 150 },
+    '400x300': { url: 'https://i.pinimg.com/400x300/a.jpg', width: 400, height: 300 },
+    '600x': { url: 'https://i.pinimg.com/600x/a.jpg', width: 600, height: 900 },
+    '1200x': { url: 'https://i.pinimg.com/1200x/a.jpg', width: 1200, height: 1800 },
+  };
+  const pin = normalizePin({ id: '123', title: 'Suit walk', alt_text: 'man in suit', media: { media_type: 'image', images } });
+  ok('pin full = widest uncropped', pin.fullUrl === images['1200x'].url && pin.width === 1200 && pin.height === 1800);
+  ok('pin thumb = 600x', pin.thumbUrl === images['600x'].url);
+  ok('pin shape', pin.id === 'pinterest:123' && pin.provider === 'pinterest' && pin.alt === 'man in suit' && pin.photoUrl === 'https://www.pinterest.com/pin/123/');
+  ok('pin video dropped', normalizePin({ id: '9', media: { media_type: 'video', images } }) === null);
+  ok('pin no id dropped', normalizePin({ media: { images } }) === null);
+  ok('pin no images dropped', normalizePin({ id: '8', media: { media_type: 'image' } }) === null);
+  const carousel = normalizePin({ id: '7', media: { media_type: 'multiple_images', items: [{ images: { '1200x': images['1200x'] } }] } });
+  ok('pin carousel uses first card', carousel && carousel.fullUrl === images['1200x'].url);
+  eq('pin only cropped sizes falls back', pickPinImages({ '400x300': images['400x300'] }).full.url, images['400x300'].url);
+  ok('pin junk', normalizePin(null) === null && pickPinImages(undefined) === null);
+  eq('board normalized', normalizeBoard({ id: 'b1', name: ' Work ', pin_count: 42, privacy: 'SECRET', media: { image_cover_url: 'https://i.pinimg.com/c.jpg' } }),
+    { id: 'b1', name: 'Work', pinCount: 42, coverUrl: 'https://i.pinimg.com/c.jpg', secret: true });
+  ok('board no id dropped', normalizeBoard({ name: 'x' }) === null);
+}
+
+// ---- /api/pinterest (server route, mocked upstream; no real API calls) ----
+{
+  const nodeStub = {
+    name: 'node-stub',
+    setup(build) {
+      build.onResolve({ filter: /^@vercel\/node$/ }, (a) => ({ path: a.path, namespace: 'node-stub' }));
+      build.onLoad({ filter: /.*/, namespace: 'node-stub' }, () => ({ contents: 'export {}', loader: 'js' }));
+    },
+  };
+  const out = await esbuild.build({
+    entryPoints: [fileURLToPath(new URL('../../api/pinterest.ts', import.meta.url))],
+    bundle: true, platform: 'node', format: 'esm', write: false, plugins: [nodeStub],
+  });
+  const file = join(dir, 'api_pinterest.mjs');
+  writeFileSync(file, out.outputFiles[0].text);
+  const { handle } = await import(pathToFileURL(file).href);
+
+  const PIN_TOKEN = 'pina_test_token_abcdef123456';
+  const ADMIN = 'a-long-panel-password-123';
+  const READ = 'a-long-read-only-password-456';
+  const env = { PINTEREST_ACCESS_TOKEN: PIN_TOKEN, FASTLANE_ADMIN_TOKEN: ADMIN, FASTLANE_READ_TOKEN: READ };
+  const calls = [];
+  const jsonRes = (status, body, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', ...headers } });
+  const mockFetch = async (url, init = {}) => {
+    calls.push({ url: String(url), init });
+    const u = new URL(String(url));
+    if (u.pathname === '/v5/boards') return jsonRes(200, { items: [{ id: 'b1', name: 'Work', pin_count: 3, privacy: 'PUBLIC', owner: { username: 'me' }, description: 'secret plans' }], bookmark: 'bm2' });
+    if (u.pathname === '/v5/boards/b1/pins') return jsonRes(200, { items: [{ id: 'p1', title: 't', board_owner: { username: 'me' }, media: { media_type: 'image', images: { '1200x': { url: 'https://i.pinimg.com/1200x/p1.jpg', width: 1200, height: 1800 } } } }], bookmark: null });
+    if (u.pathname === '/v5/boards/expired/pins') return jsonRes(401, { code: 2, message: `Authentication failed for Bearer ${PIN_TOKEN}` });
+    if (u.pathname === '/v5/boards/slow/pins') return jsonRes(429, { code: 8, message: 'rate limited' }, { 'retry-after': '7' });
+    if (u.pathname === '/v5/search/pins') return jsonRes(200, { items: [{ id: 'p2', media: { media_type: 'image', images: { '600x': { url: 'https://i.pinimg.com/600x/p2.jpg', width: 600, height: 900 } } } }], bookmark: '' });
+    return jsonRes(404, { code: 404, message: 'nope' });
+  };
+  async function call(op, { method = 'GET', query = {}, token = ADMIN, envOverride } = {}) {
+    let status = 0, payload = null;
+    const headers = {};
+    const res = {
+      setHeader: (k, v) => { headers[k] = v; },
+      status(s) { status = s; return this; },
+      json(b) { payload = b; return this; },
+    };
+    const req = { method, query: { op, ...query }, headers: token ? { 'x-fastlane-panel-token': token } : {} };
+    await handle(req, res, { fetchImpl: mockFetch, env: envOverride || env });
+    return { status, payload, headers, text: JSON.stringify(payload) };
+  }
+  const noLeak = (r) => !r.text.includes(PIN_TOKEN) && !r.text.includes(ADMIN) && !r.text.includes(READ);
+
+  const st = await call('status', { token: '' });
+  ok('pin status open without token', st.status === 200 && st.payload.data.tokenSet === true && st.payload.data.access === 'none');
+  ok('pin status no secrets + no-store', noLeak(st) && st.headers['Cache-Control'] === 'no-store');
+
+  const before = calls.length;
+  ok('pin wrong panel token 401, no upstream', (await call('boards', { token: 'wrong-password-wrong-pw' })).status === 401 && calls.length === before);
+  ok('pin no panel lock -> 503', (await call('boards', { envOverride: { PINTEREST_ACCESS_TOKEN: PIN_TOKEN } })).payload.error.code === 'missing_panel_token');
+  ok('pin no pinterest token -> 503', (await call('boards', { envOverride: { FASTLANE_ADMIN_TOKEN: ADMIN } })).payload.error.code === 'missing_token');
+  ok('pin POST refused', (await call('boards', { method: 'POST' })).status === 405);
+  ok('pin unknown op', (await call('delete')).status === 404 && calls.length === before);
+
+  const boards = await call('boards', { token: READ, query: { bookmark: 'bm1' } });
+  const bCall = calls.at(-1);
+  ok('pin boards via read token', boards.status === 200 && boards.payload.data[0].id === 'b1' && boards.payload.bookmark === 'bm2');
+  ok('pin boards slimmed', !('description' in boards.payload.data[0]) && !('owner' in boards.payload.data[0]));
+  ok('pin boards request', bCall.url === 'https://api.pinterest.com/v5/boards?page_size=50&bookmark=bm1' && bCall.init.headers.Authorization === `Bearer ${PIN_TOKEN}`);
+  ok('pin boards no leak', noLeak(boards));
+
+  const pins = await call('pins', { query: { board: 'b1' } });
+  ok('pin board pins', pins.status === 200 && pins.payload.data[0].media.images['1200x'].url.endsWith('p1.jpg') && pins.payload.bookmark === null);
+  ok('pin pins slimmed', !('board_owner' in pins.payload.data[0]));
+  ok('pin bad board id', (await call('pins', { query: { board: '../me' } })).payload.error.code === 'bad_board');
+
+  const exp = await call('pins', { query: { board: 'expired' } });
+  ok('pin expired token -> 502, scrubbed', exp.status === 502 && exp.payload.error.upstreamStatus === 401 && noLeak(exp));
+  const slow = await call('pins', { query: { board: 'slow' } });
+  ok('pin 429 relays retry', slow.status === 429 && slow.payload.error.retryAfterMs === 7000);
+
+  const search = await call('search', { query: { q: 'office suit' } });
+  ok('pin search', search.status === 200 && search.payload.data[0].id === 'p2' && search.payload.bookmark === null);
+  ok('pin search encodes query', calls.at(-1).url === 'https://api.pinterest.com/v5/search/pins?query=office%20suit');
+  ok('pin search needs text', (await call('search', { query: { q: '  ' } })).payload.error.code === 'bad_query');
+}
+
 // ---- generate (client helpers) ----
 {
   const { catalogModels, fmtUsd } = await load('generate.ts');
@@ -531,7 +637,7 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
     },
   };
   const out = await esbuild.build({
-    entryPoints: [new URL('../../api/generate.ts', import.meta.url).pathname],
+    entryPoints: [fileURLToPath(new URL('../../api/generate.ts', import.meta.url))],
     bundle: true, platform: 'node', format: 'esm', write: false, plugins: [blobStub],
   });
   const file = join(dir, 'api_generate.mjs');

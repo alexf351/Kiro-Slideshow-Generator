@@ -5,7 +5,7 @@
 // Stage 2: ask Claude to read the structure and emit a parallel
 //          slideshow tailored for Iro AI, using the same preset
 //          schemas the engine already knows.
-// Stage 3: download the source images through /api/proxy-tiktok-image
+// Stage 3: download the source images through /api/proxy-image
 //          (CORS-friendly proxy) into the existing IndexedDB media
 //          bank so they can be assigned as per-slide backgrounds.
 //
@@ -142,7 +142,8 @@ const EMIT_CLONE_TOOL = {
   },
 };
 
-const PROXY_ENDPOINT = '/api/proxy-tiktok-image';
+// /api/proxy-image sends TikTok's expected headers for TikTok CDN hosts.
+const PROXY_ENDPOINT = '/api/proxy-image';
 const SCRAPE_ENDPOINT = '/api/scrape-tiktok';
 
 export async function scrapeTikTok(url: string): Promise<ScrapeResult> {

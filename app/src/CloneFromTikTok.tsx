@@ -8,7 +8,7 @@
 //             existing Claude.ai subscription.
 //
 // Both modes use the same /api/scrape-tiktok endpoint to pull source
-// metadata and the same /api/proxy-tiktok-image endpoint to download
+// metadata and the same /api/proxy-image endpoint to download
 // images into the media bank. Only the LLM call differs.
 
 import { useEffect, useState } from 'react';

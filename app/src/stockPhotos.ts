@@ -12,7 +12,11 @@
 //   Pixabay:  https://pixabay.com/api/docs/
 //   Openverse: no key required.
 
-export type StockProvider = 'openverse' | 'wikimedia' | 'artic' | 'pexels' | 'unsplash' | 'pixabay';
+import { PinterestError, searchMyPins } from './pinterest';
+
+// `pinterest` is different: it reads YOUR boards through /api/pinterest, and
+// its "key" is the Fastlane panel token (see pinterest.ts).
+export type StockProvider = 'openverse' | 'wikimedia' | 'artic' | 'pexels' | 'unsplash' | 'pixabay' | 'pinterest';
 
 // Providers whose image bytes aren't reliably CORS-enabled — fetch those
 // through our proxy so the blob is same-origin for canvas export.
@@ -23,6 +27,7 @@ const PROXY_BLOB: Record<StockProvider, boolean> = {
   pixabay: true,
   pexels: false,
   unsplash: false,
+  pinterest: true,
 };
 
 // Normalised photo shape — flattens both providers' very different
@@ -152,10 +157,21 @@ export async function searchStock(
   perPage = 24,
 ): Promise<StockPhoto[]> {
   if (providerNeedsKey(provider) && !apiKey) {
-    throw new StockApiError(`Add a ${provider} API key in Settings first.`);
+    throw new StockApiError(provider === 'pinterest'
+      ? 'Paste your panel token into the Fastlane panel first. Pinterest uses the same one.'
+      : `Add a ${provider} API key in Settings first.`);
   }
   const trimmed = query.trim();
   if (!trimmed) return [];
+
+  if (provider === 'pinterest') {
+    // Searches only the pins saved on your own boards.
+    try {
+      return (await searchMyPins(apiKey, trimmed)).items.slice(0, perPage);
+    } catch (e) {
+      throw new StockApiError((e as Error).message, e instanceof PinterestError ? e.status : undefined);
+    }
+  }
 
   if (provider === 'openverse') {
     // Keyless. aspect_ratio=tall biases toward portrait/9:16-friendly shots.
