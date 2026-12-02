@@ -53,7 +53,7 @@ work-career/work-career-0051.jpg,work-career,office|desk|cubicle|corporate,portr
 work-career/work-career-0052.jpg,work-career,office|desk|london|corporate,portrait,3024,4032,https://www.pinterest.com/pin/786089309935501457/,no
 work-career/work-career-0053.jpg,work-career,office|conference room|corporate,portrait,3024,4032,https://www.pinterest.com/pin/1142999580453228551/,no
 work-career/work-career-0054.jpg,work-career,office|night,landscape,1440,1084,https://www.pinterest.com/pin/358880664080803008/,no
-work-career/work-career-0055.jpg,work-career,office|desk|window|nyc,portrait,1170,1797,https://www.pinterest.com/pin/478718635400491883/,no
+work-career/work-career-0055.jpg,work-career,office|desk|window|nyc,portrait,1170,1797,https://www.pinterest.com/pin/478718635400491883/,yes
 work-career/work-career-0056.jpg,work-career,office|laptop|window|nyc,portrait,1170,1558,https://www.pinterest.com/pin/653303489756395429/,no
 work-career/work-career-0057.jpg,work-career,office|skyline|window|london,portrait,1200,1600,https://www.pinterest.com/pin/1150247561102200985/,no
 work-career/work-career-0058.jpg,work-career,office|mirror selfie|selfie,portrait,1080,1920,https://www.pinterest.com/pin/1018235797023269818/,no
@@ -136,15 +136,15 @@ entrepreneur/entrepreneur-0014.jpg,entrepreneur,laptop|night|founder,portrait,11
 entrepreneur/entrepreneur-0015.jpg,entrepreneur,laptop|startup|founder,portrait,1536,2048,https://www.pinterest.com/pin/825355069252619893/,no
 entrepreneur/entrepreneur-0016.jpg,entrepreneur,laptop|city view|balcony,portrait,1170,1504,https://www.pinterest.com/pin/1089097122406546960/,no
 entrepreneur/entrepreneur-0017.jpg,entrepreneur,laptop|city view|balcony,portrait,3024,4032,https://www.pinterest.com/pin/974607175636904974/,no
-entrepreneur/entrepreneur-0018.jpg,entrepreneur,laptop|city view|desk|balcony,portrait,3024,4032,https://www.pinterest.com/pin/974607175633486097/,no
+entrepreneur/entrepreneur-0018.jpg,entrepreneur,laptop|city view|desk|balcony,portrait,3024,4032,https://www.pinterest.com/pin/974607175633486097/,yes
 entrepreneur/entrepreneur-0019.jpg,entrepreneur,laptop|city view|desk|balcony,portrait,3024,4032,https://www.pinterest.com/pin/974607175627670423/,no
 entrepreneur/entrepreneur-0020.jpg,entrepreneur,laptop|city view|balcony,portrait,3024,4032,https://www.pinterest.com/pin/974607175627670439/,no
-entrepreneur/entrepreneur-0021.jpg,entrepreneur,laptop|cafe|coffee,portrait,1080,1920,https://www.pinterest.com/pin/920845455061406571/,no
+entrepreneur/entrepreneur-0021.jpg,entrepreneur,laptop|cafe|coffee,portrait,1080,1920,https://www.pinterest.com/pin/920845455061406571/,yes
 entrepreneur/entrepreneur-0022.jpg,entrepreneur,laptop|cafe|coffee,portrait,1364,1686,https://www.pinterest.com/pin/984106956069290778/,no
 entrepreneur/entrepreneur-0023.jpg,entrepreneur,laptop|night|desk,portrait,3024,4032,https://www.pinterest.com/pin/974607175627670418/,no
 entrepreneur/entrepreneur-0024.jpg,entrepreneur,laptop|startup|desk,portrait,1440,1806,https://www.pinterest.com/pin/984458799818675026/,no
 entrepreneur/entrepreneur-0025.jpg,entrepreneur,laptop,portrait,3024,4032,https://www.pinterest.com/pin/842947255231804634/,no
-entrepreneur/entrepreneur-0026.jpg,entrepreneur,laptop|skyline|night|desk,portrait,1080,1350,https://www.pinterest.com/pin/1009791547687873835/,no
+entrepreneur/entrepreneur-0026.jpg,entrepreneur,laptop|skyline|night|desk,portrait,1080,1350,https://www.pinterest.com/pin/1009791547687873835/,yes
 entrepreneur/entrepreneur-0027.jpg,entrepreneur,laptop|coffee,portrait,1200,1600,https://www.pinterest.com/pin/954200239809527270/,no
 entrepreneur/entrepreneur-0028.jpg,entrepreneur,trading|monitor|desk,square,1080,1080,https://www.pinterest.com/pin/416653403021158809/,no
 entrepreneur/entrepreneur-0029.jpg,entrepreneur,monitor|desk,landscape,1600,1200,https://www.pinterest.com/pin/260364422178175810/,no
@@ -187,8 +187,8 @@ coding/coding-0005.jpg,coding,monitor|city view|desk|setup,portrait,1080,1350,ht
 coding/coding-0006.jpg,coding,laptop|city view|desk,portrait,1536,2048,https://www.pinterest.com/pin/21673641951210910/,no
 coding/coding-0007.jpg,coding,code|laptop|cafe,portrait,1440,1920,https://www.pinterest.com/pin/700380179593260172/,no
 coding/coding-0008.jpg,coding,code|laptop|cafe|headphones,portrait,1080,1346,https://www.pinterest.com/pin/1016335840917102078/,no
-coding/coding-0009.jpg,coding,laptop|desk|headphones|flat lay,portrait,1080,1350,https://www.pinterest.com/pin/1151584567200570782/,no
-coding/coding-0010.jpg,coding,laptop|desk|headphones|flat lay|setup,portrait,1080,1440,https://www.pinterest.com/pin/545639311128699329/,no
+coding/coding-0009.jpg,coding,laptop|desk|headphones|flat lay,portrait,1080,1350,https://www.pinterest.com/pin/1151584567200570782/,yes
+coding/coding-0010.jpg,coding,laptop|desk|headphones|flat lay|setup,portrait,1080,1440,https://www.pinterest.com/pin/545639311128699329/,yes
 coding/coding-0011.jpg,coding,laptop|desk|headphones|flat lay|setup,portrait,1472,2624,https://www.pinterest.com/pin/209276713932405026/,no
 coding/coding-0012.jpg,coding,laptop|desk|headphones|flat lay,portrait,1280,1920,https://www.pinterest.com/pin/804666658467530936/,no
 coding/coding-0013.jpg,coding,code|laptop|monitor|desk,portrait,3024,4032,https://www.pinterest.com/pin/334462709846171948/,no
@@ -511,7 +511,7 @@ male-selfies/male-selfies-0014.jpg,male-selfies,selfie|mirror,portrait,1241,1552
 male-selfies/male-selfies-0015.jpg,male-selfies,selfie|mirror,portrait,1440,1800,https://www.pinterest.com/pin/1057360819182718180/,no
 study/study-0001.jpg,study,desk|overhead|study,landscape,2816,2112,https://www.pinterest.com/pin/14284923807519522/,no
 study/study-0002.jpg,study,desk|overhead|laptop|study,portrait,1350,1688,https://www.pinterest.com/pin/743305113538348223/,no
-study/study-0003.jpg,study,desk|overhead|notes|laptop|study,portrait,1200,1600,https://www.pinterest.com/pin/914862422138104/,no
+study/study-0003.jpg,study,desk|overhead|notes|laptop|study,portrait,1200,1600,https://www.pinterest.com/pin/914862422138104/,yes
 study/study-0004.jpg,study,desk|overhead|study,landscape,1920,1102,https://www.pinterest.com/pin/841188036675540319/,no
 study/study-0005.jpg,study,notes|highlighted,portrait,3024,4032,https://www.pinterest.com/pin/495325659009566110/,no
 study/study-0006.jpg,study,notes|highlighted,portrait,2268,3402,https://www.pinterest.com/pin/784681935101908632/,no
