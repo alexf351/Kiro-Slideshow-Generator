@@ -733,7 +733,7 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
 // with it. No request leaves this file: fetch is replaced.
 {
   const { readFileSync, readdirSync } = await import('node:fs');
-  const { basePrefix, withBase, apiUrl, assetUrl, isMounted, TIKTOK_CONNECT_MOUNTED_MESSAGE } = await load('basePath.ts');
+  const { basePrefix, withBase, apiUrl, assetUrl, isMounted, TIKTOK_CONNECT_MOUNTED_MESSAGE, tiktokConnectErrorMessage } = await load('basePath.ts');
   const FOLDER = '/studio/slideshow/app/';
   const PREFIX = '/studio/slideshow/app';
   const OWN = [
@@ -751,6 +751,17 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
   eq('base folder: other hosts and relative paths are left alone', FOREIGN.map((p) => withBase(p, FOLDER)), FOREIGN);
   ok('base: isMounted', !isMounted('/') && !isMounted() && isMounted(FOLDER));
   ok('base: the TikTok note names the original Studio and no address', /original Studio/.test(TIKTOK_CONNECT_MOUNTED_MESSAGE) && !/https?:\/\//.test(TIKTOK_CONNECT_MOUNTED_MESSAGE));
+  // Connect TikTok: what the person reads when the sign-in address cannot be had.
+  const NOT_CONFIGURED = 'TikTok is not configured. Set TIKTOK_CLIENT_KEY and TIKTOK_CLIENT_SECRET in the Vercel project.';
+  eq('tiktok at the root: the server\'s own words, as before', [tiktokConnectErrorMessage(false, 501, { error: NOT_CONFIGURED }), tiktokConnectErrorMessage(false, 500, {}), tiktokConnectErrorMessage(false, 404, null), tiktokConnectErrorMessage(false, 501, { error: 'x', code: 'tiktok_not_set_up' })], [NOT_CONFIGURED, 'TikTok is not configured on this deployment.', 'TikTok is not configured on this deployment.', 'x']);
+  eq('tiktok under a folder: "not set up", no such address, or an answer that is not JSON -> the note', [tiktokConnectErrorMessage(true, 501, { error: 'x', code: 'tiktok_not_set_up' }), tiktokConnectErrorMessage(true, 404, { error: 'not found' }), tiktokConnectErrorMessage(true, 401, null), tiktokConnectErrorMessage(true, 502, null)].every((m) => m === TIKTOK_CONNECT_MOUNTED_MESSAGE), true);
+  eq('tiktok under a folder: any other failure is said as it is', [tiktokConnectErrorMessage(true, 501, { error: NOT_CONFIGURED, code: 'tiktok_not_configured' }), tiktokConnectErrorMessage(true, 502, { error: 'The Studio did not answer.', code: 'studio_unreachable' })], [NOT_CONFIGURED, 'The Studio did not answer.']);
+  {
+    const appSrc = readFileSync(new URL('../src/App.tsx', import.meta.url), 'utf8');
+    const fn = appSrc.slice(appSrc.indexOf('async function connectTikTok'), appSrc.indexOf('function disconnectTikTok'));
+    ok('tiktok: Connect asks this site for the sign-in address at any base, and no longer stops early under a folder', /fetch\(apiUrl\('\/api\/tiktok\/auth-url'\)/.test(fn) && /tiktokConnectErrorMessage\(isMounted\(\)/.test(fn) && !/if \(isMounted\(\)\) \{ setTtStatus/.test(fn));
+    ok('tiktok: the token still only comes from a message of this same site', /if \(e\.origin !== window\.location\.origin\) return;/.test(fn) && /localStorage\.setItem\('kiro_tiktok_token', token\)/.test(fn));
+  }
 
   // The modules that call the API, bundled once the way each kind of build sees them.
   async function loadWithBase(rel, base) {

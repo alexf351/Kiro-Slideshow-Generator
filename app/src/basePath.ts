@@ -47,8 +47,20 @@ export function isMounted(base?: string): boolean {
   return basePrefix(base) !== '';
 }
 
-// "Connect TikTok" finishes on the address registered with TikTok, which is
-// the original Studio's. Under another site's folder the sign-in cannot come
-// back here, so the app says so instead of opening a window that would fail.
+// "Connect TikTok" finishes on an address registered with TikTok. At first
+// that is only the original Studio's. Under another site's folder the app
+// asks that site for the sign-in address: until the site has its own return
+// address set up it answers "not set up" (or has no such address at all), and
+// the app shows this note instead of opening a window that would fail.
 export const TIKTOK_CONNECT_MOUNTED_MESSAGE =
   'TikTok sign-in is not set up for this address yet. TikTok only sends a sign-in back to the address registered for the original Studio, so connect and send to TikTok from the original Studio for now. The one-time step that enables it here is in the Growth OS owner setup notes.';
+
+// The text to show when asking for the TikTok sign-in address failed.
+// `body` is the JSON answer, or null when the answer was not JSON.
+export function tiktokConnectErrorMessage(
+  mounted: boolean, status: number, body: { error?: unknown; code?: unknown } | null,
+): string {
+  if (mounted && (status === 404 || !body || body.code === 'tiktok_not_set_up')) return TIKTOK_CONNECT_MOUNTED_MESSAGE;
+  const text = body && typeof body.error === 'string' ? body.error.trim() : '';
+  return text || 'TikTok is not configured on this deployment.';
+}

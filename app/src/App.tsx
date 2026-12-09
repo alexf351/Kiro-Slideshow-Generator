@@ -40,7 +40,7 @@ import { buildStudioExportRecord, type LibrarySource } from './growthos/studioRe
 import { loadLedger, saveLedger } from './growthos/ledger';
 import { sha256Hex } from './studioBackup/format';
 import { studioCommit } from './buildInfo';
-import { apiUrl, assetUrl, isMounted, TIKTOK_CONNECT_MOUNTED_MESSAGE } from './basePath';
+import { apiUrl, assetUrl, isMounted, tiktokConnectErrorMessage } from './basePath';
 import { suggestHashtags, parseHashtags } from './insights';
 import { findSimilarHooks, hookLine } from './similarity';
 import { wouldFatigueStreak } from './recentFormats';
@@ -1948,12 +1948,13 @@ export default function App() {
   // OAuth-connect a TikTok account via a popup. The /api/tiktok/callback
   // page postMessages the access token back to us.
   async function connectTikTok(): Promise<boolean> {
-    if (isMounted()) { setTtStatus({ kind: 'err', msg: TIKTOK_CONNECT_MOUNTED_MESSAGE }); return false; }
     setTtStatus({ kind: 'connecting', msg: 'Opening TikTok…' });
     try {
+      // Inside Growth OS this asks Growth OS, which answers "not set up" until
+      // its own return address is registered with TikTok (basePath.ts).
       const r = await fetch(apiUrl('/api/tiktok/auth-url'));
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.error || 'TikTok is not configured on this deployment.');
+      const d = await r.json().catch(() => null) as { url?: string; error?: string; code?: string } | null;
+      if (!r.ok || !d || typeof d.url !== 'string') throw new Error(tiktokConnectErrorMessage(isMounted(), r.ok ? 502 : r.status, r.ok ? null : d));
       const popup = window.open(d.url, 'tiktok-auth', 'width=560,height=760');
       const token = await new Promise<string>((resolve, reject) => {
         const onMsg = (e: MessageEvent) => {
