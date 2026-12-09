@@ -356,7 +356,11 @@ export async function fetchWithinAllowlist(
       return res;
     }
     if (hop >= maxRedirects || !isAllowed(nextUrl)) return res;
-    try { await res.body?.cancel(); } catch { /* nothing to release */ }
+    // Release the redirect's body without waiting for it. A host that wraps
+    // fetch() can hand back a body whose cancel() never settles (Next.js
+    // splits each GET body in two); waiting here would stop the follow at
+    // the first hop. The body is dropped either way.
+    try { void res.body?.cancel().catch(() => { /* nothing to release */ }); } catch { /* nothing to release */ }
     current = nextUrl.toString();
   }
 }

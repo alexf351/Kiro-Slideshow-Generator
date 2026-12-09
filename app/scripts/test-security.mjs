@@ -694,6 +694,32 @@ const envEnforce = { FASTLANE_ADMIN_TOKEN: TOKEN, STUDIO_AUTH_MODE: 'enforce' };
     eq('allowlist follow == native follow (status, final url, body)', [manual.status, manual.url, await manual.text()], [native.status, native.url, await native.text()]);
     const stopped = await fetchWithinAllowlist(`${base}/a`, init, (u) => !u.pathname.startsWith('/c'));
     ok('allowlist follow stops at the first disallowed hop', stopped.status === 301 && stopped.url === `${base}/b?x=1`);
+
+    // A redirect body whose cancel() never settles must not stop the follow.
+    let cancels = 0;
+    const stuckFetch = async (input, i) => {
+      const r = await fetch(input, i);
+      if (r.status < 300 || r.status > 399) return r;
+      const stuck = new Response(null, { status: r.status, headers: r.headers });
+      Object.defineProperty(stuck, 'url', { value: r.url });
+      Object.defineProperty(stuck, 'body', { value: { cancel: () => { cancels++; return new Promise(() => {}); } } });
+      return stuck;
+    };
+    const followed = await Promise.race([
+      fetchWithinAllowlist(`${base}/a`, init, () => true, 20, stuckFetch),
+      new Promise((r) => setTimeout(() => r(null), 2000)),
+    ]);
+    ok('allowlist follow does not wait for a redirect body that never releases', followed !== null && followed.status === 200 && cancels === 2);
+    ok('and still reads the final answer', followed !== null && (await followed.text()) === 'ua=probe/1');
+    const rejecting = async (input, i) => {
+      const r = await fetch(input, i);
+      if (r.status < 300 || r.status > 399) return r;
+      const bad = new Response(null, { status: r.status, headers: r.headers });
+      Object.defineProperty(bad, 'body', { value: { cancel: () => Promise.reject(new Error('already locked')) } });
+      return bad;
+    };
+    const survived = await fetchWithinAllowlist(`${base}/a`, init, () => true, 20, rejecting);
+    ok('a redirect body that refuses to release is ignored, not thrown', survived.status === 200);
   } finally {
     server.closeAllConnections?.();
     await new Promise((r) => server.close(r));
