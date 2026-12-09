@@ -9,5 +9,9 @@ export {
   openStudioBackup, compareWithTarget, planRestore, restoreStudioBackup, formatVersion,
   type LoadedBackup, type Comparison, type RestoreMode, type RestorePlan, type RestoreResult, type SummaryGroup, type Progress,
 } from './importBackup';
+export {
+  convertLegacyBackup, openBackupForRestore, looksLikeLegacyBackup, legacyNote, dataUrlToBlobOrNull, LEGACY_APP_NAME,
+  type LegacyInfo, type LegacyConversion, type OpenedBackup,
+} from './legacyBackup';
 export { buildZip, readZipIndex, zipEntryBlob, zipEntryBytes, type ZipPart, type ZipIndex } from './zipContainer';
 export { encodeValue, decodeValue, canonicalJson, collectBlobPaths, collectBinaryPaths, TAG } from './valueCodec';

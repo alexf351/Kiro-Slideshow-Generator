@@ -75,8 +75,17 @@ Settings → Backup → **Move to a new address · full backup** makes one file,
 `iro-studio-YYYYMMDD-HHMM.studio-backup.zip`, with everything in section 1 that is not a secret.
 
 The older **Export backup** button in the same card is unchanged. It writes a small JSON file with
-the post history, settings, drafts and hashtag sets, but not the library photos. The new restore
-recognises such a file and says to use "Import backup" for it.
+the post history, the open deck and settings (without API keys), drafts, hashtag sets and favourite
+formats. It does not hold library photos, library sets, the brand brain, the trends CSV, text placed
+on slides, the theme and other preferences, or any login.
+
+**Restore…** reads that older file too (`app/src/studioBackup/legacyBackup.ts`). It lays the file
+out as a Studio backup in memory and then treats it like any other: every item is compared with
+what is already in the browser, the summary shows what would be added, kept or replaced, merge is
+the default, and nothing that exists only in the browser is deleted. The summary says which things
+were never in such a file and how many slide backgrounds point at a library photo that is not in
+it. The older **Import backup** button still works; its confirm now says that it replaces the deck
+open in the editor, the brand kit and the editor settings, and posts with the same id.
 
 ### Why a ZIP, and why without compression
 

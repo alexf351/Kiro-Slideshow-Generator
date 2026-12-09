@@ -49,6 +49,7 @@ const {
   exportStudioBackup, openStudioBackup, compareWithTarget, planRestore, restoreStudioBackup,
   buildZip, readZipIndex, zipEntryBytes, encodeValue, decodeValue, canonicalJson, splitStateSecrets,
   isSecretKeyName, isSecretFieldName, formatVersion, sha256Hex,
+  openBackupForRestore, convertLegacyBackup, legacyNote, dataUrlToBlobOrNull,
 } = B;
 
 // ---------------------------------------------------------------- fixtures
@@ -797,6 +798,121 @@ function busyTarget() {
   const loaded = await openStudioBackup(plain.blob);
   const plan = planRestore(loaded, await compareWithTarget(loaded, many, schema), 'merge');
   ok('warning when drafts would pass the Studio\'s 300 cap', plan.warnings.length === 1 && /304/.test(plan.warnings[0]) && /newest 300/.test(plan.warnings[0]));
+}
+
+// ---- the older "Export backup" JSON goes through Restore ----
+// Built the way src/backup.ts exportBackup() builds it: settings without the
+// five API key fields, posts with the thumbnail as a data URL, and
+// local.{drafts, hashtagSets, favFormats}. JSON.stringify drops `undefined`.
+async function legacyFileOf(storage, { exportedAt = 1765200000000 } = {}) {
+  const settings = JSON.parse(storage.ls.get(STATE_KEY) || 'null');
+  if (settings) for (const f of ['anthropicKey', 'openaiKey', 'pexelsKey', 'unsplashKey', 'pixabayKey']) delete settings[f];
+  const posts = [];
+  for (const p of (storage.idb.get('kiro_media_bank/posts') || new Map()).values()) {
+    const { thumbnailBlob, ...rest } = p;
+    posts.push({ ...rest, thumbnailDataUrl: thumbnailBlob ? dataUrl(await bytesOf(thumbnailBlob), thumbnailBlob.type) : null });
+  }
+  const arr = (k) => { try { const v = JSON.parse(storage.ls.get(k) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+  return {
+    app: 'iro-slideshow-generator', version: 1, exportedAt, settings, posts,
+    local: {
+      drafts: Array.from((storage.idb.get('kiro_drafts_db/drafts') || new Map()).values()).sort((a, b) => b.savedAt - a.savedAt),
+      hashtagSets: arr('kiro_hashtag_sets'), favFormats: arr('kiro_fav_formats'),
+    },
+  };
+}
+const jsonBlob = (o) => new Blob([typeof o === 'string' ? o : JSON.stringify(o)], { type: 'application/json' });
+{
+  const source = buildSource();
+  const legacy = await legacyFileOf(source);
+  const file = jsonBlob(legacy);
+  const fileText = JSON.stringify(legacy);
+  ok('legacy fixture: no API key is in the older file', !ALL_SECRETS.some((x) => fileText.includes(x)));
+
+  eq('legacy: openStudioBackup alone still refuses the older file', await codeOf(() => openStudioBackup(file)), 'legacy_backup');
+  const { loaded, legacy: info } = await openBackupForRestore(file, schema);
+  eq('legacy: what the older file holds is counted', [info.settings, info.drafts, info.posts, info.hashtagSets, info.favFormats, info.skipped], [true, 6, 4, 2, 3, 0]);
+  eq('legacy: slide backgrounds that point at a library photo are counted (1 in the open deck + 1 per draft)', info.libraryPhotoRefs, 7);
+  eq('legacy: the converted backup lists drafts and posts and no library', [loaded.manifest.counts.records['kiro_drafts_db/drafts'], loaded.manifest.counts.records['kiro_media_bank/posts'], loaded.manifest.counts.records['kiro_media_bank/items'] || 0, loaded.manifest.counts.records['kiro_media_bank/sets'] || 0], [6, 4, 0, 0]);
+  eq('legacy: only the three settings the older file carries', loaded.manifest.local_storage.map((i) => i.key).sort(), ['kiro_fav_formats', 'kiro_hashtag_sets', STATE_KEY].sort());
+  eq('legacy: the converted backup keeps the older file\'s date and has no secrets', [loaded.manifest.created_at, loaded.manifest.includes_secrets, loaded.manifest.origin], [new Date(1765200000000).toISOString(), false, null]);
+  const note = legacyNote(info);
+  ok('legacy: the note says library photos were never in the file and how many slides point at one', /Library photos, library sets/.test(note) && /7 slide backgrounds/.test(note) && /never part of that file/.test(note));
+
+  // Into an empty browser: exactly what the older file held, nothing else.
+  const empty = new MemoryStudioStorage();
+  const r = await restoreStudioBackup(loaded, empty, schema, { mode: 'merge' });
+  const want = new MemoryStudioStorage();
+  want.ls.set(STATE_KEY, JSON.stringify(legacy.settings));
+  want.ls.set('kiro_hashtag_sets', source.ls.get('kiro_hashtag_sets'));
+  want.ls.set('kiro_fav_formats', source.ls.get('kiro_fav_formats'));
+  // Drafts and posts as they are after a trip through JSON (undefined fields gone).
+  want.idb.set('kiro_drafts_db/drafts', new Map(Array.from(source.idb.get('kiro_drafts_db/drafts').values()).map((d) => [d.id, JSON.parse(JSON.stringify(d))])));
+  want.idb.set('kiro_media_bank/posts', new Map(Array.from(source.idb.get('kiro_media_bank/posts').values()).map((p) => { const { thumbnailBlob, ...rest } = p; return [p.id, { ...JSON.parse(JSON.stringify(rest)), thumbnailBlob }]; })));
+  eq('legacy into an empty browser: drafts, posts (thumbnails byte for byte), settings, hashtag sets, favourites', await snapshot(empty), await snapshot(want));
+  eq('legacy into an empty browser: written counts', [r.recordsWritten, r.keysWritten], [10, 3]);
+  ok('legacy: library photos, sets and the other settings are not created', !empty.idb.get('kiro_media_bank/items')?.size && !empty.idb.get('kiro_media_bank/sets')?.size && !empty.ls.has('kiro_brand_brain') && !empty.ls.has('kiro_trends_csv') && !empty.ls.has('kiro_pref_theme') && !empty.ls.has('kiro_tiktok_token'));
+  // A second time: nothing left to write.
+  const again = await openBackupForRestore(file, schema);
+  const plan2 = planRestore(again.loaded, await compareWithTarget(again.loaded, empty, schema), 'replace');
+  eq('legacy: restoring the same file again changes nothing', [plan2.totals.add, plan2.totals.overwrite, plan2.lsWrites.length, plan2.idbWrites.length], [0, 0, 0, 0]);
+
+  // Into a freshly opened Studio: the open deck and brand kit are filled in.
+  const fresh = freshProfile();
+  await restoreStudioBackup(loaded, fresh, schema, { mode: 'merge' });
+  const st = JSON.parse(fresh.ls.get(STATE_KEY));
+  eq('legacy into a fresh Studio: the open deck and brand kit arrive', [st.jsonText, st.caption, st.preset, st.design.accent, st.attribution], [legacy.settings.jsonText, legacy.settings.caption, 'hot_take', '#FF7A1A', '@tryiro']);
+  eq('legacy into a fresh Studio: the empty key fields stay as they were', [st.anthropicKey, st.openaiKey], ['', '']);
+
+  // Into a Studio that already has work: merge changes nothing that exists.
+  const busy = busyTarget();
+  const before = await snapshot(busy);
+  const cmp = await compareWithTarget(loaded, busy, schema);
+  const mergePlan = planRestore(loaded, cmp, 'merge');
+  ok('legacy into a busy Studio: the summary shows items that differ and would be kept', mergePlan.totals.keep > 0 && mergePlan.totals.overwrite === 0);
+  await restoreStudioBackup(loaded, busy, schema, { mode: 'merge' });
+  const bst = JSON.parse(busy.ls.get(STATE_KEY));
+  const bd = busy.idb.get('kiro_drafts_db/drafts');
+  eq('legacy merge: the deck open here, its caption and its own key stay', [bst.preset, bst.caption, bst.anthropicKey, bst.attribution], ['countdown', 'target caption', 'sk-ant-TARGET-OWN-KEY', '@target']);
+  eq('legacy merge: a draft edited here is kept, the one only here stays, missing ones are added', [bd.get('d0000000-0000-4000-8000-000000000002').name, bd.has('d-target-only'), bd.size], ['Draft 2 edited in target', true, 7]);
+  eq('legacy merge: library, token and other tools\' keys untouched', [busy.idb.get('kiro_media_bank/items').size, busy.ls.get('kiro_tiktok_token'), busy.ls.get('other_tool_setting')], [3, 'act.TARGET-OWN-TOKEN', 'target foreign']);
+  ok('legacy merge: something was added (so the comparison above is not vacuous)', (await snapshot(busy)) !== before);
+  // Replace: the backup wins where both have the item; keys and target-only items stay.
+  const busy2 = busyTarget();
+  const replacePlan = planRestore(loaded, await compareWithTarget(loaded, busy2, schema), 'replace');
+  ok('legacy replace: the plan counts what would be replaced (this is what the confirm shows)', replacePlan.totals.overwrite > 0);
+  await restoreStudioBackup(loaded, busy2, schema, { mode: 'replace' });
+  const rst = JSON.parse(busy2.ls.get(STATE_KEY));
+  eq('legacy replace: the deck comes from the file, the key saved here stays', [rst.preset, rst.anthropicKey], ['hot_take', 'sk-ant-TARGET-OWN-KEY']);
+  eq('legacy replace: nothing that exists only here is deleted', [busy2.idb.get('kiro_drafts_db/drafts').has('d-target-only'), busy2.idb.get('kiro_media_bank/items').has('media-target-only'), JSON.parse(busy2.ls.get('kiro_hashtag_sets')).some((h) => h.id === 'h-target-only')], [true, true, true]);
+
+  // Damaged or hand-edited older files.
+  eq('legacy: not JSON after all', await codeOf(() => openBackupForRestore(jsonBlob('{"app":"iro-slideshow-generator", oops'), schema)), 'not_a_backup');
+  eq('legacy: another app\'s JSON that only mentions the name', await codeOf(() => openBackupForRestore(jsonBlob({ app: 'something-else', note: 'iro-slideshow-generator' }), schema)), 'not_a_backup');
+  eq('some other JSON is still refused', await codeOf(() => openBackupForRestore(jsonBlob({ hello: 'world' }), schema)), 'not_a_backup');
+  const odd = await openBackupForRestore(jsonBlob({
+    app: 'iro-slideshow-generator', version: 1, exportedAt: 'yesterday',
+    settings: { ...legacy.settings, anthropicKey: SECRETS.anthropicKey },
+    posts: [{ ...legacy.posts[0], thumbnailDataUrl: 'data:image/png;base64,***not base64***' }, { postedAt: 1 }, legacy.posts[1], legacy.posts[1]],
+    local: { drafts: [legacy.local.drafts[0], null, { name: 'no id' }, legacy.local.drafts[0]], hashtagSets: 'nope', favFormats: ['hot_take', 7, 'hot_take'] },
+  }), schema);
+  eq('legacy: unusable items are left out and counted, good ones kept', [odd.legacy.drafts, odd.legacy.posts, odd.legacy.favFormats, odd.legacy.hashtagSets, odd.legacy.skipped], [1, 2, 1, 0, 7]);
+  ok('legacy: a key somebody put into the file by hand does not travel', !includesBytes(await bytesOf(odd.loaded.file), SECRETS.anthropicKey));
+  const oddTarget = new MemoryStudioStorage();
+  await restoreStudioBackup(odd.loaded, oddTarget, schema, { mode: 'replace', restoreSecrets: true });
+  ok('legacy: nor is it restored', !('anthropicKey' in JSON.parse(oddTarget.ls.get(STATE_KEY))));
+  eq('legacy: a broken thumbnail keeps the post without a picture', oddTarget.idb.get('kiro_media_bank/posts').get('post-0001').thumbnailBlob, null);
+  const emptyLegacy = await openBackupForRestore(jsonBlob({ app: 'iro-slideshow-generator', version: 1, exportedAt: 1, settings: null, posts: [] }), schema);
+  eq('legacy: an empty older file is a valid, empty backup', [emptyLegacy.loaded.manifest.counts.entries, emptyLegacy.legacy.drafts, emptyLegacy.legacy.settings], [0, 0, false]);
+  ok('legacy: a short note for an empty file', !/slide background/.test(legacyNote(emptyLegacy.legacy)));
+
+  // A real Studio backup goes the usual way.
+  const zip = await openBackupForRestore(plain.blob, schema);
+  eq('a .zip Studio backup is opened as before', [zip.legacy, zip.loaded.manifest.format], [null, BACKUP_FORMAT]);
+  // Data URL decoding.
+  const png = dataUrlToBlobOrNull(dataUrl(imageBytes(64, 3, PNG), 'image/png'));
+  eq('data URL -> image with its type and bytes', [png.type, png.size, nodeSha(await bytesOf(png))], ['image/png', 64, nodeSha(imageBytes(64, 3, PNG))]);
+  eq('not a data URL -> no picture', [dataUrlToBlobOrNull('https://example.com/a.png'), dataUrlToBlobOrNull(null), dataUrlToBlobOrNull('data:image/png,plain')], [null, null, null]);
 }
 
 console.log(`\n${pass} passed, ${fail} failed`);

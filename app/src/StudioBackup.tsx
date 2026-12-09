@@ -12,8 +12,8 @@ import { downloadBlob } from './backup';
 import { studioCommit, studioVersion } from './buildInfo';
 import { BrowserStudioStorage } from './studioBackup/browserStorage';
 import {
-  exportStudioBackup, openStudioBackup, compareWithTarget, planRestore, restoreStudioBackup, studioSchema,
-  type Comparison, type LoadedBackup, type RestoreMode,
+  exportStudioBackup, openBackupForRestore, legacyNote, compareWithTarget, planRestore, restoreStudioBackup, studioSchema,
+  type Comparison, type LegacyInfo, type LoadedBackup, type RestoreMode,
 } from './studioBackup';
 
 function megabytes(bytes: number): string {
@@ -21,7 +21,8 @@ function megabytes(bytes: number): string {
   return `${(bytes / 1024 / 1024).toFixed(bytes < 10 * 1024 * 1024 ? 1 : 0)} MB`;
 }
 
-type Pending = { name: string; loaded: LoadedBackup; cmp: Comparison };
+// legacy: set when the file is the older "Export backup" JSON, converted on the way in.
+type Pending = { name: string; size: number; loaded: LoadedBackup; cmp: Comparison; legacy: LegacyInfo | null };
 
 export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<string, unknown> }) {
   const ui = useUI();
@@ -79,11 +80,11 @@ export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<
     setBusy('Checking the file…');
     const storage = new BrowserStudioStorage();
     try {
-      const loaded = await openStudioBackup(file, { onProgress: progress('Checking') });
+      const { loaded, legacy } = await openBackupForRestore(file, schema, { onProgress: progress('Checking') });
       const cmp = await compareWithTarget(loaded, storage, schema, progress('Comparing'));
       setMode('merge');
       setRestoreSecrets(false);
-      setPending({ name: file.name, loaded, cmp });
+      setPending({ name: file.name, size: file.size, loaded, cmp, legacy });
     } catch (e) {
       ui.notify((e as Error).message, { type: 'error', duration: 12000 });
     } finally {
@@ -144,6 +145,7 @@ export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<
           <p className="text-[11px] text-gray-500 leading-relaxed mb-2">
             One .zip with everything this browser saves for the Studio: drafts, library photos, post history, the open
             deck, brand kit and settings. Restore it at the new address. Keys and passwords stay out unless you tick the box.
+            Restore also reads a file from the older “Export backup” button and shows what it would change first.
           </p>
           <label className="flex items-start gap-2 mb-2 cursor-pointer">
             <input
@@ -163,7 +165,7 @@ export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<
           <input
             ref={inputRef}
             type="file"
-            accept=".zip,application/zip"
+            accept=".zip,application/zip,.json,application/json"
             className="hidden"
             data-studio-restore-input
             onChange={(e) => {
@@ -189,8 +191,11 @@ export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<
               <div className="text-[11px] text-gray-300 font-semibold break-all">{pending.name}</div>
               <div className="text-[10px] text-gray-500 leading-relaxed mt-0.5">
                 Made {new Date(m.created_at).toLocaleString()}{m.origin ? ` at ${m.origin.replace(/^https?:\/\//, '')}` : ''}
-                {m.app.commit ? ` · build ${m.app.commit}` : ''} · {megabytes(pending.loaded.file.size)} · checked, every checksum matches
+                {m.app.commit ? ` · build ${m.app.commit}` : ''} · {megabytes(pending.size)} · {pending.legacy ? 'read and checked' : 'checked, every checksum matches'}
               </div>
+              {pending.legacy && (
+                <div className="text-[10px] text-[#F59E0B] leading-relaxed mt-1" data-studio-restore-legacy>{legacyNote(pending.legacy)}</div>
+              )}
 
               <table className="w-full mt-2 text-[11px] text-gray-400">
                 <thead>
