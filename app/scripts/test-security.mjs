@@ -629,6 +629,13 @@ const envEnforce = { FASTLANE_ADMIN_TOKEN: TOKEN, STUDIO_AUTH_MODE: 'enforce' };
     'https://vm.tiktok.com/ZMevil000/': () => new Response(null, { status: 302, headers: { location: 'https://evil.example/landing' } }),
     'https://evil.example/landing': () => new Response(postHtml, { status: 200 }),
     'http://169.254.169.254/latest/meta-data/': () => new Response(postHtml, { status: 200 }),
+    // Pages with no post in them, only a canonical link.
+    'https://www.tiktok.com/@someone/interstitial-ok': () => new Response(`<html><head><link rel="canonical" href="${POST_URL}"></head></html>`, { status: 200 }),
+    'https://www.tiktok.com/@someone/interstitial-evil': () => new Response('<html><head><link rel="canonical" href="https://evil.example/x?u=https://www.tiktok.com/@a/photo/1"></head></html>', { status: 200 }),
+    'https://www.tiktok.com/@someone/interstitial-internal': () => new Response('<html><head><link rel="canonical" href="http://169.254.169.254/latest/?u=https://tiktok.com/@a/video/2"></head></html>', { status: 200 }),
+    'https://www.tiktok.com/@someone/interstitial-userinfo': () => new Response('<html><head><link rel="canonical" href="https://www.tiktok.com/@a/photo/1@evil.example/"></head></html>', { status: 200 }),
+    'https://evil.example/x?u=https://www.tiktok.com/@a/photo/1': () => new Response(postHtml, { status: 200 }),
+    'http://169.254.169.254/latest/?u=https://tiktok.com/@a/video/2': () => new Response(postHtml, { status: 200 }),
   };
   let calls = [];
   const realFetch = globalThis.fetch;
@@ -667,6 +674,15 @@ const envEnforce = { FASTLANE_ADMIN_TOKEN: TOKEN, STUDIO_AUTH_MODE: 'enforce' };
       JSON.stringify(Object.keys(evil.body.diagnostics[0])) === JSON.stringify(['ua', 'status', 'hasBlob', 'scopeKeys', 'resolvedTo', 'finalUrl', 'followedCanonical']));
     const evil2 = await scrape('https://vm.tiktok.com/ZMevil000/');
     ok('scrape short link pointing off-site is not followed', evil2.statusCode === 404 && !calls.some((c) => c.url.includes('evil.example')));
+
+    const canon = await scrape('https://www.tiktok.com/@someone/interstitial-ok');
+    ok('scrape follows a canonical link to a post on tiktok.com (as before)', canon.statusCode === 200 && canon.body.slides.length === 2 && calls.some((c) => c.url === POST_URL));
+    const canonEvil = await scrape('https://www.tiktok.com/@someone/interstitial-evil');
+    ok('scrape does not follow a canonical link on another host that only contains a TikTok address', canonEvil.statusCode === 404 && !calls.some((c) => c.url.includes('evil.example')));
+    const canonInternal = await scrape('https://www.tiktok.com/@someone/interstitial-internal');
+    ok('scrape does not follow a canonical link to an internal address', canonInternal.statusCode === 404 && !calls.some((c) => c.url.includes('169.254')));
+    await scrape('https://www.tiktok.com/@someone/interstitial-userinfo');
+    ok('a canonical link is only ever requested on a tiktok.com host', calls.every((c) => /(^|\.)tiktok\.com$/.test(new URL(c.url).hostname)));
 
     ok('scrape refuses non-TikTok hosts (as before)', (await scrape('https://evil.example/@a/video/1')).statusCode === 400 && (await scrape('https://tiktok.com.evil.example/x')).statusCode === 400 && (await scrape('http://169.254.169.254/')).statusCode === 400 && calls.length === 0);
     ok('scrape refuses non-http schemes', (await scrape('ftp://www.tiktok.com/@a/video/1')).statusCode === 400 && calls.length === 0);

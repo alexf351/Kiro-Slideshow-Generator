@@ -178,8 +178,12 @@ function extractCanonicalPostUrl(html: string): string | null {
   const m = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i);
   if (!m) return null;
   const href = m[1];
-  // Only follow if it points to a single-post page on tiktok.com.
-  if (!/https?:\/\/(www\.)?tiktok\.com\/@[^/]+\/(photo|video)\/\d+/.test(href)) return null;
+  // Only follow if it is a single-post page on tiktok.com: the address has to
+  // start with that, not merely contain it somewhere (a query string on
+  // another host would), and its host has to pass the same test as the
+  // address the caller gave.
+  if (!/^https?:\/\/(www\.)?tiktok\.com\/@[^/]+\/(photo|video)\/\d+/.test(href)) return null;
+  if (!isTikTokUrl(href)) return null;
   return href;
 }
 
