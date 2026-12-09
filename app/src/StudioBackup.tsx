@@ -225,7 +225,9 @@ export default function StudioBackup({ stateDefaults }: { stateDefaults: Record<
               </table>
               <div className="text-[10px] text-gray-500 leading-relaxed mt-1">
                 “Kept” / “Replaced” are items that exist here with different content. Nothing that exists only in this
-                browser is ever deleted. About {megabytes(plan.bytesToWrite)} will be written.
+                browser is ever deleted. {plan.lsWrites.length + plan.idbWrites.length === 0
+                  ? 'Everything in this backup is already here: nothing needs to be written.'
+                  : `About ${megabytes(plan.bytesToWrite)} will be written.`}
               </div>
               {plan.warnings.map((w) => (
                 <div key={w} className="text-[10px] text-[#F59E0B] leading-relaxed mt-1">{w}</div>
