@@ -378,13 +378,13 @@ async function repack(file, mutate, { comment } = {}) {
   // Every localStorage key literal in the app and the engine is one we carry.
   const engine = readFileSync(new URL('../../kiro_slideshow_engine_v3.html', import.meta.url), 'utf8');
   const literals = new Set();
-  const files = ['App.tsx', 'Onboarding.tsx', 'Trends.tsx', 'brandBrain.ts', 'hashtagSets.ts', 'drafts.ts', 'fastlane.ts'];
+  const files = ['App.tsx', 'Onboarding.tsx', 'Trends.tsx', 'brandBrain.ts', 'hashtagSets.ts', 'drafts.ts', 'fastlane.ts', 'growthos/ledger.ts'];
   for (const text of [engine, ...files.map(src)]) {
     for (const m of text.matchAll(/'((?:kiro|iro)_[a-z0-9_]+)'/gi)) literals.add(m[1]);
   }
   const notCarried = Array.from(literals).filter((k) => !/_db$|^kiro_media_bank$/.test(k) && !schema.includeKey(k));
   eq('schema: no storage key in the code falls outside the backup', notCarried, []);
-  ok('schema: the scan saw the known keys', ['kiro_text_overlays', 'kiro_slides_json', 'kiro_tiktok_token', 'kiro_brand_brain', 'kiro_trends_csv', 'iro_onboarded_v1', 'kiro_pref_'].every((k) => literals.has(k)));
+  ok('schema: the scan saw the known keys', ['kiro_text_overlays', 'kiro_slides_json', 'kiro_tiktok_token', 'kiro_brand_brain', 'kiro_trends_csv', 'iro_onboarded_v1', 'kiro_pref_', 'kiro_growthos_ledger'].every((k) => literals.has(k)));
   ok('schema: no sessionStorage, Cache Storage, cookie or service worker in the app', !/sessionStorage|caches\.(open|match)|document\.cookie|serviceWorker/.test(files.map(src).join('\n') + engine));
 }
 

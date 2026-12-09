@@ -173,7 +173,7 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
   // Every committed deck parses and lists.
   const { readdirSync, readFileSync } = await import('node:fs');
   const folder = new URL('../../decks/', import.meta.url).pathname;
-  const files = Object.fromEntries(readdirSync(folder).filter((f) => f.endsWith('.json')).map((f) => [f, readFileSync(folder + f, 'utf8')]));
+  const files = Object.fromEntries(readdirSync(folder).filter((f) => f.endsWith('.json') && !f.endsWith('.growthos.json')).map((f) => [f, readFileSync(folder + f, 'utf8')]));
   const listed = buildReadyDecks(files, {});
   ok('committed decks all list', listed.length === Object.keys(files).length && listed.every((x) => x.preset && x.slideCount > 2));
 }

@@ -6,7 +6,9 @@ import { buildReadyDecks, type ReadyDeck } from './readyDecks';
 // Finished decks committed to the repo's decks/ folder (JSON + optional
 // cover photo), bundled at build time so the list needs no network call.
 const READY_DECKS: ReadyDeck[] = buildReadyDecks(
-  import.meta.glob('../../decks/*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>,
+  // "<deck>.json.growthos.json" is a Growth OS record written next to a deck
+  // (scripts/growthos-deck.mjs), not a deck.
+  import.meta.glob(['../../decks/*.json', '!../../decks/*.growthos.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>,
   import.meta.glob('../../decks/*.{jpg,jpeg,png,webp}', { eager: true, query: '?url', import: 'default' }) as Record<string, string>,
 );
 import Library from './Library';
@@ -34,6 +36,10 @@ import { coerceDesign, DEFAULT_DESIGN, designPayload, ASPECT_KEYS, ASPECTS, type
 import { listDrafts, saveDraft, deleteDraft, duplicateDraft, renameDraft, setDraftSchedule, setDraftPosted, clearPostedDrafts, uniqueCopyName, type Draft } from './drafts';
 import { exportBackup, importBackup, downloadBlob, timestampSlug } from './backup';
 import StudioBackup from './StudioBackup';
+import { buildStudioExportRecord, type LibrarySource } from './growthos/studioRecord';
+import { loadLedger, saveLedger } from './growthos/ledger';
+import { sha256Hex } from './studioBackup/format';
+import { studioCommit } from './buildInfo';
 import { suggestHashtags, parseHashtags } from './insights';
 import { findSimilarHooks, hookLine } from './similarity';
 import { wouldFatigueStreak } from './recentFormats';
@@ -2117,6 +2123,56 @@ export default function App() {
     }
   }
 
+  // The Growth OS creative record for the slide images just captured (see
+  // growthos/studioRecord.ts): which format, hook, caption and photos went
+  // into this piece. It never blocks an export: on any failure this logs one
+  // warning and the export carries on without the record.
+  async function growthOsRecordFor(slides: { name: string; bytes: Uint8Array; mime: string }[]): Promise<string | null> {
+    try {
+      const librarySources: Record<string, LibrarySource | undefined> = {};
+      for (const bg of Object.values(slideBgs)) {
+        if (bg && bg.type === 'media' && !(bg.mediaId in librarySources)) librarySources[bg.mediaId] = (await getItem(bg.mediaId))?.source;
+      }
+      const draft = activeDraftName ? drafts.find((d) => d.name === activeDraftName) : undefined;
+      const randomHex = Array.from(crypto.getRandomValues(new Uint8Array(3)), (b) => b.toString(16).padStart(2, '0')).join('');
+      const out = await buildStudioExportRecord({
+        jsonText, preset, caption, aspect: design.aspect,
+        draft: draft ? { id: draft.id, name: draft.name } : null,
+        nativeTextOverlay,
+        referenceUrl: lastCloneSourceUrl,
+        slides,
+        slideBgs,
+        librarySources,
+        chatStyle: platform,
+        mascot: mascotKey(mascot, variant),
+        brand: { accent: design.accent, background: design.bg, hasWatermark: !!design.watermark },
+        audioNote,
+        toolVersion: studioCommit(),
+        ledger: loadLedger(localStorage),
+        now: new Date(),
+        randomHex,
+        sha256: sha256Hex,
+      });
+      saveLedger(localStorage, out.ledger);
+      return out.text;
+    } catch (e) {
+      console.warn(`Growth OS record skipped: ${(e as Error).message}`);
+      return null;
+    }
+  }
+
+  // The record on its own, for exports that are not the slide ZIP (PDF,
+  // video, phone hand-off): it describes the slide images as captured now.
+  async function handleDownloadGrowthOsRecord() {
+    const slides = await captureTikTokSlides();
+    if (!slides.length) { ui.notify('No slides captured. Hit Render first.', { type: 'error' }); return; }
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const record = await growthOsRecordFor(slides.map((dataUrl, i) => ({ name: `slide-${pad(i + 1)}.jpg`, bytes: dataUrlToBytes(dataUrl), mime: 'image/jpeg' })));
+    if (!record) { ui.notify('Could not build the Growth OS record for this deck.', { type: 'error' }); return; }
+    downloadBlob(new Blob([record], { type: 'application/json' }), `iro_${preset}_${timestampSlug()}.growthos.json`);
+    ui.notify('Growth OS record downloaded.', { type: 'success' });
+  }
+
   // Download every slide as an image, bundled into a single ZIP — for
   // manually uploading the photos to TikTok / Instagram / wherever. The
   // caption rides along as caption.txt so it's one tap to grab everything.
@@ -2135,7 +2191,11 @@ export default function App() {
       // for the first comment, and a checklist.
       const { buildPostingNotes } = await import('./captionAI');
       const credits = await gatherPhotoCredits();
+      const slideFiles = entries.map((e) => ({ name: e.name, bytes: e.data, mime: 'image/jpeg' }));
       entries.push({ name: 'posting.txt', data: new TextEncoder().encode(buildPostingNotes(caption, PRESETS[preset].label, slides.length, audioNote, credits)) });
+      // One extra file for Growth OS; the slides and posting.txt are unchanged.
+      const record = await growthOsRecordFor(slideFiles);
+      if (record) entries.push({ name: 'growthos.json', data: new TextEncoder().encode(record) });
       const blob = makeZip(entries);
       downloadBlob(blob, `iro_${preset}_${timestampSlug()}.zip`);
       ui.notify(`Downloaded ${slides.length} slide image${slides.length === 1 ? '' : 's'}.`, { type: 'success' });
@@ -2909,6 +2969,7 @@ export default function App() {
       { id: 'export-video', section: 'Export', label: 'Export as video', keywords: 'mp4 reel', run: () => handleExportVideo() },
       { id: 'export-pdf', section: 'Export', label: 'Export as PDF', keywords: 'carousel instagram linkedin', run: () => void handleExportPdf() },
       { id: 'export-images', section: 'Export', label: 'Download slides (.zip)', keywords: 'images jpg photos manual upload zip', run: () => void handleDownloadImages() },
+      { id: 'export-growthos', section: 'Export', label: 'Download Growth OS record (.json)', keywords: 'growth os metadata creative record', run: () => void handleDownloadGrowthOsRecord() },
       { id: 'toggle-safezone', section: 'Actions', label: 'Toggle TikTok safe zone guide', keywords: 'crop margins overlay preview', run: () => setSafeZone((v) => !v) },
       { id: 'shortcuts', section: 'Actions', label: 'Keyboard shortcuts', keywords: 'help keys hotkeys cheat sheet', run: () => setShortcutsOpen(true) },
       { id: 'autofill-bg', section: 'Actions', label: 'Auto-fill stock backgrounds', keywords: 'photos openverse images deck free', run: () => void handleAutoFillStockBgs() },
