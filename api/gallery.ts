@@ -5,10 +5,16 @@
 // each slide to save it to Photos, then copy the caption.
 //
 // Requires Vercel Blob enabled (BLOB_READ_WRITE_TOKEN) — same as the TikTok flow.
+//
+// POST writes to public storage, so only the Studio may call it
+// (lib/studio-auth.ts). GET ?d= is the viewer a phone opens from the QR code
+// and stays public; it only reads galleries and slides from THIS project's
+// Blob store.
 
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { put } from '@vercel/blob';
-import { resolveBlobToken, originFromRequest } from '../lib/tiktok.js';
+import { isProjectBlobUrl, ownBlobHost, resolveBlobToken, originFromRequest } from '../lib/tiktok.js';
+import { requireStudioAccess } from '../lib/studio-auth.js';
 
 export const config = { api: { bodyParser: { sizeLimit: '2mb' } } };
 
@@ -54,11 +60,19 @@ ${cap}
 </body></html>`;
 }
 
-function isOwnBlobUrl(u: string): boolean {
-  try { return /\.blob\.vercel-storage\.com$/i.test(new URL(u).hostname); } catch { return false; }
-}
+export type GalleryDeps = {
+  env?: Record<string, string | undefined>;
+  blobToken?: string;
+  ownHost?: string;
+  put?: typeof put;
+  fetchImpl?: typeof fetch;
+};
 
-export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+export async function handle(req: VercelRequest, res: VercelResponse, deps: GalleryDeps = {}): Promise<void> {
+  const blobTokenNow = deps.blobToken ?? resolveBlobToken();
+  const ownHost = deps.ownHost ?? ownBlobHost(blobTokenNow);
+  const isOwnBlobUrl = (u: unknown): boolean => isProjectBlobUrl(u, ownHost);
+
   // GET: render the gallery page itself. Vercel Blob refuses to serve HTML
   // inline (forces a download as an anti-abuse measure), so we keep only the
   // DATA in Blob and serve the actual page from our own domain — where we
@@ -67,13 +81,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     const src = typeof req.query.d === 'string' ? req.query.d : '';
     if (!isOwnBlobUrl(src)) { res.status(400).send('Bad or missing gallery link.'); return; }
     try {
-      const r = await fetch(src);
+      const r = await (deps.fetchImpl || fetch)(src);
       if (!r.ok) { res.status(404).send('This gallery was not found (it may have expired).'); return; }
       const data = (await r.json()) as { images?: unknown; caption?: unknown };
       const images = Array.isArray(data.images) ? (data.images as string[]).filter(isOwnBlobUrl) : [];
       const caption = typeof data.caption === 'string' ? data.caption : '';
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('Content-Disposition', 'inline');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
       res.status(200).send(galleryHtml(images, caption));
     } catch {
       res.status(500).send('Could not load this gallery.');
@@ -82,7 +97,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   }
 
   if (req.method !== 'POST') { res.status(405).json({ error: 'GET or POST only' }); return; }
-  const blobToken = resolveBlobToken();
+  if (!requireStudioAccess(req, res, deps.env)) return;
+  const blobToken = blobTokenNow;
   if (!blobToken) {
     res.status(501).json({ error: 'Vercel Blob is not enabled on this project (no BLOB_READ_WRITE_TOKEN).' });
     return;
@@ -102,7 +118,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     // turns it into the page. Return a viewer URL on our own domain so the QR
     // opens a real inline page on the phone.
     const id = `gallery/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.json`;
-    const blob = await put(id, JSON.stringify({ images, caption }), {
+    const blob = await (deps.put || put)(id, JSON.stringify({ images, caption }), {
       access: 'public', contentType: 'application/json', addRandomSuffix: false, token: blobToken,
     });
     const viewer = `${originFromRequest(req)}/api/gallery?d=${encodeURIComponent(blob.url)}`;
@@ -110,4 +126,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   } catch (e) {
     res.status(500).json({ error: `Gallery publish failed: ${(e as Error).message}` });
   }
+}
+
+export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+  await handle(req, res);
 }

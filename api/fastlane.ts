@@ -11,6 +11,7 @@
 // With neither token set, the routes stay locked.
 //
 //   GET  ?op=status                       → what's configured + your access level
+//                                           (+ the Studio lock's state, see lib/studio-auth.ts)
 //   GET  ?op=connections                  → connected social accounts
 //   GET  ?op=posts&limit=&cursor=         → recent posts
 //   GET  ?op=post&id=                     → one post
@@ -41,6 +42,7 @@ import {
   scrubMessage,
   type FastlaneResult,
 } from '../lib/fastlane.js';
+import { studioStatus } from '../lib/studio-auth.js';
 
 export const config = { api: { bodyParser: { sizeLimit: '100kb' } } };
 
@@ -92,6 +94,10 @@ export async function handle(req: VercelRequest, res: VercelResponse, fetchImpl:
         adminTokenTooShort: !!env.adminToken && env.adminToken.length < MIN_TOKEN_LEN,
         readTokenSet: !!env.readToken,
         access,
+        // The Studio's own upload / gallery / image-proxy lock
+        // (lib/studio-auth.ts): its mode, and whether the password this
+        // browser sent would pass it. Booleans and names only.
+        studio: studioStatus(req),
       },
     });
     return;

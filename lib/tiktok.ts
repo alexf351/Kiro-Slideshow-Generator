@@ -46,6 +46,35 @@ export function resolveBlobToken(): string {
   return '';
 }
 
+// The public host of THIS project's Blob store, e.g.
+// "ab12cd34.public.blob.vercel-storage.com". A read-write token is
+// "vercel_blob_rw_<storeId>_<secret>" and the store's public URLs live on
+// "<storeId>.public.blob.vercel-storage.com" (the same rule @vercel/blob uses
+// to build URLs). Returns '' when there is no token or it has another shape.
+// Only the store id is read; the secret part is never used or returned.
+export function ownBlobHost(token: string = resolveBlobToken()): string {
+  const parts = String(token || '').split('_');
+  if (parts.length < 5 || parts[0] !== 'vercel' || parts[1] !== 'blob' || parts[2] !== 'rw') return '';
+  const storeId = parts[3];
+  return /^[A-Za-z0-9]{6,}$/.test(storeId) ? `${storeId.toLowerCase()}.public.blob.vercel-storage.com` : '';
+}
+
+// True when `raw` is an https URL in this project's own public Blob store.
+// Anyone can open a Blob store of their own on the same parent domain, so
+// "some *.blob.vercel-storage.com host" is not enough to trust a URL. If the
+// store host can't be worked out (ownHost ''), this falls back to accepting
+// any public Blob store host, which is what the endpoints did before; callers
+// must not rely on the content being ours in that case.
+export function isProjectBlobUrl(raw: unknown, ownHost: string = ownBlobHost()): boolean {
+  if (typeof raw !== 'string' || raw.length > 2048) return false;
+  let u: URL;
+  try { u = new URL(raw); } catch { return false; }
+  if (u.protocol !== 'https:' || u.username || u.password || u.port) return false;
+  const h = u.hostname.toLowerCase();
+  if (ownHost) return h === ownHost;
+  return /^[a-z0-9]+\.public\.blob\.vercel-storage\.com$/.test(h);
+}
+
 // The publicly-reachable origin of this deployment, e.g.
 // https://kiro-slideshow-generator.vercel.app — derived from the request so
 // it works on previews and the production domain alike.

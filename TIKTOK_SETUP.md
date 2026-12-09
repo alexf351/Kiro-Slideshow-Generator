@@ -69,3 +69,8 @@ React  ──POST /api/tiktok/upload──▶ Vercel Blob ──▶ media URL on
 React  ──POST /api/tiktok/post────▶ TikTok Content Posting API (PULL_FROM_URL)
 TikTok ──GET  /api/tiktok/media──▶ streams each slide back from Blob
 ```
+
+`/api/tiktok/upload` and the gallery's publish step only answer the Studio
+itself (see **Studio lock** in `FASTLANE_SETUP.md`). `/api/tiktok/media` stays
+public for TikTok, and only serves JPEG / PNG / WebP slides from this project's
+own Blob store.

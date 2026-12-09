@@ -12,6 +12,8 @@
 //   Pixabay:  https://pixabay.com/api/docs/
 //   Openverse: no key required.
 
+import { studioFetch } from './studioFetch';
+
 export type StockProvider = 'openverse' | 'wikimedia' | 'artic' | 'pexels' | 'unsplash' | 'pixabay';
 
 // Providers whose image bytes aren't reliably CORS-enabled — fetch those
@@ -93,13 +95,13 @@ export function pickBestStockPhoto(photos: StockPhoto[], rng: () => number = Mat
 
 // Fetch with a couple of retries on transient throttling/overload (429 / 5xx)
 // and network blips — free stock tiers rate-limit easily.
-async function fetchRetry(url: string, init?: RequestInit): Promise<Response> {
+async function fetchRetry(url: string, init?: RequestInit, doFetch: (u: string, i?: RequestInit) => Promise<Response> = fetch): Promise<Response> {
   const maxAttempts = 3;
   let last: Response | null = null;
   for (let a = 0; a < maxAttempts; a++) {
     let res: Response;
     try {
-      res = await fetch(url, init);
+      res = await doFetch(url, init);
     } catch (e) {
       if (a < maxAttempts - 1) { await new Promise((r) => setTimeout(r, 800 * (a + 1))); continue; }
       throw e;
@@ -369,7 +371,8 @@ export async function searchStock(
 export async function fetchStockBlob(photo: StockPhoto): Promise<Blob> {
   const direct = !PROXY_BLOB[photo.provider];
   const target = direct ? photo.fullUrl : `/api/proxy-image?url=${encodeURIComponent(photo.fullUrl)}`;
-  const res = await fetchRetry(target);
+  // The proxy is one of the Studio's locked endpoints; a provider's own CDN is not.
+  const res = direct ? await fetchRetry(target) : await fetchRetry(target, undefined, studioFetch);
   if (!res.ok) throw new StockApiError(`Image download failed (${res.status})`, res.status);
   return await res.blob();
 }

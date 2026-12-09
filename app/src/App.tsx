@@ -53,6 +53,7 @@ import { extractStockQuery, cleanLabelForQuery } from './stockKeywords';
 import { listSets, saveSet, deleteSet, formatTags, type HashtagSet } from './hashtagSets';
 import { encodePost, decodePost } from './postShare';
 import { useUI } from './ui';
+import { studioFetch } from './studioFetch';
 import CommandPalette, { type Command } from './CommandPalette';
 import Onboarding, { shouldOnboard } from './Onboarding';
 import EmojiPicker from './EmojiPicker';
@@ -1272,7 +1273,7 @@ export default function App() {
     }
     setEditingBg((prev) => ({ ...prev, [slideKey]: true }));
     try {
-      const res = await fetch(`/api/proxy-image?url=${encodeURIComponent(trimmed)}`);
+      const res = await studioFetch(`/api/proxy-image?url=${encodeURIComponent(trimmed)}`);
       if (!res.ok) {
         let detail = '';
         try {
@@ -1977,7 +1978,7 @@ export default function App() {
     for (let a = 0; a < max; a++) {
       let res: Response;
       try {
-        res = await fetch('/api/tiktok/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ dataUrl }) });
+        res = await studioFetch('/api/tiktok/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ dataUrl }) });
       } catch (e) {
         if (a < max - 1) { await new Promise((r) => setTimeout(r, backoffMs(a))); continue; }
         throw e;
@@ -2033,7 +2034,7 @@ export default function App() {
         blobUrls.push(ud.blobUrl);
       }
       setPhoneBusy('Building your phone page…');
-      const gr = await fetch('/api/gallery', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ images: blobUrls, caption }) });
+      const gr = await studioFetch('/api/gallery', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ images: blobUrls, caption }) });
       const gd = await gr.json();
       if (!gr.ok) throw new Error(gd.error || 'Could not publish the gallery.');
       const QRCode = (await import('qrcode')).default;
@@ -2289,7 +2290,7 @@ export default function App() {
     // Inline the bytes as a data URL. A raw mzstatic URL would display fine but
     // taint the html2canvas canvas, so the icon would silently drop out of the
     // exported slides — same reason stock photos go through the proxy.
-    const img = await fetch(`/api/proxy-image?url=${encodeURIComponent(hit.icon)}`);
+    const img = await studioFetch(`/api/proxy-image?url=${encodeURIComponent(hit.icon)}`);
     if (!img.ok) throw new Error(`Couldn't download the ${name} icon.`);
     return await blobToDataUrl(await img.blob());
   }

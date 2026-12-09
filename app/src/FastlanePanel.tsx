@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useUI } from './ui';
 import {
   PANEL_TOKEN_KEY,
+  studioLockNote,
   FastlaneError,
   compactNumber,
   fastlaneCall,
@@ -301,6 +302,8 @@ export default function FastlanePanel({ defaultCaption, getDeckSources, onRemix,
   if (status?.adminTokenTooShort) setupMsgs.push('FASTLANE_ADMIN_TOKEN is too short. Make it at least 16 characters, then redeploy.');
   if (status && !status.adminTokenSet) setupMsgs.push('Add FASTLANE_ADMIN_TOKEN too (a long password you make up, 16+ characters). It locks these routes so only you can use them.');
 
+  const lockNote = studioLockNote(status, !!token);
+
   return (
     <div className="flex flex-col gap-4">
       <p className="text-xs text-gray-500 leading-relaxed">
@@ -316,6 +319,8 @@ export default function FastlanePanel({ defaultCaption, getDeckSources, onRemix,
           {setupMsgs.map((m) => <div key={m}>{m}</div>)}
         </div>
       )}
+
+      {lockNote && <div className="text-[10px] text-gray-500 leading-relaxed">{lockNote}</div>}
 
       {/* Panel token */}
       {!token ? (
