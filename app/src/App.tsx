@@ -33,6 +33,7 @@ import { GRADIENTS, SOLID_BGS } from './gradients';
 import { coerceDesign, DEFAULT_DESIGN, designPayload, ASPECT_KEYS, ASPECTS, type BrandDesign } from './design';
 import { listDrafts, saveDraft, deleteDraft, duplicateDraft, renameDraft, setDraftSchedule, setDraftPosted, clearPostedDrafts, uniqueCopyName, type Draft } from './drafts';
 import { exportBackup, importBackup, downloadBlob, timestampSlug } from './backup';
+import StudioBackup from './StudioBackup';
 import { suggestHashtags, parseHashtags } from './insights';
 import { findSimilarHooks, hookLine } from './similarity';
 import { wouldFatigueStreak } from './recentFormats';
@@ -205,6 +206,13 @@ function loadPersisted(): Persisted {
       };
     }
   } catch {}
+  return defaultPersisted();
+}
+
+// What a browser that has never saved anything starts with. Also handed to
+// the full backup's restore, so it can tell "still the factory default" from
+// "something the user made" when merging.
+function defaultPersisted(): Persisted {
   return {
     mascot: 'platinum',
     variant: 'base',
@@ -226,6 +234,7 @@ function loadPersisted(): Persisted {
     attrPresets: { ...DEFAULT_ATTR_PRESETS },
   };
 }
+const PERSISTED_DEFAULTS: Record<string, unknown> = defaultPersisted();
 
 // Strip wrappers like `const SLIDES =` / `;` / ```json fences before JSON.parse.
 // Small per-UI-preference store (separate from the main persisted state blob).
@@ -4862,6 +4871,7 @@ export default function App() {
               >
                 ⤓ Export performance CSV
               </button>
+              <StudioBackup stateDefaults={PERSISTED_DEFAULTS} />
             </div>
 
             <label className="flex flex-col gap-1.5 mb-3">
