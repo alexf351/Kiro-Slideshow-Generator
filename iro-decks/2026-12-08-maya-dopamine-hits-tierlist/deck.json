@@ -1,0 +1,12 @@
+{"hue":35,"flip":false,
+ "cover":["tier list of","Dopamine","hits"],
+ "header":"prove me wrong","footer":"what's your cheapest hit?",
+ "subs":["earned, lasts","strong","solid","borrowed","cheap","drains you"],
+ "tiers":[
+  [{"icon":"flexed_biceps","label":"a hard\nworkout"},{"icon":"books","label":"finishing\na book"},{"icon":"national_park","label":"a day\noutside"},{"icon":"iro","label":"5 min of learning\n(apps like Iro)","max":90}],
+  [{"icon":"cooking","label":"cooking\na real meal"},{"icon":"ice","label":"a cold plunge"},{"icon":"broom","label":"a clean room"},{"icon":"woman_dancing","label":"dancing alone"}],
+  [{"icon":"sun","label":"sunlight"},{"icon":"musical_notes","label":"a full album"},{"icon":"dog_face","label":"time with\na dog"},{"icon":"bathtub","label":"a long bath"}],
+  [{"icon":"cup_with_straw","label":"iced coffee"},{"icon":"shopping_bags","label":"shopping"},{"icon":"candy","label":"sugar"},{"icon":"shopping_cart","label":"impulse buys"}],
+  [{"icon":"hamburger","label":"junk food"},{"icon":"instagram","label":"likes"},{"icon":"television","label":"binge-watching"},{"icon":"bell","label":"notifications"}],
+  [{"icon":"reels","label":"endless reels"},{"icon":"eyes","label":"checking\nhis stories"},{"icon":"credit_card","label":"2am online\nshopping"},null]
+ ]}
