@@ -34,7 +34,7 @@ import CropAdjust, { DEFAULT_CROP, type CropValue } from './CropAdjust';
 import { GRADIENTS, SOLID_BGS } from './gradients';
 import { coerceDesign, DEFAULT_DESIGN, designPayload, ASPECT_KEYS, ASPECTS, type BrandDesign } from './design';
 import { listDrafts, saveDraft, deleteDraft, duplicateDraft, renameDraft, setDraftSchedule, setDraftPosted, clearPostedDrafts, uniqueCopyName, type Draft } from './drafts';
-import { exportBackup, importBackup, downloadBlob, timestampSlug } from './backup';
+import { exportBackup, importBackup, downloadBlob, timestampSlug, IMPORT_BACKUP_WARNING } from './backup';
 import StudioBackup from './StudioBackup';
 import { buildStudioExportRecord, type LibrarySource } from './growthos/studioRecord';
 import { loadLedger, saveLedger } from './growthos/ledger';
@@ -837,7 +837,7 @@ export default function App() {
   }
 
   async function handleImportBackup(file: File) {
-    if (!(await ui.confirm({ title: 'Restore backup', message: 'This merges saved posts + settings into this browser. Your API keys are kept.', confirmLabel: 'Restore' }))) return;
+    if (!(await ui.confirm({ title: 'Import backup', message: IMPORT_BACKUP_WARNING, confirmLabel: 'Import and replace', danger: true }))) return;
     try {
       const text = await file.text();
       const r = await importBackup(text);

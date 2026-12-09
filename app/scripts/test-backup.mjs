@@ -906,6 +906,16 @@ const jsonBlob = (o) => new Blob([typeof o === 'string' ? o : JSON.stringify(o)]
   eq('legacy: an empty older file is a valid, empty backup', [emptyLegacy.loaded.manifest.counts.entries, emptyLegacy.legacy.drafts, emptyLegacy.legacy.settings], [0, 0, false]);
   ok('legacy: a short note for an empty file', !/slide background/.test(legacyNote(emptyLegacy.legacy)));
 
+  // The older "Import backup" button says what it replaces before it does.
+  {
+    const backupSrc = src('backup.ts'), appSrc = src('App.tsx');
+    const warning = /IMPORT_BACKUP_WARNING =([\s\S]*?);\n/.exec(backupSrc)?.[1] || '';
+    ok('older Import: the confirm names what is replaced, what is kept, and points to Restore', /replaced by the ones in the file/.test(warning) && /Posts with the same id are replaced/.test(warning) && /API keys are kept/.test(warning) && /Restore…/.test(warning));
+    ok('older Import: the button shows that text as a danger confirm', /message: IMPORT_BACKUP_WARNING,[^\n]*danger: true/.test(appSrc) && !/This merges saved posts \+ settings/.test(appSrc));
+    // The claim matches the code it describes: non-key settings from the file win.
+    ok('older Import: (the code it describes) non-key settings from the file overwrite the current ones', /if \(!API_KEY_FIELDS\.includes\(k\)\) merged\[k\] = v;/.test(backupSrc));
+  }
+
   // A real Studio backup goes the usual way.
   const zip = await openBackupForRestore(plain.blob, schema);
   eq('a .zip Studio backup is opened as before', [zip.legacy, zip.loaded.manifest.format], [null, BACKUP_FORMAT]);

@@ -123,6 +123,14 @@ export async function exportBackup(): Promise<Blob> {
   return new Blob([JSON.stringify(file)], { type: 'application/json' });
 }
 
+// What importBackup() below really does, said before it does it. Shown in the
+// confirm of the "Import backup" button.
+export const IMPORT_BACKUP_WARNING =
+  'The deck open in the editor, its caption, the brand kit and the editor settings in this browser are replaced by the ones in the file. ' +
+  'Posts with the same id are replaced too. Drafts, hashtag sets and favourites already here are kept, and missing ones are added. ' +
+  'Your API keys are kept.\n\n' +
+  'To see what would change first, or to keep what is open here, cancel and use "Restore…" under "Move to a new address": it reads this file too.';
+
 export type ImportResult = { posts: number; settingsRestored: boolean };
 
 // Restore a backup. Posts are merged by id (idempotent). Settings are
