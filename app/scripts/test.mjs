@@ -727,5 +727,109 @@ const eq = (n, a, b) => ok(n + ` (got ${JSON.stringify(a)})`, JSON.stringify(a) 
   ok('ready deck file', rf.title === 'T' && rf.caption === 'cap' && rf.ctaAt === 3);
 }
 
+// ---- basePath: the app's own addresses follow the Vite base ----
+// At the site root (the original deployment) nothing may change. Under a
+// folder (the Studio inside Growth OS) the API calls and public files move
+// with it. No request leaves this file: fetch is replaced.
+{
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const { basePrefix, withBase, apiUrl, assetUrl, isMounted, TIKTOK_CONNECT_MOUNTED_MESSAGE } = await load('basePath.ts');
+  const FOLDER = '/studio/slideshow/app/';
+  const PREFIX = '/studio/slideshow/app';
+  const OWN = [
+    '/api/app-icon?q=notion', '/api/fastlane?op=status', '/api/gallery', '/api/generate?op=status',
+    '/api/proxy-image?url=https%3A%2F%2Fimg.example.com%2Fa.png', '/api/proxy-tiktok-image', '/api/scrape-tiktok',
+    '/api/tiktok/auth-url', '/api/tiktok/post', '/api/tiktok/upload',
+    '/bronze-kiro.webp', '/bronze-kiro-splash.png', '/gold-kiro-waving.webp', '/iro/penguin-clay-reference.jpg',
+  ];
+  const FOREIGN = ['https://img.example.com/api/a.png', '//evil.example/api/x', 'api/x', './x.png', 'data:image/png;base64,AAAA', 'blob:https://a.example/1', ''];
+  eq('base: the root and non-path bases add nothing', ['/', '', ' / ', './', 'https://cdn.example/x/', '//cdn.example/x/'].map((b) => basePrefix(b)), ['', '', '', '', '', '']);
+  eq('base: a folder, with or without the trailing slash', [FOLDER, PREFIX, '/x//'].map((b) => basePrefix(b)), [PREFIX, PREFIX, '/x']);
+  eq('base "/": every own address is byte for byte what it was', OWN.map((p) => withBase(p, '/')), OWN);
+  eq('base unknown (not a Vite build): unchanged', OWN.map((p) => apiUrl(p)), OWN);
+  eq('base folder: every own address moves under it', OWN.map((p) => assetUrl(p, FOLDER)), OWN.map((p) => PREFIX + p));
+  eq('base folder: other hosts and relative paths are left alone', FOREIGN.map((p) => withBase(p, FOLDER)), FOREIGN);
+  ok('base: isMounted', !isMounted('/') && !isMounted() && isMounted(FOLDER));
+  ok('base: the TikTok note names the original Studio and no address', /original Studio/.test(TIKTOK_CONNECT_MOUNTED_MESSAGE) && !/https?:\/\//.test(TIKTOK_CONNECT_MOUNTED_MESSAGE));
+
+  // The modules that call the API, bundled once the way each kind of build sees them.
+  async function loadWithBase(rel, base) {
+    const out = await esbuild.build({
+      entryPoints: [new URL(`../src/${rel}`, import.meta.url).pathname],
+      bundle: true, platform: 'node', format: 'esm', write: false, plugins: [rawStub],
+      define: { 'import.meta.env': JSON.stringify({ BASE_URL: base }) },
+    });
+    const file = join(dir, `${rel.replace(/[\/.]/g, '_')}_base${base.length}.mjs`);
+    writeFileSync(file, out.outputFiles[0].text);
+    return import(pathToFileURL(file).href);
+  }
+  const realFetch = globalThis.fetch;
+  const had = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  const store = { kiro_fastlane_panel_token: 'panel-password-for-tests-0001' };
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: (k) => (k in store ? store[k] : null) } });
+  let calls = [];
+  globalThis.fetch = async (u, init) => { calls.push({ url: String(u), init }); return new Response('{"data":{}}', { status: 200, headers: { 'content-type': 'application/json' } }); };
+  const header = (c, name) => (c.init && c.init.headers ? new Headers(c.init.headers).get(name) : null);
+  try {
+    for (const [base, prefix, label] of [['/', '', 'root'], [FOLDER, PREFIX, 'folder']]) {
+      const sf = await loadWithBase('studioFetch.ts', base);
+      const fl = await loadWithBase('fastlane.ts', base);
+      const gen = await loadWithBase('generate.ts', base);
+      const tc = await loadWithBase('tiktokClone.ts', base);
+      calls = [];
+      await sf.studioFetch('/api/proxy-image?url=x');
+      await sf.studioFetch('/api/tiktok/upload', { method: 'POST', body: '{}' });
+      await sf.studioFetch('https://images.example.com/photos/1.jpg');
+      await fl.fastlaneCall('status', 'tok');
+      await gen.genCall('status', 'tok');
+      await tc.scrapeTikTok('https://www.tiktok.com/@a/photo/1');
+      await tc.fetchProxiedImage('https://p16.example.com/a.jpg');
+      eq(`base ${label}: the addresses the app really requests`, calls.map((c) => c.url), [
+        `${prefix}/api/proxy-image?url=x`,
+        `${prefix}/api/tiktok/upload`,
+        'https://images.example.com/photos/1.jpg',
+        `${prefix}/api/fastlane?op=status`,
+        `${prefix}/api/generate?op=status`,
+        `${prefix}/api/scrape-tiktok?url=https%3A%2F%2Fwww.tiktok.com%2F%40a%2Fphoto%2F1`,
+        `${prefix}/api/proxy-tiktok-image?url=https%3A%2F%2Fp16.example.com%2Fa.jpg`,
+      ]);
+      eq(`base ${label}: the panel password still goes to the locked endpoints only`, calls.slice(0, 3).map((c) => header(c, 'x-studio-token')), ['panel-password-for-tests-0001', 'panel-password-for-tests-0001', null]);
+      eq(`base ${label}: the penguin reference file`, gen.PENGUIN_REF_PATH, `${prefix}/iro/penguin-clay-reference.jpg`);
+      ok(`base ${label}: the path test still reads the plain /api/ form`, sf.isStudioApiPath('/api/gallery') && !sf.isStudioApiPath(`${PREFIX}/api/gallery`));
+    }
+
+    // A site the Studio is mounted in answers 401 with its own text when its login has ended.
+    const sf = await loadWithBase('studioFetch.ts', FOLDER);
+    const events = [];
+    const hadWindow = Object.getOwnPropertyDescriptor(globalThis, 'window');
+    Object.defineProperty(globalThis, 'window', { configurable: true, value: { dispatchEvent: (e) => { events.push(e); return true; } } });
+    try {
+      globalThis.fetch = async () => new Response(JSON.stringify({ error: 'Sign in again.', code: 'signed_out' }), { status: 401, headers: { 'content-type': 'application/json' } });
+      await sf.studioFetch('/api/gallery', { method: 'POST' });
+      ok('base folder: a signed-out answer shows the site\'s own text, not the panel hint', events.length === 1 && events[0].detail.message === 'Sign in again.');
+    } finally {
+      if (hadWindow) Object.defineProperty(globalThis, 'window', hadWindow); else delete globalThis.window;
+    }
+  } finally {
+    globalThis.fetch = realFetch;
+    if (had) Object.defineProperty(globalThis, 'localStorage', had); else delete globalThis.localStorage;
+  }
+
+  // No call site may go around the helper: a literal fetch('/api/...') would
+  // be right at the root and wrong under a folder.
+  const srcDir = new URL('../src/', import.meta.url);
+  const files = readdirSync(srcDir).filter((f) => /\.tsx?$/.test(f));
+  const direct = [];
+  const rootFiles = [];
+  for (const f of files) {
+    const text = readFileSync(new URL(f, srcDir), 'utf8');
+    if (/\bfetch\(\s*[`'"]\/api\//.test(text)) direct.push(f);
+    // A public file named by a root path outside assetUrl()/apiUrl().
+    if (f !== 'basePath.ts' && /(?<!Url\()[`'"]\/[\w${}./-]*\.(?:webp|png|jpe?g|svg|gif)[`'"]/.test(text)) rootFiles.push(f);
+  }
+  eq('base: no fetch("/api/...") outside the helper', direct, []);
+  eq('base: no public file addressed from the root outside the helper', rootFiles, []);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

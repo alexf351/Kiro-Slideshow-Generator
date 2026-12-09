@@ -8,6 +8,8 @@
 // normalizers read those first and keep a few other spellings as fallbacks. The panel also has a
 // "raw JSON" view for anything they miss.
 
+import { apiUrl } from './basePath';
+
 export const PANEL_TOKEN_KEY = 'kiro_fastlane_panel_token';
 export const TOKEN_HEADER = 'x-fastlane-panel-token';
 
@@ -230,7 +232,7 @@ export async function fastlaneCall<T = unknown>(
   if (opts.body !== undefined) headers['Content-Type'] = 'application/json';
   let r: Response;
   try {
-    r = await fetch(`/api/fastlane?${qs.toString()}`, {
+    r = await fetch(apiUrl(`/api/fastlane?${qs.toString()}`), {
       method: opts.method || 'GET',
       headers,
       body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined,

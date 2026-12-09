@@ -40,6 +40,7 @@ import { buildStudioExportRecord, type LibrarySource } from './growthos/studioRe
 import { loadLedger, saveLedger } from './growthos/ledger';
 import { sha256Hex } from './studioBackup/format';
 import { studioCommit } from './buildInfo';
+import { apiUrl, assetUrl, isMounted, TIKTOK_CONNECT_MOUNTED_MESSAGE } from './basePath';
 import { suggestHashtags, parseHashtags } from './insights';
 import { findSimilarHooks, hookLine } from './similarity';
 import { wouldFatigueStreak } from './recentFormats';
@@ -94,10 +95,10 @@ const VARIANTS_BY_TIER: Record<Mascot, string[]> = {
 
 // Filename resolver for the sharp source assets served by Vite at the site root.
 function variantAssetPath(tier: Mascot, variant: string): string {
-  if (variant === 'base') return `/${tier}-kiro.webp`;
+  if (variant === 'base') return assetUrl(`/${tier}-kiro.webp`);
   // bronze-splash is the only non-webp variant on disk.
-  if (tier === 'bronze' && variant === 'splash') return '/bronze-kiro-splash.png';
-  return `/${tier}-kiro-${variant}.webp`;
+  if (tier === 'bronze' && variant === 'splash') return assetUrl('/bronze-kiro-splash.png');
+  return assetUrl(`/${tier}-kiro-${variant}.webp`);
 }
 
 // Composes the MASCOTS key used by the engine: base → tier only (backward-compat),
@@ -1947,9 +1948,10 @@ export default function App() {
   // OAuth-connect a TikTok account via a popup. The /api/tiktok/callback
   // page postMessages the access token back to us.
   async function connectTikTok(): Promise<boolean> {
+    if (isMounted()) { setTtStatus({ kind: 'err', msg: TIKTOK_CONNECT_MOUNTED_MESSAGE }); return false; }
     setTtStatus({ kind: 'connecting', msg: 'Opening TikTok…' });
     try {
-      const r = await fetch('/api/tiktok/auth-url');
+      const r = await fetch(apiUrl('/api/tiktok/auth-url'));
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'TikTok is not configured on this deployment.');
       const popup = window.open(d.url, 'tiktok-auth', 'width=560,height=760');
@@ -2021,7 +2023,7 @@ export default function App() {
         mediaUrls.push(ud.mediaUrl);
       }
       setTtStatus({ kind: 'sending', msg: 'Sending to your TikTok inbox…' });
-      const pr = await fetch('/api/tiktok/post', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ accessToken: token, mediaUrls, caption }) });
+      const pr = await fetch(apiUrl('/api/tiktok/post'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ accessToken: token, mediaUrls, caption }) });
       const pd = await pr.json();
       if (!pr.ok) {
         if (pr.status === 401 || pd.code === 'access_token_invalid') disconnectTikTok();
@@ -2348,7 +2350,7 @@ export default function App() {
   // and sourcing them by hand is the slowest part of building those posts.
   // Proxied through /api/app-icon (Apple's search endpoint sends no CORS).
   async function fetchAppIconUrl(name: string): Promise<string> {
-    const res = await fetch(`/api/app-icon?q=${encodeURIComponent(name)}`);
+    const res = await fetch(apiUrl(`/api/app-icon?q=${encodeURIComponent(name)}`));
     if (!res.ok) {
       const msg = await res.json().catch(() => null);
       throw new Error((msg as { error?: string } | null)?.error || `Lookup failed (${res.status}).`);
@@ -3509,7 +3511,7 @@ export default function App() {
                     className={tileBase + ' ' + (selected ? tileSelected : tileIdle)}
                   >
                     <img
-                      src={`/${m}-kiro.webp`}
+                      src={assetUrl(`/${m}-kiro.webp`)}
                       alt={`${m} iro`}
                       className={
                         'w-20 h-20 md:w-36 md:h-36 object-contain transition-transform duration-200 ' +

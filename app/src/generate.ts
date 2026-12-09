@@ -4,12 +4,13 @@
 // Fastlane panel uses, saved under the same localStorage key).
 
 import { PANEL_TOKEN_KEY as FASTLANE_PANEL_TOKEN_KEY } from './fastlane';
+import { apiUrl, assetUrl } from './basePath';
 
 export const PANEL_TOKEN_KEY = FASTLANE_PANEL_TOKEN_KEY;
 export const TOKEN_HEADER = 'x-generate-panel-token';
 
 // Public on the deployed site, so Sume can fetch it as a reference image.
-export const PENGUIN_REF_PATH = '/iro/penguin-clay-reference.jpg';
+export const PENGUIN_REF_PATH = assetUrl('/iro/penguin-clay-reference.jpg');
 
 export type GenStatus = {
   sumeKeySet: boolean;
@@ -63,7 +64,7 @@ export async function genCall<T = unknown>(
   if (opts.body !== undefined) headers['Content-Type'] = 'application/json';
   let r: Response;
   try {
-    r = await fetch(`/api/generate?${qs.toString()}`, {
+    r = await fetch(apiUrl(`/api/generate?${qs.toString()}`), {
       method: opts.method || (opts.body !== undefined ? 'POST' : 'GET'),
       headers,
       body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined,
