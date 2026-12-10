@@ -9,6 +9,7 @@
 // to another host.
 
 import { PANEL_TOKEN_KEY } from './fastlane';
+import { apiUrl } from './basePath';
 
 export const STUDIO_TOKEN_HEADER = 'x-studio-token';
 export const STUDIO_LOCKED_EVENT = 'studio-locked';
@@ -44,12 +45,13 @@ function announceLocked(message: string): void {
 }
 
 export async function studioFetch(input: string, init?: RequestInit): Promise<Response> {
-  const res = await fetch(input, withStudioToken(input, init));
+  const res = await fetch(apiUrl(input), withStudioToken(input, init));
   if (res.status === 401 && isStudioApiPath(input)) {
     let message = STUDIO_LOCKED_MESSAGE;
     try {
       const j = (await res.clone().json()) as { error?: unknown; code?: unknown };
-      if (j && j.code === 'studio_locked' && typeof j.error === 'string' && j.error) message = j.error.slice(0, 300);
+      // 'signed_out' is the answer of a site the Studio is mounted in (Growth OS) when its own login has ended.
+      if (j && (j.code === 'studio_locked' || j.code === 'signed_out') && typeof j.error === 'string' && j.error) message = j.error.slice(0, 300);
     } catch { /* not JSON: keep the default text */ }
     announceLocked(message);
   }

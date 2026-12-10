@@ -10,6 +10,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useUI } from './ui';
 import { studioFetch } from './studioFetch';
+import { isMounted } from './basePath';
 import {
   OPENAI_IMAGE_MODELS,
   OPENAI_TEXT_MODELS,
@@ -133,7 +134,8 @@ export default function GeneratePanel({
   async function refsFor(p: Provider): Promise<Ref[]> {
     const refs: Ref[] = [];
     if (usePenguin) {
-      if (p === 'sume') refs.push({ url: penguinUrl });
+      // Mounted in another site (Growth OS) the file sits behind that site's login, where Sume cannot fetch it: send the image itself.
+      if (p === 'sume' && !isMounted()) refs.push({ url: penguinUrl });
       else {
         const b = await (await fetch(PENGUIN_REF_PATH)).blob();
         refs.push({ dataUrl: await blobToRefDataUrl(b) });

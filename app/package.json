@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "check:presets": "node scripts/check-presets.mjs",
-    "test": "node scripts/test.mjs && node scripts/test-security.mjs",
-    "build": "node scripts/check-presets.mjs && node scripts/test.mjs && node scripts/test-security.mjs && tsc -b && vite build",
+    "growthos:deck": "node scripts/growthos-deck.mjs",
+    "test": "node scripts/test.mjs && node scripts/test-security.mjs && node scripts/test-backup.mjs && node scripts/test-growthos.mjs",
+    "build": "node scripts/check-presets.mjs && node scripts/test.mjs && node scripts/test-security.mjs && node scripts/test-backup.mjs && node scripts/test-growthos.mjs && tsc -b && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

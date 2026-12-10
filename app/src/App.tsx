@@ -6,7 +6,9 @@ import { buildReadyDecks, type ReadyDeck } from './readyDecks';
 // Finished decks committed to the repo's decks/ folder (JSON + optional
 // cover photo), bundled at build time so the list needs no network call.
 const READY_DECKS: ReadyDeck[] = buildReadyDecks(
-  import.meta.glob('../../decks/*.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>,
+  // "<deck>.json.growthos.json" is a Growth OS record written next to a deck
+  // (scripts/growthos-deck.mjs), not a deck.
+  import.meta.glob(['../../decks/*.json', '!../../decks/*.growthos.json'], { eager: true, query: '?raw', import: 'default' }) as Record<string, string>,
   import.meta.glob('../../decks/*.{jpg,jpeg,png,webp}', { eager: true, query: '?url', import: 'default' }) as Record<string, string>,
 );
 import Library from './Library';
@@ -32,7 +34,13 @@ import CropAdjust, { DEFAULT_CROP, type CropValue } from './CropAdjust';
 import { GRADIENTS, SOLID_BGS } from './gradients';
 import { coerceDesign, DEFAULT_DESIGN, designPayload, ASPECT_KEYS, ASPECTS, type BrandDesign } from './design';
 import { listDrafts, saveDraft, deleteDraft, duplicateDraft, renameDraft, setDraftSchedule, setDraftPosted, clearPostedDrafts, uniqueCopyName, type Draft } from './drafts';
-import { exportBackup, importBackup, downloadBlob, timestampSlug } from './backup';
+import { exportBackup, importBackup, downloadBlob, timestampSlug, IMPORT_BACKUP_WARNING } from './backup';
+import StudioBackup from './StudioBackup';
+import { buildStudioExportRecord, type LibrarySource } from './growthos/studioRecord';
+import { loadLedger, saveLedger } from './growthos/ledger';
+import { sha256Hex } from './studioBackup/format';
+import { studioCommit } from './buildInfo';
+import { apiUrl, assetUrl, isMounted, tiktokConnectErrorMessage } from './basePath';
 import { suggestHashtags, parseHashtags } from './insights';
 import { findSimilarHooks, hookLine } from './similarity';
 import { wouldFatigueStreak } from './recentFormats';
@@ -87,10 +95,10 @@ const VARIANTS_BY_TIER: Record<Mascot, string[]> = {
 
 // Filename resolver for the sharp source assets served by Vite at the site root.
 function variantAssetPath(tier: Mascot, variant: string): string {
-  if (variant === 'base') return `/${tier}-kiro.webp`;
+  if (variant === 'base') return assetUrl(`/${tier}-kiro.webp`);
   // bronze-splash is the only non-webp variant on disk.
-  if (tier === 'bronze' && variant === 'splash') return '/bronze-kiro-splash.png';
-  return `/${tier}-kiro-${variant}.webp`;
+  if (tier === 'bronze' && variant === 'splash') return assetUrl('/bronze-kiro-splash.png');
+  return assetUrl(`/${tier}-kiro-${variant}.webp`);
 }
 
 // Composes the MASCOTS key used by the engine: base → tier only (backward-compat),
@@ -205,6 +213,13 @@ function loadPersisted(): Persisted {
       };
     }
   } catch {}
+  return defaultPersisted();
+}
+
+// What a browser that has never saved anything starts with. Also handed to
+// the full backup's restore, so it can tell "still the factory default" from
+// "something the user made" when merging.
+function defaultPersisted(): Persisted {
   return {
     mascot: 'platinum',
     variant: 'base',
@@ -226,6 +241,7 @@ function loadPersisted(): Persisted {
     attrPresets: { ...DEFAULT_ATTR_PRESETS },
   };
 }
+const PERSISTED_DEFAULTS: Record<string, unknown> = defaultPersisted();
 
 // Strip wrappers like `const SLIDES =` / `;` / ```json fences before JSON.parse.
 // Small per-UI-preference store (separate from the main persisted state blob).
@@ -821,7 +837,7 @@ export default function App() {
   }
 
   async function handleImportBackup(file: File) {
-    if (!(await ui.confirm({ title: 'Restore backup', message: 'This merges saved posts + settings into this browser. Your API keys are kept.', confirmLabel: 'Restore' }))) return;
+    if (!(await ui.confirm({ title: 'Import backup', message: IMPORT_BACKUP_WARNING, confirmLabel: 'Import and replace', danger: true }))) return;
     try {
       const text = await file.text();
       const r = await importBackup(text);
@@ -1934,9 +1950,11 @@ export default function App() {
   async function connectTikTok(): Promise<boolean> {
     setTtStatus({ kind: 'connecting', msg: 'Opening TikTok…' });
     try {
-      const r = await fetch('/api/tiktok/auth-url');
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.error || 'TikTok is not configured on this deployment.');
+      // Inside Growth OS this asks Growth OS, which answers "not set up" until
+      // its own return address is registered with TikTok (basePath.ts).
+      const r = await fetch(apiUrl('/api/tiktok/auth-url'));
+      const d = await r.json().catch(() => null) as { url?: string; error?: string; code?: string } | null;
+      if (!r.ok || !d || typeof d.url !== 'string') throw new Error(tiktokConnectErrorMessage(isMounted(), r.ok ? 502 : r.status, r.ok ? null : d));
       const popup = window.open(d.url, 'tiktok-auth', 'width=560,height=760');
       const token = await new Promise<string>((resolve, reject) => {
         const onMsg = (e: MessageEvent) => {
@@ -2006,7 +2024,7 @@ export default function App() {
         mediaUrls.push(ud.mediaUrl);
       }
       setTtStatus({ kind: 'sending', msg: 'Sending to your TikTok inbox…' });
-      const pr = await fetch('/api/tiktok/post', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ accessToken: token, mediaUrls, caption }) });
+      const pr = await fetch(apiUrl('/api/tiktok/post'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ accessToken: token, mediaUrls, caption }) });
       const pd = await pr.json();
       if (!pr.ok) {
         if (pr.status === 401 || pd.code === 'access_token_invalid') disconnectTikTok();
@@ -2108,6 +2126,56 @@ export default function App() {
     }
   }
 
+  // The Growth OS creative record for the slide images just captured (see
+  // growthos/studioRecord.ts): which format, hook, caption and photos went
+  // into this piece. It never blocks an export: on any failure this logs one
+  // warning and the export carries on without the record.
+  async function growthOsRecordFor(slides: { name: string; bytes: Uint8Array; mime: string }[]): Promise<string | null> {
+    try {
+      const librarySources: Record<string, LibrarySource | undefined> = {};
+      for (const bg of Object.values(slideBgs)) {
+        if (bg && bg.type === 'media' && !(bg.mediaId in librarySources)) librarySources[bg.mediaId] = (await getItem(bg.mediaId))?.source;
+      }
+      const draft = activeDraftName ? drafts.find((d) => d.name === activeDraftName) : undefined;
+      const randomHex = Array.from(crypto.getRandomValues(new Uint8Array(3)), (b) => b.toString(16).padStart(2, '0')).join('');
+      const out = await buildStudioExportRecord({
+        jsonText, preset, caption, aspect: design.aspect,
+        draft: draft ? { id: draft.id, name: draft.name } : null,
+        nativeTextOverlay,
+        referenceUrl: lastCloneSourceUrl,
+        slides,
+        slideBgs,
+        librarySources,
+        chatStyle: platform,
+        mascot: mascotKey(mascot, variant),
+        brand: { accent: design.accent, background: design.bg, hasWatermark: !!design.watermark },
+        audioNote,
+        toolVersion: studioCommit(),
+        ledger: loadLedger(localStorage),
+        now: new Date(),
+        randomHex,
+        sha256: sha256Hex,
+      });
+      saveLedger(localStorage, out.ledger);
+      return out.text;
+    } catch (e) {
+      console.warn(`Growth OS record skipped: ${(e as Error).message}`);
+      return null;
+    }
+  }
+
+  // The record on its own, for exports that are not the slide ZIP (PDF,
+  // video, phone hand-off): it describes the slide images as captured now.
+  async function handleDownloadGrowthOsRecord() {
+    const slides = await captureTikTokSlides();
+    if (!slides.length) { ui.notify('No slides captured. Hit Render first.', { type: 'error' }); return; }
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const record = await growthOsRecordFor(slides.map((dataUrl, i) => ({ name: `slide-${pad(i + 1)}.jpg`, bytes: dataUrlToBytes(dataUrl), mime: 'image/jpeg' })));
+    if (!record) { ui.notify('Could not build the Growth OS record for this deck.', { type: 'error' }); return; }
+    downloadBlob(new Blob([record], { type: 'application/json' }), `iro_${preset}_${timestampSlug()}.growthos.json`);
+    ui.notify('Growth OS record downloaded.', { type: 'success' });
+  }
+
   // Download every slide as an image, bundled into a single ZIP — for
   // manually uploading the photos to TikTok / Instagram / wherever. The
   // caption rides along as caption.txt so it's one tap to grab everything.
@@ -2126,7 +2194,11 @@ export default function App() {
       // for the first comment, and a checklist.
       const { buildPostingNotes } = await import('./captionAI');
       const credits = await gatherPhotoCredits();
+      const slideFiles = entries.map((e) => ({ name: e.name, bytes: e.data, mime: 'image/jpeg' }));
       entries.push({ name: 'posting.txt', data: new TextEncoder().encode(buildPostingNotes(caption, PRESETS[preset].label, slides.length, audioNote, credits)) });
+      // One extra file for Growth OS; the slides and posting.txt are unchanged.
+      const record = await growthOsRecordFor(slideFiles);
+      if (record) entries.push({ name: 'growthos.json', data: new TextEncoder().encode(record) });
       const blob = makeZip(entries);
       downloadBlob(blob, `iro_${preset}_${timestampSlug()}.zip`);
       ui.notify(`Downloaded ${slides.length} slide image${slides.length === 1 ? '' : 's'}.`, { type: 'success' });
@@ -2279,7 +2351,7 @@ export default function App() {
   // and sourcing them by hand is the slowest part of building those posts.
   // Proxied through /api/app-icon (Apple's search endpoint sends no CORS).
   async function fetchAppIconUrl(name: string): Promise<string> {
-    const res = await fetch(`/api/app-icon?q=${encodeURIComponent(name)}`);
+    const res = await fetch(apiUrl(`/api/app-icon?q=${encodeURIComponent(name)}`));
     if (!res.ok) {
       const msg = await res.json().catch(() => null);
       throw new Error((msg as { error?: string } | null)?.error || `Lookup failed (${res.status}).`);
@@ -2900,6 +2972,7 @@ export default function App() {
       { id: 'export-video', section: 'Export', label: 'Export as video', keywords: 'mp4 reel', run: () => handleExportVideo() },
       { id: 'export-pdf', section: 'Export', label: 'Export as PDF', keywords: 'carousel instagram linkedin', run: () => void handleExportPdf() },
       { id: 'export-images', section: 'Export', label: 'Download slides (.zip)', keywords: 'images jpg photos manual upload zip', run: () => void handleDownloadImages() },
+      { id: 'export-growthos', section: 'Export', label: 'Download Growth OS record (.json)', keywords: 'growth os metadata creative record', run: () => void handleDownloadGrowthOsRecord() },
       { id: 'toggle-safezone', section: 'Actions', label: 'Toggle TikTok safe zone guide', keywords: 'crop margins overlay preview', run: () => setSafeZone((v) => !v) },
       { id: 'shortcuts', section: 'Actions', label: 'Keyboard shortcuts', keywords: 'help keys hotkeys cheat sheet', run: () => setShortcutsOpen(true) },
       { id: 'autofill-bg', section: 'Actions', label: 'Auto-fill stock backgrounds', keywords: 'photos openverse images deck free', run: () => void handleAutoFillStockBgs() },
@@ -3439,7 +3512,7 @@ export default function App() {
                     className={tileBase + ' ' + (selected ? tileSelected : tileIdle)}
                   >
                     <img
-                      src={`/${m}-kiro.webp`}
+                      src={assetUrl(`/${m}-kiro.webp`)}
                       alt={`${m} iro`}
                       className={
                         'w-20 h-20 md:w-36 md:h-36 object-contain transition-transform duration-200 ' +
@@ -4862,6 +4935,7 @@ export default function App() {
               >
                 ⤓ Export performance CSV
               </button>
+              <StudioBackup stateDefaults={PERSISTED_DEFAULTS} />
             </div>
 
             <label className="flex flex-col gap-1.5 mb-3">

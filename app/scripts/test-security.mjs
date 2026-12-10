@@ -571,6 +571,91 @@ const envEnforce = { FASTLANE_ADMIN_TOKEN: TOKEN, STUDIO_AUTH_MODE: 'enforce' };
   ok('callback escaped JSON has no raw < > &', !/[<>&\u2028\u2029]/.test(safe));
 }
 
+// ---- TikTok sign-in for a second address (TIKTOK_EXTRA_REDIRECT_URIS, off by default) ----
+{
+  const { extraRedirectUris, matchExtraRedirect } = await load('lib/tiktok.ts');
+  const { default: authUrl } = await load('api/tiktok/auth-url.ts');
+  const { default: callback } = await load('api/tiktok/callback.ts');
+  const EXTRA = 'https://growth.example.app/studio/slideshow/app/api/tiktok/callback';
+  const SECRET = 'tiktok-client-secret-FAKE-0004';
+  const KEYS = ['TIKTOK_CLIENT_KEY', 'TIKTOK_CLIENT_SECRET', 'TIKTOK_REDIRECT_URI', 'TIKTOK_EXTRA_REDIRECT_URIS', 'STUDIO_ADMIN_TOKEN', 'FASTLANE_ADMIN_TOKEN', 'STUDIO_AUTH_MODE'];
+  const saved = Object.fromEntries(KEYS.map((k) => [k, process.env[k]]));
+  const realFetch = globalThis.fetch;
+  const setEnv = (env) => { for (const k of KEYS) { if (env[k] === undefined) delete process.env[k]; else process.env[k] = env[k]; } };
+  const base = { TIKTOK_CLIENT_KEY: 'client-key-0001', TIKTOK_CLIENT_SECRET: SECRET };
+  const on = { ...base, TIKTOK_EXTRA_REDIRECT_URIS: `${EXTRA}, https://other.example/cb`, FASTLANE_ADMIN_TOKEN: TOKEN };
+  // Every request TikTok's token address would have received.
+  let exchanges = [];
+  globalThis.fetch = async (url, init) => {
+    exchanges.push({ url: String(url), body: Object.fromEntries(new URLSearchParams(init.body)) });
+    const b = exchanges[exchanges.length - 1].body;
+    if (b.code !== 'good-code') return new Response(JSON.stringify({ error: 'invalid_grant', error_description: 'Authorization code is expired.' }), { status: 400, headers: { 'content-type': 'application/json' } });
+    return new Response(JSON.stringify({ access_token: 'act.FAKE-access-0005', expires_in: 86400, refresh_token: 'rft.FAKE-refresh-0006', refresh_expires_in: 31536000, open_id: 'open-id-1', scope: 'user.info.basic,video.upload' }), { status: 200, headers: { 'content-type': 'application/json' } });
+  };
+  const get = (query = {}, headers = {}) => { const res = mockRes(); authUrl({ method: 'GET', query, headers: { host: HOST, 'x-forwarded-host': HOST, 'x-forwarded-proto': 'https', ...headers } }, res); return res; };
+  const cb = async (method, { query = {}, headers = {}, body } = {}) => { const res = mockRes(); await callback({ method, query, body, headers: { host: HOST, 'x-forwarded-host': HOST, 'x-forwarded-proto': 'https', ...headers } }, res); return res; };
+  const paramsOf = (res) => Object.fromEntries(new URL(res.body.url).searchParams);
+  try {
+    // The list itself.
+    eq('extra redirect: unset means none', extraRedirectUris({}), []);
+    eq('extra redirect: exact https addresses, trimmed, no duplicates', extraRedirectUris({ TIKTOK_EXTRA_REDIRECT_URIS: ` ${EXTRA} ,${EXTRA},, https://other.example/cb ` }), [EXTRA, 'https://other.example/cb']);
+    eq('extra redirect: http, credentials, fragments and junk are dropped; http on localhost is for tests', extraRedirectUris({ TIKTOK_EXTRA_REDIRECT_URIS: 'http://growth.example.app/cb,https://u:p@x.example/cb,https://x.example/cb#f,not a url,javascript:alert(1),http://localhost:3994/cb,http://127.0.0.1:3994/cb' }), ['http://localhost:3994/cb', 'http://127.0.0.1:3994/cb']);
+    eq('extra redirect: only a character-for-character match counts', [EXTRA, EXTRA + '/', EXTRA + '?x=1', EXTRA.toUpperCase(), 'https://growth.example.app/', '', null, [EXTRA]].map((v) => matchExtraRedirect(v, on)), [EXTRA, '', '', '', '', '', '', '']);
+
+    // OFF (the variable is not set): exactly today's behaviour, whatever is sent.
+    setEnv({ ...base, FASTLANE_ADMIN_TOKEN: TOKEN });
+    const plain = get();
+    const off = get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN });
+    eq('off: auth-url ignores redirect_uri and answers as it always did', [off.statusCode, paramsOf(off).redirect_uri, Object.keys(off.body), /^tt_state=[\w-]{16,}; Path=\/; HttpOnly; Secure; SameSite=Lax; Max-Age=600$/.test(off.headers['set-cookie'])], [200, `${ORIGIN}/api/tiktok/callback`, ['url'], true]);
+    eq('off: the plain call is unchanged (own address, state cookie, same fields)', [plain.statusCode, paramsOf(plain).redirect_uri, paramsOf(plain).client_key, paramsOf(plain).scope, paramsOf(plain).response_type, plain.headers['set-cookie'].includes(paramsOf(plain).state)], [200, `${ORIGIN}/api/tiktok/callback`, 'client-key-0001', 'user.info.basic,video.upload', 'code', true]);
+    const offPost = await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { code: 'good-code', redirect_uri: EXTRA } });
+    ok('off: a POST to the callback gets the page it always got, and no exchange happens', offPost.statusCode === 200 && /text\/html/.test(offPost.headers['content-type']) && /State mismatch/.test(offPost.body) && exchanges.length === 0);
+    setEnv({ ...base, TIKTOK_REDIRECT_URI: 'https://fixed.example/api/tiktok/callback' });
+    eq('off: TIKTOK_REDIRECT_URI still wins for the Studio itself', paramsOf(get()).redirect_uri, 'https://fixed.example/api/tiktok/callback');
+    setEnv({});
+    eq('off: not configured is still 501', get().statusCode, 501);
+
+    // ON: the Studio's own sign-in is untouched.
+    setEnv(on);
+    const own = get();
+    eq('on: the Studio\'s own call is unchanged', [own.statusCode, paramsOf(own).redirect_uri, Object.keys(own.body), /^tt_state=/.test(own.headers['set-cookie'])], [200, `${ORIGIN}/api/tiktok/callback`, ['url'], true]);
+    const st = paramsOf(own).state;
+    const ownCb = await cb('GET', { query: { code: 'good-code', state: st }, headers: { cookie: `a=b; tt_state=${st}` } });
+    ok('on: the Studio\'s own callback still exchanges with its own address and returns the page', ownCb.statusCode === 200 && /text\/html/.test(ownCb.headers['content-type']) && ownCb.body.includes('act.FAKE-access-0005') && exchanges.length === 1 && exchanges[0].body.redirect_uri === `${ORIGIN}/api/tiktok/callback` && exchanges[0].body.client_secret === SECRET);
+    ok('on: its state check is as before (wrong or missing cookie -> no exchange)', /State mismatch/.test((await cb('GET', { query: { code: 'good-code', state: st }, headers: { cookie: 'tt_state=other' } })).body) && /State mismatch/.test((await cb('GET', { query: { code: 'good-code', state: st } })).body) && exchanges.length === 1);
+
+    // ON: the second address, server to server.
+    exchanges = [];
+    const second = get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN });
+    eq('on: with the lock password the URL carries the listed address', [second.statusCode, paramsOf(second).redirect_uri, second.body.redirect_uri, second.body.state === paramsOf(second).state, second.body.state.length >= 16, paramsOf(second).client_key], [200, EXTRA, EXTRA, true, true, 'client-key-0001']);
+    ok('on: no cookie is set for the second address, and the answer is not cached', second.headers['set-cookie'] === undefined && second.headers['cache-control'] === 'no-store');
+    ok('on: two calls give two states', get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN }).body.state !== second.body.state);
+    eq('on: without the password -> 401, also from the Studio page itself', [get({ redirect_uri: EXTRA }).statusCode, get({ redirect_uri: EXTRA }, sameOriginGet).statusCode, get({ redirect_uri: EXTRA }, { 'x-studio-token': OTHER }).statusCode, get({ redirect_uri: EXTRA }, { 'x-studio-token': READ }).body.code], [401, 401, 401, 'studio_locked']);
+    eq('on: an address that is not listed -> 400', [get({ redirect_uri: 'https://evil.example/cb' }, { 'x-studio-token': TOKEN }).statusCode, get({ redirect_uri: EXTRA + '/' }, { 'x-studio-token': TOKEN }).body.code], [400, 'redirect_not_allowed']);
+    const good = await cb('POST', { headers: { 'x-studio-token': TOKEN, ...crossSite }, body: { code: 'good-code', redirect_uri: EXTRA } });
+    eq('on: exchange answers JSON with the token', [good.statusCode, good.headers['content-type'], good.headers['cache-control'], good.body], [200, 'application/json; charset=utf-8', 'no-store', { ok: true, accessToken: 'act.FAKE-access-0005', openId: 'open-id-1', scope: 'user.info.basic,video.upload', expiresIn: 86400 }]);
+    eq('on: the exchange used the listed address and the secret that lives here', [exchanges.length, exchanges[0].url, exchanges[0].body.redirect_uri, exchanges[0].body.client_secret === SECRET, exchanges[0].body.grant_type], [1, 'https://open.tiktokapis.com/v2/oauth/token/', EXTRA, true, 'authorization_code']);
+    ok('on: the refresh token and the client secret are not in the answer', !JSON.stringify(good.body).includes('rft.') && !JSON.stringify(good.body).includes(SECRET));
+    exchanges = [];
+    eq('on: exchange without the password -> 401 and nothing is sent to TikTok', [(await cb('POST', { body: { code: 'good-code', redirect_uri: EXTRA } })).statusCode, (await cb('POST', { headers: sameOriginPost, body: { code: 'good-code', redirect_uri: EXTRA } })).statusCode, (await cb('POST', { headers: { 'x-studio-token': OTHER }, body: { code: 'good-code', redirect_uri: EXTRA } })).body.code, exchanges.length], [401, 401, 'studio_locked', 0]);
+    eq('on: exchange for an unlisted address or without a code -> 400, nothing sent', [(await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { code: 'good-code', redirect_uri: `${ORIGIN}/api/tiktok/callback` } })).body.code, (await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { redirect_uri: EXTRA } })).body.code, (await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: 'code=good-code' })).statusCode, exchanges.length], ['redirect_not_allowed', 'bad_request', 400, 0]);
+    const bad = await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { code: 'used-code', redirect_uri: EXTRA } });
+    eq('on: TikTok refusing the code -> 502 with its reason', [bad.statusCode, bad.body], [502, { ok: false, error: 'Authorization code is expired.', code: 'exchange_failed' }]);
+    // The lock password must be a real one: too short means the feature is closed.
+    setEnv({ ...on, FASTLANE_ADMIN_TOKEN: 'short' });
+    eq('on: a too-short lock password opens nothing', [get({ redirect_uri: EXTRA }, { 'x-studio-token': 'short' }).statusCode, (await cb('POST', { headers: { 'x-studio-token': 'short' }, body: { code: 'good-code', redirect_uri: EXTRA } })).statusCode], [401, 401]);
+    setEnv({ ...on, FASTLANE_ADMIN_TOKEN: undefined });
+    eq('on: no lock password on the server opens nothing', [get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN }).statusCode, (await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { code: 'good-code', redirect_uri: EXTRA } })).statusCode], [401, 401]);
+    setEnv({ ...on, STUDIO_ADMIN_TOKEN: OTHER });
+    eq('on: STUDIO_ADMIN_TOKEN, when set, is the password that counts', [get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN }).statusCode, get({ redirect_uri: EXTRA }, { 'x-studio-token': OTHER }).statusCode], [401, 200]);
+    setEnv({ TIKTOK_EXTRA_REDIRECT_URIS: EXTRA, FASTLANE_ADMIN_TOKEN: TOKEN });
+    eq('on: TikTok keys missing -> 501 on both', [get({ redirect_uri: EXTRA }, { 'x-studio-token': TOKEN }).statusCode, (await cb('POST', { headers: { 'x-studio-token': TOKEN }, body: { code: 'good-code', redirect_uri: EXTRA } })).statusCode], [501, 501]);
+  } finally {
+    globalThis.fetch = realFetch;
+    setEnv(saved);
+  }
+}
+
 // ---- GET /api/proxy-tiktok-image (public, TikTok CDNs only) ----
 {
   const { handle } = await load('api/proxy-tiktok-image.ts');
