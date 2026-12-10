@@ -1,0 +1,10 @@
+{"hue": 120, "flip": false, "big_size": 190, "cover": ["tier list of", "Boredom", "fixes"], "header": "change my mind", "footer": "what do you do when you're bored?",
+ "subs": ["builds you", "great", "good", "fine", "wastes time", "makes it worse"],
+ "tiers": [
+  [{"icon": "iro", "label": "learn a skill\n(apps like Iro)"}, {"icon": "person_walking", "label": "go on\na walk"}, {"icon": "books", "label": "read\na book"}, {"icon": "cooking", "label": "cook\nsomething new"}],
+  [{"icon": "telephone_receiver", "label": "call\na friend"}, {"icon": "flexed_biceps", "label": "a workout"}, {"icon": "artist_palette", "label": "draw\nor paint"}, {"icon": "broom", "label": "clean\nyour room"}],
+  [{"icon": "puzzle_piece", "label": "a puzzle"}, {"icon": "cookie", "label": "bake\nsomething"}, {"icon": "notebook", "label": "journaling"}, {"icon": "headphone", "label": "a podcast"}],
+  [{"icon": "sleeping_face", "label": "a nap"}, {"icon": "television", "label": "rewatching\na show"}, {"icon": "popcorn", "label": "snacking"}, {"icon": "potted_plant", "label": "rearranging\nyour room"}],
+  [{"icon": "youtube", "label": "youtube\nrabbit holes"}, {"icon": "video_game", "label": "mobile games"}, {"icon": "shopping_bags", "label": "online\nwindow shopping"}, {"icon": "bell", "label": "checking\nnotifications"}],
+  [{"icon": "reels", "label": "doomscrolling"}, {"icon": "broken_heart", "label": "texting\nyour ex"}, {"icon": "face_with_rolling_eyes", "label": "complaining\nyou're bored"}, null]
+ ]}
