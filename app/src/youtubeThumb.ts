@@ -12,6 +12,7 @@
 // engine then falls back to the plain hqdefault URL for the preview.
 
 import { blobToDataUrl } from './mediaBank';
+import { studioFetch } from './studioFetch';
 
 const SIZES = ['maxresdefault', 'sddefault', 'hqdefault'] as const;
 
@@ -33,7 +34,7 @@ async function fetchImage(url: string): Promise<Blob | null> {
   const attempts = [url, `/api/proxy-image?url=${encodeURIComponent(url)}`];
   for (const target of attempts) {
     try {
-      const res = await fetch(target, target === url ? { mode: 'cors' } : undefined);
+      const res = target === url ? await fetch(target, { mode: 'cors' }) : await studioFetch(target);
       if (!res.ok) {
         // A 404 from YouTube itself means this size doesn't exist; the proxy
         // would only repeat it.

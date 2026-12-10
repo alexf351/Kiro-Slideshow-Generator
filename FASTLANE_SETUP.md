@@ -47,3 +47,39 @@ Not exposed on purpose: Blitz generation (`POST /blitz`), deleting content,
 and editing angles or preferences.
 
 Fastlane allows 20 requests a minute per workspace; the panel's refresh uses 3.
+
+## Studio lock (slide upload, phone gallery, image proxy)
+
+Three more routes use the same panel password: `POST /api/tiktok/upload` and
+`POST /api/gallery` (they write to your public Blob store) and
+`GET /api/proxy-image` (it fetches images for you). The app sends the password
+you saved in the Fastlane / Generate panel with each of those requests.
+
+| Variable | Value |
+| --- | --- |
+| `STUDIO_AUTH_MODE` | *(optional)* `same-origin` (the default when unset) or `enforce`. |
+| `STUDIO_ADMIN_TOKEN` | *(optional)* a separate password for these three routes. Leave it unset to reuse `FASTLANE_ADMIN_TOKEN`. The browser saves one panel password, so if you set this, that is the value to paste into the panel. |
+
+- **`same-origin` (default):** a request passes with the right password, **or**
+  when it comes from this site's own pages. Nothing changes for you after a
+  deploy, with or without a saved password. This stops other websites and
+  people who just paste the URL. It does not stop a script that fakes the
+  browser's `Origin` / `Referer` headers.
+- **`enforce`:** the password is required. This is the real lock.
+
+When to switch: open **Fastlane** in the sidebar. Under the intro text it shows
+the lock's state. When it says *"This browser's password already works, so you
+can set STUDIO_AUTH_MODE=enforce"*, add `STUDIO_AUTH_MODE` = `enforce` in Vercel
+and redeploy. Do the same check in every browser you use the Studio from first.
+If a locked request is refused, the app shows a message asking you to paste the
+panel password; to back out, remove `STUDIO_AUTH_MODE` and redeploy.
+
+Notes:
+- With no `FASTLANE_ADMIN_TOKEN` / `STUDIO_ADMIN_TOKEN` set (or one shorter than
+  16 characters) there is nothing to enforce with, so these routes stay on the
+  same-origin check even if `STUDIO_AUTH_MODE=enforce`. The panel says so.
+- `FASTLANE_READ_TOKEN` never unlocks these routes.
+- Still public on purpose: the phone gallery page (`GET /api/gallery?d=…`, opened
+  from the QR code), `GET /api/tiktok/media` (TikTok fetches slides from it),
+  `GET /api/scrape-tiktok` and `GET /api/proxy-tiktok-image`.
+

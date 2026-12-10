@@ -17,7 +17,37 @@ export type FastlaneStatus = {
   adminTokenTooShort?: boolean;
   readTokenSet: boolean;
   access: 'none' | 'read' | 'admin';
+  // The Studio's own lock on slide upload, the phone gallery and the image
+  // proxy. Absent on a server that predates it.
+  studio?: {
+    mode: 'enforce' | 'same-origin';
+    requestedMode: 'enforce' | 'same-origin';
+    tokenSet: boolean;
+    tokenTooShort: boolean;
+    tokenSource: string;
+    unlocked: boolean;
+  };
 };
+
+// One line for the panel about that lock, or '' when there is nothing to say.
+export function studioLockNote(status: FastlaneStatus | null, hasSavedToken: boolean): string {
+  const s = status?.studio;
+  if (!s) return '';
+  if (!s.tokenSet || s.tokenTooShort) {
+    return 'Studio lock: off. Slide upload, the phone gallery and the image proxy only check that the request comes from this site. Set FASTLANE_ADMIN_TOKEN (16+ characters) in Vercel to be able to lock them.';
+  }
+  if (s.mode === 'enforce') {
+    return s.unlocked
+      ? 'Studio lock: on. This browser\u2019s password unlocks slide upload, the phone gallery and the image proxy.'
+      : 'Studio lock: on, and this browser is locked out of slide upload, the phone gallery and the image proxy. Paste the admin panel password (not the read-only one).';
+  }
+  if (s.unlocked) {
+    return 'Studio lock: grace mode (same-site check only). This browser\u2019s password already works, so you can set STUDIO_AUTH_MODE=enforce in Vercel and redeploy to require it.';
+  }
+  return hasSavedToken
+    ? 'Studio lock: grace mode (same-site check only). The saved password is not the admin one, so do not switch to STUDIO_AUTH_MODE=enforce until you paste the admin password here.'
+    : 'Studio lock: grace mode (same-site check only). Paste the admin panel password here before you switch to STUDIO_AUTH_MODE=enforce.';
+}
 
 export type FlConnection = { id: string; platform: string; name: string; raw: unknown };
 export type FlPost = {

@@ -9,6 +9,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useUI } from './ui';
+import { studioFetch } from './studioFetch';
 import {
   OPENAI_IMAGE_MODELS,
   OPENAI_TEXT_MODELS,
@@ -250,7 +251,7 @@ export default function GeneratePanel({
 
   async function imageBlob(res: ImageResult): Promise<Blob> {
     if (res.blob) return res.blob;
-    const r = await fetch(`/api/proxy-image?url=${encodeURIComponent(res.src)}`);
+    const r = await studioFetch(`/api/proxy-image?url=${encodeURIComponent(res.src)}`);
     if (!r.ok) throw new Error(`Couldn't download the image (${r.status}).`);
     const b = await r.blob();
     setImgResult({ ...res, blob: b });

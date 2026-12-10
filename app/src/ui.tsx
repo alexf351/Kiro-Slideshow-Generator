@@ -10,7 +10,8 @@
 // Toasts stack bottom-right and auto-dismiss; confirm/prompt render a
 // single centered modal and resolve a promise when the user responds.
 
-import { createContext, useCallback, useContext, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { STUDIO_LOCKED_EVENT, STUDIO_LOCKED_MESSAGE } from './studioFetch';
 
 type ToastType = 'success' | 'error' | 'info';
 type Toast = { id: number; message: string; type: ToastType };
@@ -72,6 +73,17 @@ export function UIProvider({ children }: { children: ReactNode }) {
     const duration = opts?.duration ?? (type === 'error' ? 6000 : 3500);
     window.setTimeout(() => dismiss(id), duration);
   }, [dismiss]);
+
+  // studioFetch raises this when a locked endpoint answers 401 (upload,
+  // gallery, image proxy): tell the user where the panel password goes.
+  useEffect(() => {
+    const onLocked = (e: Event) => {
+      const detail = (e as CustomEvent<{ message?: string }>).detail;
+      notify(detail?.message || STUDIO_LOCKED_MESSAGE, { type: 'error', duration: 9000 });
+    };
+    window.addEventListener(STUDIO_LOCKED_EVENT, onLocked);
+    return () => window.removeEventListener(STUDIO_LOCKED_EVENT, onLocked);
+  }, [notify]);
 
   const confirm = useCallback<UIContextValue['confirm']>((opts) => {
     return new Promise<boolean>((resolve) => setDialog({ kind: 'confirm', opts, resolve }));
