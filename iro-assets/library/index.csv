@@ -254,11 +254,11 @@ lifestyle/lifestyle-0007.jpg,lifestyle,window,portrait,1135,1547,https://www.pin
 lifestyle/lifestyle-0008.jpg,lifestyle,summer,portrait,1365,2048,https://www.pinterest.com/pin/6122149488167685/,no
 lifestyle/lifestyle-0009.jpg,lifestyle,summer,portrait,2400,3600,https://www.pinterest.com/pin/919930661419382175/,no
 lifestyle/lifestyle-0010.jpg,lifestyle,summer,portrait,1536,2048,https://www.pinterest.com/pin/431219733089802372/,no
-lifestyle/lifestyle-0011.jpg,lifestyle,dock|summer,portrait,1080,1350,https://www.pinterest.com/pin/525936062753829897/,no
+lifestyle/lifestyle-0011.jpg,lifestyle,dock|summer,portrait,1080,1350,https://www.pinterest.com/pin/525936062753829897/,yes
 lifestyle/lifestyle-0012.jpg,lifestyle,palm,portrait,2126,2658,https://www.pinterest.com/pin/540713499032919036/,no
 lifestyle/lifestyle-0013.jpg,lifestyle,palm,portrait,1290,1711,https://www.pinterest.com/pin/1137440449695271497/,no
 lifestyle/lifestyle-0014.jpg,lifestyle,palm,portrait,3500,4377,https://www.pinterest.com/pin/979251512762749393/,no
-lifestyle/lifestyle-0015.jpg,lifestyle,sunset|beach,portrait,4284,5712,https://www.pinterest.com/pin/951948440016856761/,no
+lifestyle/lifestyle-0015.jpg,lifestyle,sunset|beach,portrait,4284,5712,https://www.pinterest.com/pin/951948440016856761/,yes
 lifestyle/lifestyle-0016.jpg,lifestyle,palm,portrait,3596,5394,https://www.pinterest.com/pin/249527635600545961/,no
 lifestyle/lifestyle-0017.jpg,lifestyle,beach,portrait,1080,1920,https://www.pinterest.com/pin/996562223837583951/,no
 lifestyle/lifestyle-0018.jpg,lifestyle,dock|summer,portrait,1440,1920,https://www.pinterest.com/pin/953496552372894233/,no
@@ -300,14 +300,14 @@ discipline/discipline-0008.jpg,discipline,morning|journal|routine,portrait,3024,
 discipline/discipline-0009.jpg,discipline,morning|journal|book,portrait,3024,4536,https://www.pinterest.com/pin/555068722841981009/,no
 discipline/discipline-0010.jpg,discipline,atomic habits|book,portrait,1080,1920,https://www.pinterest.com/pin/1072490098757101214/,no
 discipline/discipline-0011.jpg,discipline,atomic habits|book,square,1440,1440,https://www.pinterest.com/pin/1062990318320361952/,no
-discipline/discipline-0012.jpg,discipline,morning|yoga|pilates,portrait,3024,4032,https://www.pinterest.com/pin/963066701590725927/,no
+discipline/discipline-0012.jpg,discipline,morning|yoga|pilates,portrait,3024,4032,https://www.pinterest.com/pin/963066701590725927/,yes
 discipline/discipline-0013.jpg,discipline,morning,portrait,1080,1630,https://www.pinterest.com/pin/1027383733730436244/,no
 discipline/discipline-0014.jpg,discipline,matcha,portrait,1199,1442,https://www.pinterest.com/pin/719801952989465449/,no
 discipline/discipline-0015.jpg,discipline,matcha,square,1200,1200,https://www.pinterest.com/pin/398850110769424085/,no
 discipline/discipline-0016.jpg,discipline,that girl,portrait,2784,3712,https://www.pinterest.com/pin/370069294405413663/,no
 discipline/discipline-0017.jpg,discipline,that girl,portrait,1165,1950,https://www.pinterest.com/pin/997265911257216793/,no
 discipline/discipline-0018.jpg,discipline,bowl|smoothie,portrait,1440,1920,https://www.pinterest.com/pin/395050198605712514/,no
-discipline/discipline-0019.jpg,discipline,morning|walk,portrait,1080,1920,https://www.pinterest.com/pin/1104226402450089037/,no
+discipline/discipline-0019.jpg,discipline,morning|walk,portrait,1080,1920,https://www.pinterest.com/pin/1104226402450089037/,yes
 discipline/discipline-0020.jpg,discipline,yoga,portrait,1334,2000,https://www.pinterest.com/pin/313352086561881784/,no
 discipline/discipline-0021.jpg,discipline,yoga,portrait,2048,3072,https://www.pinterest.com/pin/659495939203673731/,no
 discipline/discipline-0022.jpg,discipline,pilates,portrait,3072,4096,https://www.pinterest.com/pin/123004633572732780/,no
@@ -367,7 +367,7 @@ journaling/journaling-0015.jpg,journaling,journal|handwritten,portrait,2202,2794
 male-aesthetics/male-aesthetics-0001.jpg,male-aesthetics,linen|outfit,portrait,1179,1403,https://www.pinterest.com/pin/4925880838791727/,no
 male-aesthetics/male-aesthetics-0002.jpg,male-aesthetics,knit,portrait,1080,1920,https://www.pinterest.com/pin/151926187425785735/,no
 male-aesthetics/male-aesthetics-0003.jpg,male-aesthetics,shirtless|boat,portrait,1206,1509,https://www.pinterest.com/pin/502503270945168497/,no
-male-aesthetics/male-aesthetics-0004.jpg,male-aesthetics,boxing,portrait,1199,1809,https://www.pinterest.com/pin/806848089532740817/,no
+male-aesthetics/male-aesthetics-0004.jpg,male-aesthetics,boxing,portrait,1199,1809,https://www.pinterest.com/pin/806848089532740817/,yes
 male-aesthetics/male-aesthetics-0005.jpg,male-aesthetics,boxing,portrait,1140,1518,https://www.pinterest.com/pin/358880664073265841/,no
 male-aesthetics/male-aesthetics-0006.jpg,male-aesthetics,shirtless|boxing,square,1200,1200,https://www.pinterest.com/pin/757027018660037260/,no
 male-aesthetics/male-aesthetics-0007.jpg,male-aesthetics,boxing,portrait,1200,1493,https://www.pinterest.com/pin/683421312248891412/,no
@@ -411,7 +411,7 @@ reading/reading-0019.jpg,reading,book|grass|outdoors|reading,square,1200,1200,ht
 reading/reading-0020.jpg,reading,book|window|bookshop,portrait,1440,1919,https://www.pinterest.com/pin/1031535489679356493/,no
 reading/reading-0021.jpg,reading,bookstore|book|bookshop,portrait,3072,4096,https://www.pinterest.com/pin/1090997079028477487/,no
 reading/reading-0022.jpg,reading,book|window|reading,portrait,2779,4028,https://www.pinterest.com/pin/817192294863507610/,no
-reading/reading-0023.jpg,reading,window|reading,portrait,1168,2082,https://www.pinterest.com/pin/1092263715916548128/,no
+reading/reading-0023.jpg,reading,window|reading,portrait,1168,2082,https://www.pinterest.com/pin/1092263715916548128/,yes
 reading/reading-0024.jpg,reading,book|coffee|flat lay,portrait,3120,4160,https://www.pinterest.com/pin/840413980456654166/,no
 reading/reading-0025.jpg,reading,book|coffee|flat lay,portrait,1080,1286,https://www.pinterest.com/pin/129619295512774863/,no
 reading/reading-0026.jpg,reading,book|coffee|flat lay,portrait,1200,1801,https://www.pinterest.com/pin/327566572913128101/,no
@@ -448,7 +448,7 @@ self-care/self-care-0011.jpg,self-care,skincare,portrait,1170,1605,https://www.p
 self-care/self-care-0012.jpg,self-care,skincare,portrait,1170,1560,https://www.pinterest.com/pin/676314069087476033/,no
 self-care/self-care-0013.jpg,self-care,skincare,portrait,1100,1650,https://www.pinterest.com/pin/339740365653563898/,no
 self-care/self-care-0014.jpg,self-care,skincare,portrait,1080,1350,https://www.pinterest.com/pin/859765385159291773/,no
-self-care/self-care-0015.jpg,self-care,meal prep,portrait,1080,1920,https://www.pinterest.com/pin/609182287143393129/,no
+self-care/self-care-0015.jpg,self-care,meal prep,portrait,1080,1920,https://www.pinterest.com/pin/609182287143393129/,yes
 self-care/self-care-0016.jpg,self-care,meal prep,portrait,3024,3647,https://www.pinterest.com/pin/247768416995723887/,no
 self-care/self-care-0017.jpg,self-care,meal prep,portrait,1284,1787,https://www.pinterest.com/pin/209839663884439084/,no
 self-care/self-care-0018.jpg,self-care,skincare,portrait,1086,1448,https://www.pinterest.com/pin/866028203369209228/,no
@@ -580,14 +580,14 @@ iphone-lifestyle/iphone-lifestyle-0004.jpg,iphone-lifestyle,iphone|screen not vi
 iphone-lifestyle/iphone-lifestyle-0005.jpg,iphone-lifestyle,iphone|blank|daylight|hand|kitchen,portrait,3024,4032,https://www.pinterest.com/pin/595390013286678667/,no
 iphone-lifestyle/iphone-lifestyle-0006.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|coffee,portrait,1536,2304,https://www.pinterest.com/pin/316448311340926267/,no
 iphone-lifestyle/iphone-lifestyle-0007.jpg,iphone-lifestyle,iphone|blank|daylight|hand|rain,portrait,1936,2592,https://www.pinterest.com/pin/646829565258720890/,no
-iphone-lifestyle/iphone-lifestyle-0008.jpg,iphone-lifestyle,iphone|lock screen|daylight|bed,portrait,1179,1572,https://www.pinterest.com/pin/862580134922012807/,no
+iphone-lifestyle/iphone-lifestyle-0008.jpg,iphone-lifestyle,iphone|lock screen|daylight|bed,portrait,1179,1572,https://www.pinterest.com/pin/862580134922012807/,yes
 iphone-dark/iphone-dark-0001.jpg,iphone-dark,iphone|lock screen|dark|desk|laptop,portrait,1152,2048,https://www.pinterest.com/pin/1105000458602561474/,no
-iphone-dark/iphone-dark-0002.jpg,iphone-dark,iphone|screen not visible|dark,portrait,1080,1920,https://www.pinterest.com/pin/1097330265492030921/,no
-iphone-dark/iphone-dark-0003.jpg,iphone-dark,iphone|screen not visible|dark|hand,portrait,3120,4160,https://www.pinterest.com/pin/1061160730952313927/,no
+iphone-dark/iphone-dark-0002.jpg,iphone-dark,iphone|screen not visible|dark,portrait,1080,1920,https://www.pinterest.com/pin/1097330265492030921/,yes
+iphone-dark/iphone-dark-0003.jpg,iphone-dark,iphone|screen not visible|dark|hand,portrait,3120,4160,https://www.pinterest.com/pin/1061160730952313927/,yes
 iphone-dark/iphone-dark-0004.jpg,iphone-dark,iphone|screen not visible|dark|car,portrait,1080,1440,https://www.pinterest.com/pin/9077636745151595/,no
-iphone-dark/iphone-dark-0005.jpg,iphone-dark,iphone|blank|dark|bed,portrait,3024,4032,https://www.pinterest.com/pin/901494050433989335/,no
+iphone-dark/iphone-dark-0005.jpg,iphone-dark,iphone|blank|dark|bed,portrait,3024,4032,https://www.pinterest.com/pin/901494050433989335/,yes
 iphone-dark/iphone-dark-0006.jpg,iphone-dark,iphone|screen not visible|dark|hand,portrait,3060,4080,https://www.pinterest.com/pin/1001065823438483416/,no
-iphone-dark/iphone-dark-0007.jpg,iphone-dark,iphone|screen not visible|dark|hand|night,portrait,1566,1966,https://www.pinterest.com/pin/579768152064997560/,no
+iphone-dark/iphone-dark-0007.jpg,iphone-dark,iphone|screen not visible|dark|hand|night,portrait,1566,1966,https://www.pinterest.com/pin/579768152064997560/,yes
 iphone-screen-blank/iphone-screen-blank-0001.jpg,iphone-screen-blank,iphone|blank|daylight|hand,portrait,4160,5824,https://www.pinterest.com/pin/753086368977803369/,no
 iphone-screen-blank/iphone-screen-blank-0002.jpg,iphone-screen-blank,iphone|blank|daylight|hand,portrait,1500,1972,https://www.pinterest.com/pin/52565520643235193/,no
 iphone-screen-blank/iphone-screen-blank-0003.jpg,iphone-screen-blank,iphone|blank|daylight|hand,portrait,1440,1920,https://www.pinterest.com/pin/464081936624386545/,no
