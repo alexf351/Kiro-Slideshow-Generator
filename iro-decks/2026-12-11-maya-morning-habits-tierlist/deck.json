@@ -1,0 +1,10 @@
+{"hue": 200, "flip": false, "big_size": 190, "cover": ["tier list of", "Morning", "habits"], "header": "prove me wrong", "footer": "what do you do first every morning?",
+ "subs": ["sets your day", "great", "good", "fine", "wastes it", "ruins it"],
+ "tiers": [
+  [{"icon": "sun", "label": "morning\nsunlight"}, {"icon": "droplet", "label": "a glass\nof water"}, {"icon": "bed", "label": "make\nyour bed"}, {"icon": "iro", "label": "5 min\nof learning\n(apps like Iro)"}],
+  [{"icon": "lotus", "label": "stretch\nfor 5 min"}, {"icon": "pancakes", "label": "a real\nbreakfast"}, {"icon": "biceps", "label": "a quick\nworkout"}, {"icon": "memo", "label": "plan\nyour top 3"}],
+  [{"icon": "notebook", "label": "journaling"}, {"icon": "shower", "label": "cold\nshower"}, {"icon": "headphone", "label": "a podcast\non the way"}, {"icon": "books", "label": "read\n10 pages"}],
+  [{"icon": "coffee", "label": "coffee\nright away"}, {"icon": "newspaper", "label": "the news"}, {"icon": "weather", "label": "checking\nthe weather"}, {"icon": "music", "label": "singing in\nthe shower"}],
+  [{"icon": "email", "label": "emails\nin bed"}, {"icon": "youtube", "label": "youtube while\ngetting ready"}, {"icon": "toilet", "label": "scrolling on\nthe toilet"}, {"icon": "running", "label": "rushing out\nthe door"}],
+  [{"icon": "alarm", "label": "snoozing\n5 times"}, {"icon": "reels", "label": "doomscrolling\nin bed"}, {"icon": "speech", "label": "rereading\nhis texts"}, null]
+ ]}
