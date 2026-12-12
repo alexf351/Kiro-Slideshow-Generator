@@ -1,0 +1,17 @@
+{
+ "a": {
+  "part": 10,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {"key": "spectre", "name": "Spectre Camera", "desc": "Long exposure photos<br>of light trails and<br>silky water on iPhone", "bg": "#000"},
+   {"key": "iro", "name": "Iro AI", "desc": "Short daily lessons<br>and an AI coach for<br>ChatGPT and Claude", "src": "iro-coach.png", "bg": "#fff"},
+   {"key": "loona", "name": "Loóna", "desc": "Calming bedtime<br>stories and sounds<br>to help you wind down", "bg": "#1a1030"},
+   {"key": "sololearn", "name": "Sololearn", "desc": "Learn Python and<br>20+ coding languages<br>in bite-size lessons", "bg": "#1d1f24"},
+   {"key": "pliability", "name": "pliability", "desc": "Guided mobility<br>and stretching<br>routines for recovery", "bg": "#111"},
+   {"key": "welltory", "name": "Welltory", "desc": "Scores your stress<br>and energy from<br>your heart rate", "bg": "#0b0b14"},
+   {"key": "hellotalk", "name": "HelloTalk", "desc": "Chat with native<br>speakers who correct<br>your messages", "bg": "#fff"},
+   {"key": "downdog", "name": "Down Dog", "desc": "A new yoga practice<br>every time, matched<br>to your level", "bg": "#111"},
+   {"key": "fable", "name": "Fable", "desc": "Track your reading,<br>keep a streak and<br>join book clubs", "bg": "#f6f3ea"}
+  ]
+ }
+}
