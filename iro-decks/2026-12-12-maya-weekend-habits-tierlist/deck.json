@@ -1,0 +1,10 @@
+{"hue": 80, "flip": true, "big_size": 190, "cover": ["tier list of", "Weekend", "habits"], "header": "prove me wrong", "footer": "what's your weekend non-negotiable?",
+ "subs": ["resets you", "great", "good", "fine", "wastes it", "ruins it"],
+ "tiers": [
+  [{"icon": "sun", "label": "a sunlight\nwalk"}, {"icon": "phone_call", "label": "calling\nyour mom"}, {"icon": "cooking", "label": "cooking a\nreal meal"}, {"icon": "iro", "label": "learn a\nnew skill\n(apps like Iro)"}],
+  [{"icon": "mountain", "label": "a hike"}, {"icon": "croissant", "label": "brunch with\nfriends"}, {"icon": "broom", "label": "resetting\nyour room"}, {"icon": "basket", "label": "farmers\nmarket"}],
+  [{"icon": "popcorn", "label": "movie\nnight"}, {"icon": "bento", "label": "meal prep\nfor monday"}, {"icon": "books", "label": "library\ndate"}, {"icon": "sleeping", "label": "sleeping in\n(once)"}],
+  [{"icon": "zzz", "label": "a 3 hour\nnap"}, {"icon": "shopping", "label": "retail\ntherapy"}, {"icon": "game", "label": "gaming\nall day"}, {"icon": "tshirt", "label": "laundry\nmarathon"}],
+  [{"icon": "bed", "label": "bed\nrotting"}, {"icon": "tv", "label": "bingeing a\nwhole season"}, {"icon": "email", "label": "checking\nwork email"}, {"icon": "takeout", "label": "takeout\nevery meal"}],
+  [{"icon": "alarm", "label": "waking up\nat 2pm"}, {"icon": "reels", "label": "doomscrolling\ntill 3am"}, {"icon": "anxious", "label": "sunday\nscaries spiral"}, null]
+ ]}
