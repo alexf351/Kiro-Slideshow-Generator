@@ -1,1 +1,28 @@
-{"post_id": "533240ea-423a-4523-a831-6ac240bc53f2", "platform": "tiktok", "account": "smarterwithmaya", "account_id": 116347, "tiktok_draft": true, "draft_lands_at": "2026-12-12T13:30:00Z", "intended_post_time": "2026-12-12T16:00:00Z", "uploaded_at": "2026-12-12T03:48:54Z", "media_ids": ["354b9afd-2ba0-4868-9df2-72720060ec96", "6032bf04-b697-4352-8676-0b2f5be12020"]}
+{
+ "post_id": "8f48c478-5f4f-4491-b785-01ef5b9d3f4b",
+ "platform": "tiktok",
+ "account": "smarterwithmaya",
+ "account_id": 116347,
+ "tiktok_draft": true,
+ "draft_lands_at": "2026-12-12T19:40:00Z",
+ "uploaded_at": "2026-12-12T19:33:23Z",
+ "media_ids": [
+  "5405e93c-8683-4688-8fae-a80d720a179c",
+  "70982265-8b5f-4b5c-8827-69dd743dcbdd"
+ ],
+ "note": "v2: Iro icon same size as the others, S+ label shortened to 'learn a skill (apps like Iro)' (Alex, Dec 12 11:32am PT)",
+ "replaces": {
+  "post_id": "533240ea-423a-4523-a831-6ac240bc53f2",
+  "platform": "tiktok",
+  "account": "smarterwithmaya",
+  "account_id": 116347,
+  "tiktok_draft": true,
+  "draft_lands_at": "2026-12-12T13:30:00Z",
+  "intended_post_time": "2026-12-12T16:00:00Z",
+  "uploaded_at": "2026-12-12T03:48:54Z",
+  "media_ids": [
+   "354b9afd-2ba0-4868-9df2-72720060ec96",
+   "6032bf04-b697-4352-8676-0b2f5be12020"
+  ]
+ }
+}
