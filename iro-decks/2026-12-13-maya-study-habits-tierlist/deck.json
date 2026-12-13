@@ -1,0 +1,10 @@
+{"hue": 250, "flip": false, "big_size": 190, "cover": ["tier list of", "Study", "habits"], "header": "prove me wrong", "footer": "how do you actually study?",
+ "subs": ["aces it", "great", "good", "fine", "wastes time", "fails it"],
+ "tiers": [
+  [{"icon": "question", "label": "quizzing\nyourself"}, {"icon": "speaking", "label": "teaching it\nto a friend"}, {"icon": "nophone", "label": "phone in\nanother room"}, {"icon": "sleeping", "label": "sleeping\nbefore the exam"}],
+  [{"icon": "calendar", "label": "spacing it\nout over days"}, {"icon": "page", "label": "doing past\npapers"}, {"icon": "busts", "label": "a study\ngroup"}, {"icon": "footprints", "label": "walks between\nsessions"}],
+  [{"icon": "cardindex", "label": "flashcards"}, {"icon": "tomato", "label": "a pomodoro\ntimer"}, {"icon": "books", "label": "library\ndate"}, {"icon": "memo", "label": "writing it\nby hand"}],
+  [{"icon": "headphone", "label": "a lofi\nplaylist"}, {"icon": "palette", "label": "color-coding\neverything"}, {"icon": "coffee", "label": "studying\nat a cafe"}, {"icon": "candle", "label": "an aesthetic\ndesk setup"}],
+  [{"icon": "openbook", "label": "rereading\nyour notes"}, {"icon": "pen", "label": "highlighting\neverything"}, {"icon": "computer", "label": "copying the\nslides"}, {"icon": "bed", "label": "studying\nin bed"}],
+  [{"icon": "owl", "label": "an\nall-nighter"}, {"icon": "alarm", "label": "cramming the\nmorning of"}, {"icon": "reels", "label": "tiktok open\nthe whole time"}, null]
+ ]}

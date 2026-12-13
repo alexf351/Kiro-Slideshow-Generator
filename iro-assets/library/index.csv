@@ -289,7 +289,7 @@ luxury/luxury-0017.jpg,luxury,rolls royce,portrait,1080,2400,https://www.pintere
 luxury/luxury-0018.jpg,luxury,yacht,portrait,1290,1584,https://www.pinterest.com/pin/2674081026717066/,no
 luxury/luxury-0019.jpg,luxury,yacht|greek|sunset,portrait,1920,2400,https://www.pinterest.com/pin/1090926709836614295/,no
 luxury/luxury-0020.jpg,luxury,dubai|skyline,landscape,1920,1080,https://www.pinterest.com/pin/13440498878660401/,no
-discipline/discipline-0001.jpg,discipline,bowl|healthy|breakfast,portrait,1217,2160,https://www.pinterest.com/pin/1134907174884935288/,no
+discipline/discipline-0001.jpg,discipline,bowl|healthy|breakfast,portrait,1217,2160,https://www.pinterest.com/pin/1134907174884935288/,yes
 discipline/discipline-0002.jpg,discipline,bowl|healthy|breakfast,square,1254,1254,https://www.pinterest.com/pin/598415869283459806/,no
 discipline/discipline-0003.jpg,discipline,grocery,portrait,3024,4032,https://www.pinterest.com/pin/995436323886431264/,no
 discipline/discipline-0004.jpg,discipline,grocery,portrait,1200,1929,https://www.pinterest.com/pin/107030928640075709/,no
@@ -301,7 +301,7 @@ discipline/discipline-0009.jpg,discipline,morning|journal|book,portrait,3024,453
 discipline/discipline-0010.jpg,discipline,atomic habits|book,portrait,1080,1920,https://www.pinterest.com/pin/1072490098757101214/,no
 discipline/discipline-0011.jpg,discipline,atomic habits|book,square,1440,1440,https://www.pinterest.com/pin/1062990318320361952/,no
 discipline/discipline-0012.jpg,discipline,morning|yoga|pilates,portrait,3024,4032,https://www.pinterest.com/pin/963066701590725927/,no
-discipline/discipline-0013.jpg,discipline,morning,portrait,1080,1630,https://www.pinterest.com/pin/1027383733730436244/,no
+discipline/discipline-0013.jpg,discipline,morning,portrait,1080,1630,https://www.pinterest.com/pin/1027383733730436244/,yes
 discipline/discipline-0014.jpg,discipline,matcha,portrait,1199,1442,https://www.pinterest.com/pin/719801952989465449/,no
 discipline/discipline-0015.jpg,discipline,matcha,square,1200,1200,https://www.pinterest.com/pin/398850110769424085/,no
 discipline/discipline-0016.jpg,discipline,that girl,portrait,2784,3712,https://www.pinterest.com/pin/370069294405413663/,no
@@ -315,10 +315,10 @@ discipline/discipline-0023.jpg,discipline,yoga,portrait,1080,1920,https://www.pi
 discipline/discipline-0024.jpg,discipline,pilates,portrait,1080,1920,https://www.pinterest.com/pin/558376053824857659/,no
 discipline/discipline-0025.jpg,discipline,healthy,portrait,1120,2240,https://www.pinterest.com/pin/224265256440133949/,no
 discipline/discipline-0026.jpg,discipline,healthy,portrait,1200,1600,https://www.pinterest.com/pin/787707791119908373/,no
-discipline/discipline-0027.jpg,discipline,morning|journal|book,square,1200,1200,https://www.pinterest.com/pin/1132233162600983734/,no
-discipline/discipline-0028.jpg,discipline,atomic habits|book,portrait,1080,1350,https://www.pinterest.com/pin/1113515076586967179/,no
+discipline/discipline-0027.jpg,discipline,morning|journal|book,square,1200,1200,https://www.pinterest.com/pin/1132233162600983734/,yes
+discipline/discipline-0028.jpg,discipline,atomic habits|book,portrait,1080,1350,https://www.pinterest.com/pin/1113515076586967179/,yes
 discipline/discipline-0029.jpg,discipline,matcha|bowl,portrait,3266,4096,https://www.pinterest.com/pin/1084100941602126772/,no
-discipline/discipline-0030.jpg,discipline,grocery,portrait,1440,1920,https://www.pinterest.com/pin/703406035596913127/,no
+discipline/discipline-0030.jpg,discipline,grocery,portrait,1440,1920,https://www.pinterest.com/pin/703406035596913127/,yes
 fashion/fashion-0001.jpg,fashion,street style|outfit,portrait,1080,1920,https://www.pinterest.com/pin/1150669773579247941/,no
 fashion/fashion-0002.jpg,fashion,streetwear|quiet luxury,portrait,1156,1665,https://www.pinterest.com/pin/1129488781568993034/,no
 fashion/fashion-0003.jpg,fashion,leather jacket|street style|outfit,portrait,1080,1920,https://www.pinterest.com/pin/930415604293162419/,no
@@ -351,7 +351,7 @@ fashion/fashion-0029.jpg,fashion,streetwear|outfit,portrait,1170,1446,https://ww
 fashion/fashion-0030.jpg,fashion,streetwear|outfit,portrait,1170,1453,https://www.pinterest.com/pin/1123225963436256722/,no
 journaling/journaling-0001.jpg,journaling,journal|handwritten|pen,portrait,3024,4032,https://www.pinterest.com/pin/529032287503373431/,no
 journaling/journaling-0002.jpg,journaling,journal|handwritten|notebook|pen,portrait,1199,1800,https://www.pinterest.com/pin/821203313355686776/,no
-journaling/journaling-0003.jpg,journaling,journal|handwritten|notebook|pen,portrait,1456,1941,https://www.pinterest.com/pin/384565255703040152/,no
+journaling/journaling-0003.jpg,journaling,journal|handwritten|notebook|pen,portrait,1456,1941,https://www.pinterest.com/pin/384565255703040152/,yes
 journaling/journaling-0004.jpg,journaling,journal|coffee|cozy|notebook|pen,portrait,1080,1620,https://www.pinterest.com/pin/540854236507179104/,no
 journaling/journaling-0005.jpg,journaling,journal|notebook|pen|bed|flat lay,portrait,1125,1390,https://www.pinterest.com/pin/748371663115145064/,no
 journaling/journaling-0006.jpg,journaling,journal|cozy|pen|bed,portrait,1080,1920,https://www.pinterest.com/pin/1054897912747968137/,no
@@ -396,7 +396,7 @@ reading/reading-0004.jpg,reading,book|reading,portrait,1200,1560,https://www.pin
 reading/reading-0005.jpg,reading,book|coffee|flat lay,portrait,2129,2943,https://www.pinterest.com/pin/576742296023523386/,no
 reading/reading-0006.jpg,reading,book|grass|outdoors|reading,portrait,1200,1499,https://www.pinterest.com/pin/667799451043452177/,no
 reading/reading-0007.jpg,reading,book|hammock|reading,portrait,1179,1942,https://www.pinterest.com/pin/1095219203161170156/,no
-reading/reading-0008.jpg,reading,grass|reading,portrait,3077,4096,https://www.pinterest.com/pin/1102607921305838661/,no
+reading/reading-0008.jpg,reading,grass|reading,portrait,3077,4096,https://www.pinterest.com/pin/1102607921305838661/,yes
 reading/reading-0009.jpg,reading,book|grass|reading,portrait,1080,1288,https://www.pinterest.com/pin/1006202741771398826/,no
 reading/reading-0010.jpg,reading,book|grass|reading,portrait,1200,1800,https://www.pinterest.com/pin/820710732138585152/,no
 reading/reading-0011.jpg,reading,bookstore|book|reading,portrait,1216,2160,https://www.pinterest.com/pin/315322411435499926/,no
@@ -449,7 +449,7 @@ self-care/self-care-0012.jpg,self-care,skincare,portrait,1170,1560,https://www.p
 self-care/self-care-0013.jpg,self-care,skincare,portrait,1100,1650,https://www.pinterest.com/pin/339740365653563898/,no
 self-care/self-care-0014.jpg,self-care,skincare,portrait,1080,1350,https://www.pinterest.com/pin/859765385159291773/,no
 self-care/self-care-0015.jpg,self-care,meal prep,portrait,1080,1920,https://www.pinterest.com/pin/609182287143393129/,no
-self-care/self-care-0016.jpg,self-care,meal prep,portrait,3024,3647,https://www.pinterest.com/pin/247768416995723887/,no
+self-care/self-care-0016.jpg,self-care,meal prep,portrait,3024,3647,https://www.pinterest.com/pin/247768416995723887/,yes
 self-care/self-care-0017.jpg,self-care,meal prep,portrait,1284,1787,https://www.pinterest.com/pin/209839663884439084/,no
 self-care/self-care-0018.jpg,self-care,skincare,portrait,1086,1448,https://www.pinterest.com/pin/866028203369209228/,no
 self-care/self-care-0019.jpg,self-care,skincare,portrait,1280,1920,https://www.pinterest.com/pin/1150177192376320590/,no
@@ -524,15 +524,15 @@ study/study-0012.jpg,study,candle|study|flat lay,portrait,1080,1350,https://www.
 study/study-0013.jpg,study,desk|overhead|notes|laptop|study,portrait,1280,1707,https://www.pinterest.com/pin/438256607491807000/,no
 study/study-0014.jpg,study,desk|overhead|notes|laptop|study,portrait,1280,1707,https://www.pinterest.com/pin/29414203795330072/,no
 study/study-0015.jpg,study,desk|overhead|notes|laptop|study,portrait,1199,1516,https://www.pinterest.com/pin/1100848702675407215/,no
-study/study-0016.jpg,study,desk|laptop|study,portrait,1080,1350,https://www.pinterest.com/pin/1027665208694714815/,no
+study/study-0016.jpg,study,desk|laptop|study,portrait,1080,1350,https://www.pinterest.com/pin/1027665208694714815/,yes
 study/study-0017.jpg,study,desk|textbooks|laptop|ipad,landscape,3264,2448,https://www.pinterest.com/pin/812407220277137472/,no
 study/study-0018.jpg,study,desk|overhead|notes|laptop|study,square,1200,1200,https://www.pinterest.com/pin/798403840180632850/,no
 study/study-0019.jpg,study,laptop|iced coffee|study,portrait,1200,1600,https://www.pinterest.com/pin/926615692101175276/,no
 study/study-0020.jpg,study,notes|laptop|iced coffee|study,portrait,1086,1448,https://www.pinterest.com/pin/1127448087997789242/,no
 study/study-0021.jpg,study,notes|highlighted,portrait,3024,3780,https://www.pinterest.com/pin/618682067536960680/,no
 study/study-0022.jpg,study,desk|overhead|laptop|study,portrait,3024,4032,https://www.pinterest.com/pin/680606562479953606/,no
-study/study-0023.jpg,study,notes|study|flat lay,portrait,1080,1350,https://www.pinterest.com/pin/411586853469682351/,no
-study/study-0024.jpg,study,desk|notes|candle|study,portrait,1086,1448,https://www.pinterest.com/pin/1127448087997649375/,no
+study/study-0023.jpg,study,notes|study|flat lay,portrait,1080,1350,https://www.pinterest.com/pin/411586853469682351/,yes
+study/study-0024.jpg,study,desk|notes|candle|study,portrait,1086,1448,https://www.pinterest.com/pin/1127448087997649375/,yes
 study/study-0025.jpg,study,notes|candle|study,portrait,2094,3724,https://www.pinterest.com/pin/326651779242660601/,no
 study/study-0026.jpg,study,desk|overhead|notes|laptop,portrait,1242,1867,https://www.pinterest.com/pin/604537949980191407/,no
 study/study-0027.jpg,study,desk|study,portrait,1080,1920,https://www.pinterest.com/pin/983966218613038184/,no
@@ -577,7 +577,7 @@ iphone-lifestyle/iphone-lifestyle-0001.jpg,iphone-lifestyle,iphone|screen not vi
 iphone-lifestyle/iphone-lifestyle-0002.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|subway,portrait,4928,7389,https://www.pinterest.com/pin/1066086543094594611/,no
 iphone-lifestyle/iphone-lifestyle-0003.jpg,iphone-lifestyle,iphone|screen not visible|daylight,portrait,4522,6780,https://www.pinterest.com/pin/1066086543094594631/,no
 iphone-lifestyle/iphone-lifestyle-0004.jpg,iphone-lifestyle,iphone|screen not visible|daylight,portrait,1080,1350,https://www.pinterest.com/pin/1030128114778903592/,no
-iphone-lifestyle/iphone-lifestyle-0005.jpg,iphone-lifestyle,iphone|blank|daylight|hand|kitchen,portrait,3024,4032,https://www.pinterest.com/pin/595390013286678667/,no
+iphone-lifestyle/iphone-lifestyle-0005.jpg,iphone-lifestyle,iphone|blank|daylight|hand|kitchen,portrait,3024,4032,https://www.pinterest.com/pin/595390013286678667/,yes
 iphone-lifestyle/iphone-lifestyle-0006.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|coffee,portrait,1536,2304,https://www.pinterest.com/pin/316448311340926267/,no
 iphone-lifestyle/iphone-lifestyle-0007.jpg,iphone-lifestyle,iphone|blank|daylight|hand|rain,portrait,1936,2592,https://www.pinterest.com/pin/646829565258720890/,no
 iphone-lifestyle/iphone-lifestyle-0008.jpg,iphone-lifestyle,iphone|lock screen|daylight|bed,portrait,1179,1572,https://www.pinterest.com/pin/862580134922012807/,no

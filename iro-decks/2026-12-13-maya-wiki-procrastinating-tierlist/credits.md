@@ -1,0 +1,12 @@
+# Credits
+- Cover brain: assets/commons-normal-axial-t2-brain.png (Wikimedia Commons, Normal axial T2-weighted MR image of the brain.jpg, Novaksean, CC BY-SA 4.0), false-coloured with a viridis map and mirrored.
+- Tier photos (Pinterest, from iro-assets/library):
+  - iphone-lifestyle-0005 (slide 2): https://www.pinterest.com/pin/595390013286678667/
+  - journaling-0003 (slide 3): https://www.pinterest.com/pin/384565255703040152/
+  - study-0024 (slide 4): https://www.pinterest.com/pin/1127448087997649375/
+  - study-0016 (slide 5): https://www.pinterest.com/pin/1027665208694714815/
+  - study-0023 (slide 6): https://www.pinterest.com/pin/411586853469682351/
+  - discipline-0027 (slide 7): https://www.pinterest.com/pin/1132233162600983734/
+- S+ study: Wohl, Pychyl and Bennett (2010), self-forgiveness and procrastination before exams.
+- No Iro in this deck.
+- Format copied from @socrates.back (TikTok photo posts 7700663408902802701 and 7705544806914641182).

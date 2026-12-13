@@ -1,0 +1,11 @@
+# Credits
+- Cover brain: assets/commons-mri-head-side.png (Wikimedia Commons, MRI head side.jpg, en:User:TheBrain, CC BY-SA 3.0 / GFDL), false-coloured with a magma map and mirrored.
+- Tier photos (Pinterest, from iro-assets/library):
+  - discipline-0013 (slide 2): https://www.pinterest.com/pin/1027383733730436244/
+  - discipline-0028 (slide 3): https://www.pinterest.com/pin/1113515076586967179/
+  - discipline-0030 (slide 4): https://www.pinterest.com/pin/703406035596913127/
+  - self-care-0016 (slide 5): https://www.pinterest.com/pin/247768416995723887/
+  - discipline-0001 (slide 6): https://www.pinterest.com/pin/1134907174884935288/
+  - reading-0008 (slide 7): https://www.pinterest.com/pin/1102607921305838661/
+- Iro 4.0 app icon (d1-bold-violet), from the Iro 4.0 asset library (slide 7 app card).
+- Format copied from @socrates.back (TikTok photo posts 7700663408902802701 and 7705544806914641182).
