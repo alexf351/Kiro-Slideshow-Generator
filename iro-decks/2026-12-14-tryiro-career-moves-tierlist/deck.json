@@ -1,0 +1,127 @@
+{
+ "hue": 300,
+ "flip": true,
+ "big_size": 160,
+ "cover": [
+  "tier list of",
+  "career moves",
+  "for 2027"
+ ],
+ "header": "prove me wrong",
+ "footer": "where would you put staying late?",
+ "subs": [
+  "promoted",
+  "great",
+  "good",
+  "fine",
+  "skip it",
+  "embarrassing"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "speech",
+    "label": "answer\nfirst"
+   },
+   {
+    "icon": "memo",
+    "label": "a brag doc\nall year"
+   },
+   {
+    "icon": "app:iro",
+    "label": "Iro AI\n(learn AI)"
+   },
+   {
+    "icon": "wrench",
+    "label": "fix one\nbroken process"
+   }
+  ],
+  [
+   {
+    "icon": "handshake",
+    "label": "1:1s that\nactually matter"
+   },
+   {
+    "icon": "target",
+    "label": "ask what\n\"great\" looks like"
+   },
+   {
+    "icon": "mountain",
+    "label": "own the\nhard project"
+   },
+   {
+    "icon": "cool",
+    "label": "make your boss\nlook good"
+   }
+  ],
+  [
+   {
+    "icon": "email",
+    "label": "a Friday\nupdate"
+   },
+   {
+    "icon": "busts",
+    "label": "find a\nmentor"
+   },
+   {
+    "icon": "hand",
+    "label": "speak up in\nmeetings"
+   },
+   {
+    "icon": "cap",
+    "label": "get a\ncert"
+   }
+  ],
+  [
+   {
+    "icon": "badge",
+    "label": "networking\nevents"
+   },
+   {
+    "icon": "app:linkedin",
+    "label": "LinkedIn\nposts"
+   },
+   {
+    "icon": "calendar",
+    "label": "more\nmeetings"
+   },
+   {
+    "icon": "crown",
+    "label": "a fancier\ntitle"
+   }
+  ],
+  [
+   {
+    "icon": "night",
+    "label": "staying\nlate"
+   },
+   {
+    "icon": "thumbs",
+    "label": "saying yes to\neverything"
+   },
+   {
+    "icon": "briefcase",
+    "label": "working\nweekends"
+   },
+   {
+    "icon": "hourglass",
+    "label": "waiting to\nbe noticed"
+   }
+  ],
+  [
+   {
+    "icon": "angry",
+    "label": "complaining\nin Slack"
+   },
+   {
+    "icon": "fire",
+    "label": "reply-all\nwars"
+   },
+   {
+    "icon": "ninja",
+    "label": "taking\nthe credit"
+   },
+   null
+  ]
+ ]
+}
