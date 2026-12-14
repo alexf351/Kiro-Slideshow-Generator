@@ -75,7 +75,7 @@ d.rectangle((0,0,1080,232),fill=BG); d.rectangle((0,1222,1080,1350),fill=BG)
 rows=[(237,386),(388,537),(539,688),(690,839),(841,990),(1067,1216)]
 tiercol=[(253,1,0),(255,158,61),(250,219,126),(251,255,108),(187,252,132),(134,133,237)]
 subcol=[(130,10,0),(125,34,0),(120,95,40),(115,118,30),(70,120,45),(11,18,37)]
-lab=FI('Light',27); sub=FI('Light',20)
+lab=FI('Light',27); sub=FI('Light',20); lab_small=FI('Light',22)
 for ri,(y0,y1) in enumerate(rows):
     d.rectangle((84,y0+116,237,y1-1),fill=tiercol[ri])
     put_center(s,cfg['subs'][ri],sub,160,y1-26,subcol[ri],0.95)
@@ -88,10 +88,11 @@ for ri,(y0,y1) in enumerate(rows):
         last_top=y1-31
         tops=[last_top-pitch*(len(lines)-1-i) for i in range(len(lines))]
         for L,tp in zip(lines,tops):
-            sx=1.0; w=lab.getbbox(L)[2]
+            f=lab_small if (L.startswith('(') and cell['icon']=='app:iro') else lab  # Dec 14: softer "(apps like Iro)" line
+            sx=1.0; w=f.getbbox(L)[2]
             if w*0.95>160: sx=160/w
             else: sx=0.95
-            put_center(s,L,lab,x0+85,tp,INK,sx)
+            put_center(s,L,f,x0+85,tp+(3 if f is lab_small else 0),INK,sx)
         ic=load_icon(cell['icon'])
         boxh=tops[0]-(y0+8)-4; boxw=150; mx=cell.get('max',100)
         sc=min(boxw/ic.width,boxh/ic.height,mx/max(ic.width,ic.height))

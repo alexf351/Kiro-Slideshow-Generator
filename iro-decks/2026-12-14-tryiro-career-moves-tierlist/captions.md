@@ -8,3 +8,5 @@ lmk what you think in the comments
 
 #careertok #worktok #tierlist #corporatelife #promotion
 ```
+
+Revision 2 (Dec 14, 12:42pm PT, Alex): Iro tile changed from "Iro AI (learn AI)" to "learn AI" with a smaller "(apps like Iro)" line, Iro icon kept. Caption unchanged. New TikTok draft 1e367d38. v1 kept in v1/.

@@ -1,14 +1,17 @@
 {
-  "post_id": "b38b5a65-1566-4a02-abcb-526b802253e3",
+  "post_id": "1e367d38-ba4f-403a-89b3-4927dff4be8d",
   "platform": "tiktok",
   "account": "tryiro",
   "social_account_id": 116348,
   "tiktok_draft": true,
-  "scheduled_at": "2026-12-14T15:00:00Z",
+  "scheduled_at": null,
   "intended_post_time": "2026-12-14T12:00:00-08:00",
-  "uploaded_at": "2026-12-14T03:18:56Z",
+  "uploaded_at": "2026-12-14T20:42:21Z",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg"
-  ]
+  ],
+  "revision": 2,
+  "previous_post_id": "b38b5a65-1566-4a02-abcb-526b802253e3",
+  "note": "v2: Iro tile now 'learn AI' with smaller '(apps like Iro)' under it (Alex, Dec 14 12:39pm PT). Sent straight to TikTok inbox, draft:true verified."
 }
