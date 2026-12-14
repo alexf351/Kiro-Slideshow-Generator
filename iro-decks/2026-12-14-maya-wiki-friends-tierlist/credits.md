@@ -1,0 +1,12 @@
+# Credits
+- Cover brain: assets/commons-mri-brain-t2-cor-15.png (Wikimedia Commons, MRI Brain T2 Cor (15).jpg, 511KeV, CC BY-SA 4.0), false-coloured with a turbo map.
+- Tier photos (Pinterest, from iro-assets/library):
+  - iphone-lifestyle-0006 (slide 2): https://www.pinterest.com/pin/316448311340926267/
+  - female-aesthetics-0017 (slide 3): https://www.pinterest.com/pin/1085367578983584978/
+  - lifestyle-0024 (slide 4): https://www.pinterest.com/pin/643170390583775123/
+  - discipline-0022 (slide 5): https://www.pinterest.com/pin/123004633572732780/
+  - lifestyle-0009 (slide 6): https://www.pinterest.com/pin/919930661419382175/
+  - lifestyle-0008 (slide 7): https://www.pinterest.com/pin/6122149488167685/
+- A tier study: Jeffrey Hall (2019), "How many hours does it take to make a friend?", Journal of Social and Personal Relationships (about 50 hours to a casual friend, about 90 to a friend).
+- No Iro in this deck.
+- Format: same Wikipedia-article tier list as the Dec 11 to Dec 13 Maya wiki decks (originally copied from @socrates.back).
