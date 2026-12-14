@@ -1,11 +1,14 @@
 {
-  "post_id": "dec7bd5f-75a7-4184-afed-06429ac88c9f",
+  "post_id": "44ab9cbe-6b21-4873-82fc-8987851616c9",
   "platform": "tiktok",
   "account": "tryiro",
   "social_account_id": 116348,
   "tiktok_draft": true,
-  "scheduled_at": "2026-12-14T15:30:00+00:00",
+  "scheduled_at": "2026-12-14T16:45:00+00:00",
   "intended_post_time": "2026-12-14 8pm PT",
-  "uploaded_at": "2026-12-14T07:35:05Z",
-  "slides": ["slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png"]
+  "uploaded_at": "2026-12-14T16:39:46Z",
+  "slides": ["slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png"],
+  "revision": 2,
+  "note": "Rev 2: step boxes moved up to replace each app screen's header, screens start right under them (Alex: too much empty space at top, bottom cropped).",
+  "replaces_post_id": "dec7bd5f-75a7-4184-afed-06429ac88c9f"
 }

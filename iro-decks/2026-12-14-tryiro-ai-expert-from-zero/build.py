@@ -101,14 +101,18 @@ def box(base, lines, cy, px=72, emoji_line=None):
         else:
             d.text((W / 2, cyl), t, font=f, fill=(0, 0, 0), anchor='mm')
 
-steps = [  # (screen, crop top in scaled px, box lines, box centre y)
-    ('02-tool-mastery-paths.png', -290, ['1) Pick one AI tool'], 356),
-    ('03-practice-match-exercise.png', -250, ['2) Learn basics'], 352),
-    ('04-create-custom-path.png', -270, ['3) Build projects'], 362),
-    ('06-ask-iro-coach.png', -330, ['4) Understand your', 'mistakes'], 392),
+steps = [  # (screen, crop top in scaled px, box lines, box centre y, screen header rows to clear (scaled px))
+    # The step box takes the place of each screen's own header row, so the screen starts right under it.
+    ('02-tool-mastery-paths.png', -47, ['1) Pick one AI tool'], 255, (158, 260)),
+    ('03-practice-match-exercise.png', -50, ['2) Learn basics'], 255, (175, 236)),
+    ('04-create-custom-path.png', -45, ['3) Build projects'], 255, (178, 243)),
+    ('06-ask-iro-coach.png', -55, ['4) Understand your', 'mistakes'], 312, (175, 300)),
 ]
-for n, (f, top, lines, cy) in enumerate(steps, start=2):
-    im = screen(f, top); box(im, lines, cy); save(im, n)
+for n, (f, top, lines, cy, (h0, h1)) in enumerate(steps, start=2):
+    im = screen(f, top)
+    bg = im.getpixel((W // 2, 4))
+    ImageDraw.Draw(im).rectangle([0, h0 - top, W, h1 - top], fill=bg)
+    box(im, lines, cy); save(im, n)
 
 im = screen('01-learn-map.png', 120)
 box(im, ['5) Practice everyday'], 900, emoji_line=('\U0001F525', 3))
