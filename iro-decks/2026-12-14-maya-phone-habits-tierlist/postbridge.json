@@ -1,15 +1,32 @@
 {
-  "post_id": "7f783a8d-468e-49a4-90a4-003b9e200a90",
+  "post_id": "f1b6b19d-3c6e-4e7f-b902-66965a1cab61",
   "platform": "tiktok",
   "account": "smarterwithmaya",
   "account_id": 116347,
   "tiktok_draft": true,
   "draft_verified_with_get_post": true,
-  "draft_lands_at": "2026-12-14T14:40:00Z",
+  "draft_lands_at": "2026-12-14T16:40:46Z (sent right away)",
   "intended_post_time": "2026-12-14T20:00:00Z",
-  "uploaded_at": "2026-12-14T03:25:02Z",
+  "uploaded_at": "2026-12-14T16:40:46Z",
   "media_ids": [
-    "d3c4b473-f0e1-4cff-86af-02527c47a254",
-    "f2088bed-6eb4-469b-b228-872c6874514f"
-  ]
+    "83258ae6-6d21-4072-b080-388b651de870",
+    "9a1c9e4e-9047-4329-a28b-25fdef3b5598"
+  ],
+  "revision": 2,
+  "change": "S+ Iro tile now reads \"learn, then scroll\" with \"(apps like iro)\" below, per Alex Dec 14",
+  "supersedes": {
+    "post_id": "7f783a8d-468e-49a4-90a4-003b9e200a90",
+    "platform": "tiktok",
+    "account": "smarterwithmaya",
+    "account_id": 116347,
+    "tiktok_draft": true,
+    "draft_verified_with_get_post": true,
+    "draft_lands_at": "2026-12-14T14:40:00Z",
+    "intended_post_time": "2026-12-14T20:00:00Z",
+    "uploaded_at": "2026-12-14T03:25:02Z",
+    "media_ids": [
+      "d3c4b473-f0e1-4cff-86af-02527c47a254",
+      "f2088bed-6eb4-469b-b228-872c6874514f"
+    ]
+  }
 }

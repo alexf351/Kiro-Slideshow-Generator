@@ -78,11 +78,17 @@ for ri,(y0,y1) in enumerate(rows):
         pitch=27
         last_top=y1-31
         tops=[last_top-pitch*(len(lines)-1-i) for i in range(len(lines))]
-        for L,tp in zip(lines,tops):
-            sx=1.0; w=lab.getbbox(L)[2]
+        if cell.get('note'):   # smaller note under a one-line label, e.g. "(apps like iro)"
+            lines=[cell['label'],cell['note']]
+            tops=[y1-31-27,y1-29]
+            fonts=[FI('Light',cell.get('label_size',24)),FI('Light',21)]
+        else:
+            fonts=[lab]*len(lines)
+        for L,tp,fnt in zip(lines,tops,fonts):
+            sx=1.0; w=fnt.getbbox(L)[2]
             if w*0.95>160: sx=160/w
             else: sx=0.95
-            put_center(s,L,lab,x0+85,tp,INK,sx)
+            put_center(s,L,fnt,x0+85,tp,INK,sx)
         ic=load_icon(cell['icon'])
         boxh=tops[0]-(y0+8)-4; boxw=150; mx=cell.get('max',100)
         sc=min(boxw/ic.width,boxh/ic.height,mx/max(ic.width,ic.height))

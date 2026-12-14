@@ -1,7 +1,7 @@
 {"hue": 330, "flip": true, "big_size": 190, "cover": ["tier list of", "Phone", "habits"], "header": "prove me wrong", "footer": "what's your worst phone habit?",
  "subs": ["saves you", "great", "good", "fine", "wastes time", "ruins it"],
  "tiers": [
-  [{"icon": "plug", "label": "charging it\noutside your room"}, {"icon": "iro", "label": "learn, then\nscroll"}, {"icon": "alarm", "label": "a real\nalarm clock"}, {"icon": "newmoon", "label": "grayscale\nmode"}],
+  [{"icon": "plug", "label": "charging it\noutside your room"}, {"icon": "iro", "label": "learn, then scroll", "note": "(apps like iro)", "label_size": 24}, {"icon": "alarm", "label": "a real\nalarm clock"}, {"icon": "newmoon", "label": "grayscale\nmode"}],
   [{"icon": "hourglass", "label": "app time\nlimits"}, {"icon": "bellslash", "label": "notifications\noff"}, {"icon": "forkknife", "label": "no phones\nat dinner"}, {"icon": "footprints", "label": "phone-free\nwalks"}],
   [{"icon": "moon", "label": "a do not\ndisturb schedule"}, {"icon": "wastebasket", "label": "deleting apps\nyou never use"}, {"icon": "mobile", "label": "a boring\nhome screen"}, {"icon": "watch", "label": "checking it at\nset times"}],
   [{"icon": "barchart", "label": "a screen\ntime widget"}, {"icon": "muted", "label": "group chats\non mute"}, {"icon": "mic", "label": "podcasts\non walks"}, {"icon": "headphone", "label": "music while\nyou clean"}],
