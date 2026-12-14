@@ -101,19 +101,27 @@ def box(base, lines, cy, px=72, emoji_line=None):
         else:
             d.text((W / 2, cyl), t, font=f, fill=(0, 0, 0), anchor='mm')
 
-steps = [  # (screen, crop top in scaled px, box lines, box centre y, screen header rows to clear (scaled px))
-    # The step box takes the place of each screen's own header row, so the screen starts right under it.
-    ('02-tool-mastery-paths.png', -47, ['1) Pick one AI tool'], 255, (158, 260)),
-    ('03-practice-match-exercise.png', -50, ['2) Learn basics'], 255, (175, 236)),
-    ('04-create-custom-path.png', -45, ['3) Build projects'], 255, (178, 243)),
-    ('06-ask-iro-coach.png', -55, ['4) Understand your', 'mistakes'], 312, (175, 300)),
-]
-for n, (f, top, lines, cy, (h0, h1)) in enumerate(steps, start=2):
-    im = screen(f, top)
-    bg = im.getpixel((W // 2, 4))
-    ImageDraw.Draw(im).rectangle([0, h0 - top, W, h1 - top], fill=bg)
-    box(im, lines, cy); save(im, n)
+def screen_with_slot(file, top, split, slot):
+    """Full-bleed screen: scaled rows from `top` fill the slide edge to edge; at screen row `split`
+    the rows part by `slot` px of the app's own background, where the step box sits.
+    No empty band at the top, and the rest of the screen runs to the bottom of the slide."""
+    sc = Image.open(RAW + file).convert('RGB')
+    sc = sc.resize((W, round(sc.height * W / sc.width)), Image.LANCZOS)
+    out = Image.new('RGB', (W, H), sc.getpixel((W // 2, 4)))
+    above = split - top
+    out.paste(sc.crop((0, top, W, split)), (0, 0))
+    out.paste(sc.crop((0, split, W, split + H - above - slot)), (0, above + slot))
+    return out.convert('RGBA'), above + slot / 2
 
-im = screen('01-learn-map.png', 120)
-box(im, ['5) Practice everyday'], 900, emoji_line=('\U0001F525', 3))
+steps = [  # (screen, first screen row shown, row where the box goes, box slot height, box lines)
+    ('02-tool-mastery-paths.png', 150, 370, 130, ['1) Pick one AI tool']),
+    ('03-practice-match-exercise.png', 260, 456, 130, ['2) Learn basics']),
+    ('04-create-custom-path.png', 290, 650, 130, ['3) Build projects']),
+    ('06-ask-iro-coach.png', 150, 340, 210, ['4) Understand your', 'mistakes']),
+]
+for n, (f, top, split, slot, lines) in enumerate(steps, start=2):
+    im, cy = screen_with_slot(f, top, split, slot); box(im, lines, cy); save(im, n)
+
+im = screen('01-learn-map.png', 170)
+box(im, ['5) Practice everyday'], 850, emoji_line=('\U0001F525', 3))
 save(im, 6)
