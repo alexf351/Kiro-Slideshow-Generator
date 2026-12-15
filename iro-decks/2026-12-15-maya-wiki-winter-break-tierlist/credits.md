@@ -1,0 +1,11 @@
+# Credits
+- Cover brain: assets/commons-dti-sagittal-fibers.png (Wikimedia Commons, DTI-sagittal-fibers.jpg, Thomas Schultz, CC BY-SA 3.0 / GFDL), mirrored and hue-shifted 150 degrees (the Dec 11 stress deck used it plain).
+- Tier photos (Pinterest, from iro-assets/library):
+  - journaling-0006 (slide 2): https://www.pinterest.com/pin/1054897912747968137/
+  - journaling-0004 (slide 3): https://www.pinterest.com/pin/540854236507179104/
+  - female-aesthetics-0016 (slide 4): https://www.pinterest.com/pin/964122232749628517/
+  - self-care-0007 (slide 5): https://www.pinterest.com/pin/832040099907237237/
+  - reading-0014 (slide 6): https://www.pinterest.com/pin/882494489505621181/
+  - journaling-0012 (slide 7): https://www.pinterest.com/pin/156007574587888487/
+- Iro: S+ tier only (slide 7), hatnote + app card with the Iro 4.0 violet penguin icon (assets/iro-4.0-app-icon-d1-bold-violet.png), "learn a skill in 5 min", "5 min of learning a day", "Learn, then scroll". No Iro in the caption.
+- Format: same Wikipedia-article tier list as the Dec 11 to Dec 14 Maya wiki decks (originally copied from @socrates.back). build.py copied from the Dec 14 friends deck, plus a hue_shift helper for the cover.

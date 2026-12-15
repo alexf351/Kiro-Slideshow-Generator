@@ -1,0 +1,10 @@
+{"hue": 160, "flip": true, "big_size": 190, "cover": ["tier list of", "Winter", "dopamine"], "header": "prove me wrong", "footer": "what's your cheapest winter hit?",
+ "subs": ["earned", "great", "good", "fine", "cheap", "borrowed"],
+ "tiers": [
+  [{"icon": "snowflake", "label": "a cold\nmorning walk"}, {"icon": "iro", "label": "learn a skill", "note": "(apps like iro)", "label_size": 24}, {"icon": "books", "label": "finishing\na good book"}, {"icon": "telephone_receiver", "label": "calling an\nold friend"}],
+  [{"icon": "christmas_tree", "label": "lights at\nnight"}, {"icon": "cookie", "label": "baking\nwith friends"}, {"icon": "ice_skate", "label": "ice\nskating"}, {"icon": "snow-capped_mountain", "label": "a snowy\nhike"}],
+  [{"icon": "hot_beverage", "label": "hot\nchocolate"}, {"icon": "candle", "label": "lighting\na candle"}, {"icon": "popcorn", "label": "movie\nnight"}, {"icon": "socks", "label": "fuzzy\nsocks"}],
+  [{"icon": "package", "label": "online orders\narriving"}, {"icon": "musical_notes", "label": "christmas songs\non repeat"}, {"icon": "candy", "label": "candy\ncanes"}, {"icon": "shopping_bags", "label": "holiday\nsales"}],
+  [{"icon": "sleeping_face", "label": "sleeping\ntill noon"}, {"icon": "red_heart", "label": "checking\nyour likes"}, {"icon": "television", "label": "a full season\nin one day"}, {"icon": "party_popper", "label": "a party\nevery night"}],
+  [{"icon": "mobile_phone", "label": "scrolling\ntill 4am"}, {"icon": "credit_card", "label": "buying stuff\nyou don't need"}, {"icon": "pensive_face", "label": "comparing your\nbreak online"}, null]
+ ]}

@@ -239,7 +239,7 @@ female-aesthetics/female-aesthetics-0012.jpg,female-aesthetics,seaside,portrait,
 female-aesthetics/female-aesthetics-0013.jpg,female-aesthetics,european summer|summer,portrait,1200,1600,https://www.pinterest.com/pin/140806234793692/,no
 female-aesthetics/female-aesthetics-0014.jpg,female-aesthetics,european summer|seaside|summer,portrait,1080,1920,https://www.pinterest.com/pin/1104296771668350193/,no
 female-aesthetics/female-aesthetics-0015.jpg,female-aesthetics,european summer|summer,portrait,1170,1887,https://www.pinterest.com/pin/316166836357213477/,no
-female-aesthetics/female-aesthetics-0016.jpg,female-aesthetics,wine|night,portrait,1196,1734,https://www.pinterest.com/pin/964122232749628517/,no
+female-aesthetics/female-aesthetics-0016.jpg,female-aesthetics,wine|night,portrait,1196,1734,https://www.pinterest.com/pin/964122232749628517/,yes
 female-aesthetics/female-aesthetics-0017.jpg,female-aesthetics,night,portrait,1365,1820,https://www.pinterest.com/pin/1085367578983584978/,no
 female-aesthetics/female-aesthetics-0018.jpg,female-aesthetics,old money,portrait,1284,1776,https://www.pinterest.com/pin/131378514128760627/,no
 female-aesthetics/female-aesthetics-0019.jpg,female-aesthetics,old money,portrait,1080,2400,https://www.pinterest.com/pin/918664024037265966/,no
@@ -264,7 +264,7 @@ lifestyle/lifestyle-0017.jpg,lifestyle,beach,portrait,1080,1920,https://www.pint
 lifestyle/lifestyle-0018.jpg,lifestyle,dock|summer,portrait,1440,1920,https://www.pinterest.com/pin/953496552372894233/,no
 lifestyle/lifestyle-0019.jpg,lifestyle,summer,portrait,1440,1920,https://www.pinterest.com/pin/596586281930474065/,no
 lifestyle/lifestyle-0020.jpg,lifestyle,palm,portrait,2160,2700,https://www.pinterest.com/pin/539728336616545502/,no
-lifestyle/lifestyle-0021.jpg,lifestyle,palm,portrait,3072,4095,https://www.pinterest.com/pin/919789923956430499/,no
+lifestyle/lifestyle-0021.jpg,lifestyle,palm,portrait,3072,4095,https://www.pinterest.com/pin/919789923956430499/,yes
 lifestyle/lifestyle-0022.jpg,lifestyle,palm|beach|golden hour,portrait,1080,1920,https://www.pinterest.com/pin/1083256516635963465/,no
 lifestyle/lifestyle-0023.jpg,lifestyle,beach|coastal,portrait,3247,4619,https://www.pinterest.com/pin/317292736271307753/,no
 lifestyle/lifestyle-0024.jpg,lifestyle,palm,portrait,3072,4096,https://www.pinterest.com/pin/643170390583775123/,no
@@ -352,15 +352,15 @@ fashion/fashion-0030.jpg,fashion,streetwear|outfit,portrait,1170,1453,https://ww
 journaling/journaling-0001.jpg,journaling,journal|handwritten|pen,portrait,3024,4032,https://www.pinterest.com/pin/529032287503373431/,no
 journaling/journaling-0002.jpg,journaling,journal|handwritten|notebook|pen,portrait,1199,1800,https://www.pinterest.com/pin/821203313355686776/,no
 journaling/journaling-0003.jpg,journaling,journal|handwritten|notebook|pen,portrait,1456,1941,https://www.pinterest.com/pin/384565255703040152/,no
-journaling/journaling-0004.jpg,journaling,journal|coffee|cozy|notebook|pen,portrait,1080,1620,https://www.pinterest.com/pin/540854236507179104/,no
-journaling/journaling-0005.jpg,journaling,journal|notebook|pen|bed|flat lay,portrait,1125,1390,https://www.pinterest.com/pin/748371663115145064/,no
-journaling/journaling-0006.jpg,journaling,journal|cozy|pen|bed,portrait,1080,1920,https://www.pinterest.com/pin/1054897912747968137/,no
+journaling/journaling-0004.jpg,journaling,journal|coffee|cozy|notebook|pen,portrait,1080,1620,https://www.pinterest.com/pin/540854236507179104/,yes
+journaling/journaling-0005.jpg,journaling,journal|notebook|pen|bed|flat lay,portrait,1125,1390,https://www.pinterest.com/pin/748371663115145064/,yes
+journaling/journaling-0006.jpg,journaling,journal|cozy|pen|bed,portrait,1080,1920,https://www.pinterest.com/pin/1054897912747968137/,yes
 journaling/journaling-0007.jpg,journaling,journal|handwritten|pen,square,1280,1280,https://www.pinterest.com/pin/52635889382545197/,no
 journaling/journaling-0008.jpg,journaling,journal|handwritten,portrait,1374,2048,https://www.pinterest.com/pin/286893438757011352/,no
 journaling/journaling-0009.jpg,journaling,journal|handwritten|pen,portrait,3024,4032,https://www.pinterest.com/pin/276056652164979182/,no
 journaling/journaling-0010.jpg,journaling,journal|coffee|pen,portrait,1080,1349,https://www.pinterest.com/pin/548031848424715689/,no
 journaling/journaling-0011.jpg,journaling,journal|cozy|notebook|pen,portrait,1200,1800,https://www.pinterest.com/pin/94153448454691116/,no
-journaling/journaling-0012.jpg,journaling,coffee|notebook|pen,portrait,1440,1800,https://www.pinterest.com/pin/156007574587888487/,no
+journaling/journaling-0012.jpg,journaling,coffee|notebook|pen,portrait,1440,1800,https://www.pinterest.com/pin/156007574587888487/,yes
 journaling/journaling-0013.jpg,journaling,journal|notebook|pen|bed,portrait,1200,1500,https://www.pinterest.com/pin/842384305346667747/,no
 journaling/journaling-0014.jpg,journaling,journal|coffee|notebook|pen,portrait,3024,4032,https://www.pinterest.com/pin/388787380329810136/,no
 journaling/journaling-0015.jpg,journaling,journal|handwritten,portrait,2202,2794,https://www.pinterest.com/pin/682717624803924107/,no
@@ -402,7 +402,7 @@ reading/reading-0010.jpg,reading,book|grass|reading,portrait,1200,1800,https://w
 reading/reading-0011.jpg,reading,bookstore|book|reading,portrait,1216,2160,https://www.pinterest.com/pin/315322411435499926/,no
 reading/reading-0012.jpg,reading,bookstore|book|reading,portrait,1080,1920,https://www.pinterest.com/pin/1143984742876754052/,no
 reading/reading-0013.jpg,reading,bookstore|book|reading,portrait,1275,1716,https://www.pinterest.com/pin/708472585144360701/,no
-reading/reading-0014.jpg,reading,bookstore|book|reading,portrait,3024,4032,https://www.pinterest.com/pin/882494489505621181/,no
+reading/reading-0014.jpg,reading,bookstore|book|reading,portrait,3024,4032,https://www.pinterest.com/pin/882494489505621181/,yes
 reading/reading-0015.jpg,reading,book|coffee,portrait,1080,1172,https://www.pinterest.com/pin/575194183666005393/,no
 reading/reading-0016.jpg,reading,book|outdoors|reading,portrait,3024,4032,https://www.pinterest.com/pin/12033123999942786/,no
 reading/reading-0017.jpg,reading,book|outdoors|reading,portrait,1200,1600,https://www.pinterest.com/pin/646196246579698778/,no
@@ -440,7 +440,7 @@ self-care/self-care-0003.jpg,self-care,face mask,landscape,4096,3279,https://www
 self-care/self-care-0004.jpg,self-care,towel,portrait,1320,1760,https://www.pinterest.com/pin/72831718974208200/,no
 self-care/self-care-0005.jpg,self-care,towel,square,1200,1200,https://www.pinterest.com/pin/850195235899317207/,no
 self-care/self-care-0006.jpg,self-care,bubble bath,portrait,1536,2048,https://www.pinterest.com/pin/66498531985870583/,no
-self-care/self-care-0007.jpg,self-care,bubble bath,portrait,1080,1350,https://www.pinterest.com/pin/832040099907237237/,no
+self-care/self-care-0007.jpg,self-care,bubble bath,portrait,1080,1350,https://www.pinterest.com/pin/832040099907237237/,yes
 self-care/self-care-0008.jpg,self-care,water,portrait,1988,2651,https://www.pinterest.com/pin/214765475988435045/,no
 self-care/self-care-0009.jpg,self-care,water,portrait,4422,6619,https://www.pinterest.com/pin/270849365078636547/,no
 self-care/self-care-0010.jpg,self-care,water,portrait,1170,1458,https://www.pinterest.com/pin/448952656640813206/,no
@@ -453,7 +453,7 @@ self-care/self-care-0016.jpg,self-care,meal prep,portrait,3024,3647,https://www.
 self-care/self-care-0017.jpg,self-care,meal prep,portrait,1284,1787,https://www.pinterest.com/pin/209839663884439084/,no
 self-care/self-care-0018.jpg,self-care,skincare,portrait,1086,1448,https://www.pinterest.com/pin/866028203369209228/,no
 self-care/self-care-0019.jpg,self-care,skincare,portrait,1280,1920,https://www.pinterest.com/pin/1150177192376320590/,no
-self-care/self-care-0020.jpg,self-care,skincare|self care,portrait,1200,1798,https://www.pinterest.com/pin/767441592791449692/,no
+self-care/self-care-0020.jpg,self-care,skincare|self care,portrait,1200,1798,https://www.pinterest.com/pin/767441592791449692/,yes
 surrealist/surrealist-0001.jpg,surrealist,collage|retro|space|planet,portrait,1200,1469,https://www.pinterest.com/pin/1058134874975642867/,no
 surrealist/surrealist-0002.jpg,surrealist,collage|retro|space,portrait,1080,1920,https://www.pinterest.com/pin/193514115232712862/,no
 surrealist/surrealist-0003.jpg,surrealist,collage|retro|space,portrait,1242,1605,https://www.pinterest.com/pin/407012885063333272/,no
@@ -517,8 +517,8 @@ study/study-0005.jpg,study,notes|highlighted,portrait,3024,4032,https://www.pint
 study/study-0006.jpg,study,notes|highlighted,portrait,2268,3402,https://www.pinterest.com/pin/784681935101908632/,no
 study/study-0007.jpg,study,notes|highlighted,portrait,1080,1350,https://www.pinterest.com/pin/710231803751356205/,no
 study/study-0008.jpg,study,notes|highlighted,portrait,3024,4032,https://www.pinterest.com/pin/820640363331379193/,no
-study/study-0009.jpg,study,desk|textbooks|laptop|ipad,portrait,1080,1350,https://www.pinterest.com/pin/1141732943075979555/,no
-study/study-0010.jpg,study,desk|textbooks|laptop|ipad,portrait,2806,3742,https://www.pinterest.com/pin/556757572707377745/,no
+study/study-0009.jpg,study,desk|textbooks|laptop|ipad,portrait,1080,1350,https://www.pinterest.com/pin/1141732943075979555/,yes
+study/study-0010.jpg,study,desk|textbooks|laptop|ipad,portrait,2806,3742,https://www.pinterest.com/pin/556757572707377745/,yes
 study/study-0011.jpg,study,laptop|iced coffee|study,portrait,1200,1600,https://www.pinterest.com/pin/1092122978552799839/,no
 study/study-0012.jpg,study,candle|study|flat lay,portrait,1080,1350,https://www.pinterest.com/pin/1071153092641753469/,no
 study/study-0013.jpg,study,desk|overhead|notes|laptop|study,portrait,1280,1707,https://www.pinterest.com/pin/438256607491807000/,no
