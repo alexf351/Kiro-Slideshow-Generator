@@ -1,0 +1,57 @@
+{
+ "b": {
+  "cover": {
+   "img": "cover-9to5.png",
+   "l1": "6 useful apps",
+   "l2": "if you work a 9 to 5, part 4",
+   "top": 930,
+   "grad": "bottom"
+  },
+  "apps": [
+   {
+    "key": "tripit",
+    "name": "TripIt",
+    "desc": "Forward your booking<br>emails and it builds<br>the whole trip plan",
+    "bg": "#FFFFFF",
+    "fit": "width",
+    "fadeTop": 760
+   },
+   {
+    "key": "documents",
+    "name": "Documents",
+    "desc": "Files from Drive,<br>Dropbox and iCloud<br>in one app",
+    "bg": "#FFFFFF",
+    "fit": "width",
+    "fadeTop": 760
+   },
+   {
+    "key": "iro",
+    "name": "Iro AI",
+    "desc": "Learn the AI tools<br>work runs on, in<br>5-minute lessons",
+    "src": "iro-practice.png"
+   },
+   {
+    "key": "voicenotes",
+    "name": "Voicenotes",
+    "desc": "Record a meeting,<br>get the summary and<br>every action item",
+    "bg": "#FFFFFF",
+    "fit": "width",
+    "fadeTop": 760
+   },
+   {
+    "key": "instapaper",
+    "name": "Instapaper",
+    "desc": "Save articles now,<br>read them later on<br>your commute, ad-free",
+    "bg": "#FFFFFF",
+    "fit": "width",
+    "fadeTop": 760
+   },
+   {
+    "key": "session",
+    "name": "Session",
+    "desc": "A focus timer for<br>deep work blocks,<br>with a log of each one",
+    "bg": "#2B2B2D"
+   }
+  ]
+ }
+}
