@@ -1,0 +1,10 @@
+{"hue": 30, "flip": false, "big_size": 190, "cover": ["tier list of", "Real", "self-care"], "header": "prove me wrong", "footer": "what's your real self-care?",
+ "subs": ["real", "great", "good", "nice", "cope", "fake"],
+ "tiers": [
+  [{"icon": "no_entry", "label": "saying no\nwithout a reason"}, {"icon": "iro", "label": "learn a skill", "note": "(apps like iro)", "label_size": 24}, {"icon": "bed", "label": "8 hours\nof sleep"}, {"icon": "deciduous_tree", "label": "a walk\noutside"}],
+  [{"icon": "cooking", "label": "cooking a\nreal meal"}, {"icon": "droplet", "label": "drinking\nwater"}, {"icon": "notebook", "label": "journaling"}, {"icon": "person_in_lotus_position", "label": "10 min of\nstretching"}],
+  [{"icon": "broom", "label": "a clean\nroom"}, {"icon": "shower", "label": "a long hot\nshower"}, {"icon": "speech_balloon", "label": "venting to\na friend"}, {"icon": "hot_beverage", "label": "a solo\ncoffee date"}],
+  [{"icon": "bathtub", "label": "bubble\nbaths"}, {"icon": "lotion_bottle", "label": "a 12-step\nskincare routine"}, {"icon": "candle", "label": "scented\ncandles"}, {"icon": "nail_polish", "label": "getting your\nnails done"}],
+  [{"icon": "sleeping_face", "label": "a whole day\nin bed"}, {"icon": "cross_mark", "label": "cancelling\nevery plan"}, {"icon": "doughnut", "label": "a treat\nevery day"}, {"icon": "wine_glass", "label": "wine to\nunwind"}],
+  [{"icon": "mobile_phone", "label": "scrolling\n\"to relax\""}, {"icon": "credit_card", "label": "retail\ntherapy"}, {"icon": "crescent_moon", "label": "staying up late\nfor me time"}, null]
+ ]}
