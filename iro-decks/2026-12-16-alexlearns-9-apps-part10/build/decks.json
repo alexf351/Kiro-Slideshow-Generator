@@ -1,0 +1,17 @@
+{
+ "a": {
+  "part": 10,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {"key": "inaturalist", "name": "iNaturalist", "desc": "Point your camera at<br>any plant or bug<br>to identify it", "bg": "#7cb518"},
+   {"key": "iro", "name": "Iro AI", "desc": "Short daily lessons<br>and an AI coach for<br>ChatGPT and Claude", "src": "iro-coach.png", "bg": "#fff"},
+   {"key": "lungy", "name": "Lungy", "desc": "Breathe into your<br>phone and the visuals<br>move with you", "bg": "#000"},
+   {"key": "elsa", "name": "ELSA Speak", "desc": "An AI coach that<br>scores your English<br>pronunciation", "bg": "#1b1540"},
+   {"key": "ulysses", "name": "Ulysses", "desc": "Distraction-free<br>writing with daily<br>word goals", "bg": "#fff"},
+   {"key": "portal", "name": "Portal", "desc": "100+ real nature<br>places to focus,<br>relax or sleep to", "bg": "#2a2a2a"},
+   {"key": "been", "name": "been", "desc": "Color in every<br>country you've<br>ever visited", "bg": "#fff"},
+   {"key": "strides", "name": "Strides", "desc": "Track habits and<br>goals with streak<br>calendars", "bg": "#fff"},
+   {"key": "gaia", "name": "Gaia GPS", "desc": "Offline topo maps<br>for hiking with<br>no signal", "bg": "#fff"}
+  ]
+ }
+}
