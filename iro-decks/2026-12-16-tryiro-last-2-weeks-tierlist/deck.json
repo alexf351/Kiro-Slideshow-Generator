@@ -1,0 +1,127 @@
+{
+ "hue": 200,
+ "flip": false,
+ "big_size": 150,
+ "cover": [
+  "tier list of",
+  "the last 2 weeks",
+  "of 2026 at work"
+ ],
+ "header": "be honest",
+ "footer": "which tier is your Dec 23?",
+ "subs": [
+  "legend",
+  "smart",
+  "solid",
+  "fine",
+  "why",
+  "please don't"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "palm",
+    "label": "take your\nreal PTO"
+   },
+   {
+    "icon": "app:iro",
+    "label": "learn AI\n(apps like Iro)"
+   },
+   {
+    "icon": "wrench",
+    "label": "fix one\nannoying thing"
+   },
+   {
+    "icon": "memo",
+    "label": "write your\nJan 2 list now"
+   }
+  ],
+  [
+   {
+    "icon": "handshake",
+    "label": "thank who\nhelped you"
+   },
+   {
+    "icon": "broom",
+    "label": "clean up\nyour files"
+   },
+   {
+    "icon": "email",
+    "label": "set your OOO\nearly"
+   },
+   {
+    "icon": "target",
+    "label": "ask what Q1\nlooks like"
+   }
+  ],
+  [
+   {
+    "icon": "inbox",
+    "label": "inbox\nzero"
+   },
+   {
+    "icon": "bento",
+    "label": "team\nlunch"
+   },
+   {
+    "icon": "check",
+    "label": "finish one\nsmall thing"
+   },
+   {
+    "icon": "running",
+    "label": "walk at\nlunch"
+   }
+  ],
+  [
+   {
+    "icon": "speech",
+    "label": "\"circle back\nin January\""
+   },
+   {
+    "icon": "calendar",
+    "label": "Q1 planning\nmeetings"
+   },
+   {
+    "icon": "xmas",
+    "label": "decorating\nyour desk"
+   },
+   {
+    "icon": "scarf",
+    "label": "ugly sweater\ncontest"
+   }
+  ],
+  [
+   {
+    "icon": "mountain",
+    "label": "starting a big\nproject Dec 22"
+   },
+   {
+    "icon": "briefcase",
+    "label": "working\nthrough PTO"
+   },
+   {
+    "icon": "couch",
+    "label": "Slack from\nthe couch"
+   },
+   {
+    "icon": "hourglass",
+    "label": "looking busy\ntill 5"
+   }
+  ],
+  [
+   {
+    "icon": "fire",
+    "label": "reply-all\n\"happy holidays\""
+   },
+   {
+    "icon": "angry",
+    "label": "\"per my last\nemail\" Dec 23"
+   },
+   {
+    "icon": "party",
+    "label": "drama at the\nholiday party"
+   },
+   null
+  ]
+ ]
+}
