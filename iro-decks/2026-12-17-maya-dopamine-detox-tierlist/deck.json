@@ -1,0 +1,10 @@
+{"hue": 225, "flip": true, "big_size": 190, "cover": ["tier list of", "Dopamine", "detox"], "header": "prove me wrong", "footer": "what actually worked for you?",
+ "subs": ["works", "great", "good", "meh", "cope", "fake"],
+ "tiers": [
+  [{"icon": "mobile_phone", "label": "phone in\nanother room"}, {"icon": "person_walking", "label": "a walk, no\nheadphones"}, {"icon": "iro", "label": "learn, then scroll", "note": "(apps like iro)", "label_size": 22}, {"icon": "cloud", "label": "being bored\non purpose"}],
+  [{"icon": "gear", "label": "grayscale\nscreen"}, {"icon": "alarm_clock", "label": "a real\nalarm clock"}, {"icon": "books", "label": "reading\nbefore bed"}, {"icon": "sun", "label": "no-phone\nmornings"}],
+  [{"icon": "hourglass_not_done", "label": "app time\nlimits"}, {"icon": "notebook", "label": "journaling"}, {"icon": "wastebasket", "label": "deleting\none app"}, {"icon": "bell_with_slash", "label": "notifications\noff"}],
+  [{"icon": "calendar", "label": "one detox\nday a week"}, {"icon": "shower", "label": "cold\nshowers"}, {"icon": "person_in_lotus_position", "label": "30-day\nmonk mode"}, {"icon": "prohibited", "label": "no music,\nno anything"}],
+  [{"icon": "cross_mark", "label": "deleting tiktok\nfor 1 day"}, {"icon": "repeat_button", "label": "logging out\n(and back in)"}, {"icon": "locked", "label": "a lock app\nyou bypass"}, {"icon": "television", "label": "a netflix\nbinge instead"}],
+  [{"icon": "speech_balloon", "label": "posting about\nyour detox"}, {"icon": "reels", "label": "swapping tiktok\nfor reels"}, {"icon": "youtube", "label": "youtube shorts\ninstead"}, null]
+ ]}
