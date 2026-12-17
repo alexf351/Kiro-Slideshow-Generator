@@ -3,9 +3,11 @@
 Run: python3 build/build.py  (from the deck folder or anywhere)
 Part 5 (Dec 17, 2026). Copied from part 4's build; only the swaps and the pill differ.
 Part 5 is the ragebait set Alex picked (Dec 16): TikTok, Instagram, Spotify, ChatGPT
-and Google Maps, the deletions that started the biggest comment fights on parts 1-4.
+and Google Maps. Dec 17: Alex swapped Instagram -> Headway for X -> Threads, the deletions that started the biggest comment fights on parts 1-4.
 Icons in ../capture are reused from earlier alexlearns decks (parts 3 and 4, the
 home screen folders deck and the using-apps-wrong deck), plus the Iro 4.0 icon (d1-bold-violet).
+icon-x.png is reused from part 2; icon-threads.png is the Threads glyph from the simple-icons
+npm package (16.41.0) in white on a black rounded tile.
 """
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
@@ -105,8 +107,8 @@ def save(canvas, n):
 SWAPS = [
     ("spotify", "Spotify", "applemusic", "Apple Music",
      "Spatial Audio and live lyrics, already built into your iPhone"),
-    ("instagram", "Instagram", "headway", "Headway",
-     "15-minute book summaries, so the scroll leaves you with something"),
+    ("x", "X", "threads", "Threads",
+     "log in with Instagram and follow everyone you already know in one tap"),
     ("tiktok", "TikTok", "iro-4.0-d1-bold-violet", "Iro AI",
      "keep the 5-minute habit, but come out of it better at using AI"),
     ("googlemaps", "Google Maps", "applemaps", "Apple Maps",

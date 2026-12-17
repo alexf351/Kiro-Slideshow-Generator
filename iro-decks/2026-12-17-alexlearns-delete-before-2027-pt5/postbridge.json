@@ -5,5 +5,7 @@
  "account_id": 116349,
  "tiktok_draft": true,
  "uploaded_at": "2026-12-16T22:12:36Z",
- "scheduled_at": "2026-12-17T14:20:00Z"
+ "updated_at": "2026-12-17T00:47:30Z",
+ "scheduled_at": "2026-12-17T14:20:00Z",
+ "media_ids": ["3306b034-b3a3-4db5-9a9c-c432d32d73af", "414005c3-5781-4687-a5ec-5d3bb4a57ca8", "79c37f2d-25c9-4e95-bc72-2be6709b20c2", "a0f191e1-67ab-4f29-baed-735877be922c", "e9266e9e-8566-4d01-a24b-4154f5c427c8", "a73425c5-47c7-46ba-9559-ced999062f4a", "418fc473-8741-45f2-ae93-7748792c61a2"]
 }
