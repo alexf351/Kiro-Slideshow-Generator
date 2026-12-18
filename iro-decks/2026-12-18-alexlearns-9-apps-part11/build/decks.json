@@ -1,0 +1,17 @@
+{
+ "a": {
+  "part": 11,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {"key": "statsfm", "name": "stats.fm", "desc": "Your Spotify stats<br>any day of the year,<br>not just in Wrapped", "fit": "width", "fadeTop": 470, "bg": "#101012"},
+   {"key": "iro", "name": "Iro AI", "desc": "5-minute lessons<br>that teach you to<br>actually use AI", "src": "iro-practice.png", "bg": "#FCFAF6"},
+   {"key": "pokemonsleep", "name": "Pokémon Sleep", "desc": "Put your phone by<br>the pillow and it<br>tracks your sleep", "bg": "#F5F5F7"},
+   {"key": "hoopla", "name": "Hoopla", "desc": "Free audiobooks,<br>movies and comics<br>with a library card", "bg": "#fff"},
+   {"key": "tody", "name": "Tody", "desc": "A cleaning list that<br>shows which room<br>needs it the most", "fit": "width", "fadeTop": 440, "bg": "#F6F6F6"},
+   {"key": "huji", "name": "Huji Cam", "src": "screen-huji-photo.png", "desc": "Disposable camera<br>look with the orange<br>1998 date stamp", "bg": "#000"},
+   {"key": "ibotta", "name": "Ibotta", "desc": "Cash back on stuff<br>you already buy at<br>the grocery store", "bg": "#fff"},
+   {"key": "rootd", "name": "Rootd", "desc": "A panic button with<br>guided breathing for<br>anxiety attacks", "bg": "#C7DDF3"},
+   {"key": "sunlitt", "name": "Sunlitt", "desc": "See where the sun<br>and shadows will be<br>at any time of day", "bg": "#808080"}
+  ]
+ }
+}

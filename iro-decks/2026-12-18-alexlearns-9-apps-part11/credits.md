@@ -1,0 +1,2 @@
+# Credits
+No photos. App icons and in-app screens captured from each app's public US App Store listing (apps.apple.com, Dec 18, 2026); app ids and URLs in capture/lookup.md, plus Sunlitt (id1628751457). Huji Cam screen = sample photo from its listing carousel. Airbuds (now renamed Tunesimo) was captured but dropped. Iro: Iro 4.0 icon (purple penguin) and iro-assets/iro-4.0/raw/en/03-practice-match-exercise.png. Build: build/build.mjs (copy of part 10 build, rendered with puppeteer-core + @sparticuz/chromium), decks.json deck "a".

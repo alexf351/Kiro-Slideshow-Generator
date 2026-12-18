@@ -1,0 +1,2 @@
+# Credits
+No photos. App icons (Calm, Medito, Coursera, Lightroom, Snapseed, Netflix, Tubi) captured from each app's public US App Store listing (apps.apple.com), Dec 18, 2026. Iro icon = Iro 4.0 d1-bold-violet (iro-assets/iro-4.0); Iro shown as "free to start" because it has a paid tier. Prices and their sources (Calm plans page, coursera.org/courseraplus, Lightroom App Store in-app purchases, Netflix US help page) are in capture/prices.md. Audible and Libby icons were captured but not used. Build: build/build.py (new format, receipt look).
