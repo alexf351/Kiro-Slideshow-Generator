@@ -258,13 +258,13 @@ lifestyle/lifestyle-0011.jpg,lifestyle,dock|summer,portrait,1080,1350,https://ww
 lifestyle/lifestyle-0012.jpg,lifestyle,palm,portrait,2126,2658,https://www.pinterest.com/pin/540713499032919036/,no
 lifestyle/lifestyle-0013.jpg,lifestyle,palm,portrait,1290,1711,https://www.pinterest.com/pin/1137440449695271497/,no
 lifestyle/lifestyle-0014.jpg,lifestyle,palm,portrait,3500,4377,https://www.pinterest.com/pin/979251512762749393/,no
-lifestyle/lifestyle-0015.jpg,lifestyle,sunset|beach|friends,portrait,1200,1800,https://www.pinterest.com/pin/906771706313333150/,no
-lifestyle/lifestyle-0016.jpg,lifestyle,couple|rain|umbrella|city,portrait,4284,5712,https://www.pinterest.com/pin/127860076917984558/,no
+lifestyle/lifestyle-0015.jpg,lifestyle,sunset|beach|friends,portrait,1200,1800,https://www.pinterest.com/pin/906771706313333150/,yes
+lifestyle/lifestyle-0016.jpg,lifestyle,couple|rain|umbrella|city,portrait,4284,5712,https://www.pinterest.com/pin/127860076917984558/,yes
 lifestyle/lifestyle-0017.jpg,lifestyle,beach,portrait,1080,1920,https://www.pinterest.com/pin/996562223837583951/,no
 lifestyle/lifestyle-0018.jpg,lifestyle,dock|summer,portrait,1440,1920,https://www.pinterest.com/pin/953496552372894233/,no
 lifestyle/lifestyle-0019.jpg,lifestyle,summer,portrait,1440,1920,https://www.pinterest.com/pin/596586281930474065/,no
 lifestyle/lifestyle-0020.jpg,lifestyle,couple|street|candid,portrait,1080,1350,https://www.pinterest.com/pin/13862711351057798/,no
-lifestyle/lifestyle-0021.jpg,lifestyle,friends|drinks|dinner,portrait,1080,1920,https://www.pinterest.com/pin/570057265361838528/,no
+lifestyle/lifestyle-0021.jpg,lifestyle,friends|drinks|dinner,portrait,1080,1920,https://www.pinterest.com/pin/570057265361838528/,yes
 lifestyle/lifestyle-0022.jpg,lifestyle,palm|beach|golden hour,portrait,1080,1920,https://www.pinterest.com/pin/1083256516635963465/,no
 lifestyle/lifestyle-0023.jpg,lifestyle,seaside|lunch|coastal|friends,portrait,1080,1408,https://www.pinterest.com/pin/418342252909477080/,no
 lifestyle/lifestyle-0024.jpg,lifestyle,palm,portrait,3072,4096,https://www.pinterest.com/pin/643170390583775123/,no
@@ -300,7 +300,7 @@ discipline/discipline-0008.jpg,discipline,morning|routine|bed,portrait,1290,2293
 discipline/discipline-0009.jpg,discipline,morning|journal|coffee,portrait,1080,1305,https://www.pinterest.com/pin/761249143295517952/,no
 discipline/discipline-0010.jpg,discipline,atomic habits|book,portrait,1080,1920,https://www.pinterest.com/pin/1072490098757101214/,no
 discipline/discipline-0011.jpg,discipline,journal|book|writing,portrait,1200,1600,https://www.pinterest.com/pin/811773901628758038/,no
-discipline/discipline-0012.jpg,discipline,workout|running|fitness,portrait,1080,1440,https://www.pinterest.com/pin/925137948469759461/,no
+discipline/discipline-0012.jpg,discipline,workout|running|fitness,portrait,1080,1440,https://www.pinterest.com/pin/925137948469759461/,yes
 discipline/discipline-0013.jpg,discipline,morning,portrait,1080,1630,https://www.pinterest.com/pin/1027383733730436244/,no
 discipline/discipline-0014.jpg,discipline,matcha|journal|morning|routine,portrait,1179,1792,https://www.pinterest.com/pin/666392076145487290/,no
 discipline/discipline-0015.jpg,discipline,matcha,square,1200,1200,https://www.pinterest.com/pin/398850110769424085/,no
@@ -327,7 +327,7 @@ fashion/fashion-0005.jpg,fashion,baggy jeans|outfit,portrait,1080,1920,https://w
 fashion/fashion-0006.jpg,fashion,streetwear|outfit,portrait,1200,1600,https://www.pinterest.com/pin/674343744250678379/,no
 fashion/fashion-0007.jpg,fashion,baggy jeans|knit|outfit,portrait,1080,1920,https://www.pinterest.com/pin/1110981801865130157/,no
 fashion/fashion-0008.jpg,fashion,street style|old money|outfit|fall|jacket,portrait,1080,1920,https://www.pinterest.com/pin/1114922451530467995/,no
-fashion/fashion-0009.jpg,fashion,street style|iced coffee,portrait,1440,1920,https://www.pinterest.com/pin/1136807130968244119/,no
+fashion/fashion-0009.jpg,fashion,street style|iced coffee,portrait,1440,1920,https://www.pinterest.com/pin/1136807130968244119/,yes
 fashion/fashion-0010.jpg,fashion,baggy jeans|knit|outfit,portrait,1080,1920,https://www.pinterest.com/pin/1105141196098752398/,no
 fashion/fashion-0011.jpg,fashion,streetwear|cap|outfit,portrait,1125,1453,https://www.pinterest.com/pin/1012254453755600752/,no
 fashion/fashion-0012.jpg,fashion,streetwear|cap|outfit,portrait,1284,1738,https://www.pinterest.com/pin/679058450070271537/,no
@@ -344,13 +344,13 @@ fashion/fashion-0022.jpg,fashion,baggy jeans|knit|outfit,portrait,1080,1920,http
 fashion/fashion-0023.jpg,fashion,baggy jeans|knit|outfit,portrait,1086,1448,https://www.pinterest.com/pin/1108237420839937282/,no
 fashion/fashion-0024.jpg,fashion,quiet luxury|outfit,portrait,1536,2048,https://www.pinterest.com/pin/438678819976429330/,no
 fashion/fashion-0025.jpg,fashion,knit|old money|quiet luxury|outfit,portrait,1320,1974,https://www.pinterest.com/pin/1144899536559809317/,no
-fashion/fashion-0026.jpg,fashion,streetwear|hoodie|outfit|cafe,portrait,1179,1977,https://www.pinterest.com/pin/930978554234541382/,no
+fashion/fashion-0026.jpg,fashion,streetwear|hoodie|outfit|cafe,portrait,1179,1977,https://www.pinterest.com/pin/930978554234541382/,yes
 fashion/fashion-0027.jpg,fashion,quiet luxury|outfit,portrait,1200,2133,https://www.pinterest.com/pin/335518241012046543/,no
 fashion/fashion-0028.jpg,fashion,baggy jeans|leather jacket,portrait,2400,3078,https://www.pinterest.com/pin/942941240755799313/,no
 fashion/fashion-0029.jpg,fashion,streetwear|outfit,portrait,1170,1446,https://www.pinterest.com/pin/1097893215428062790/,no
 fashion/fashion-0030.jpg,fashion,streetwear|outfit,portrait,1170,1453,https://www.pinterest.com/pin/1123225963436256722/,no
 journaling/journaling-0001.jpg,journaling,journal|handwritten|pen|scrapbook,portrait,3024,4032,https://www.pinterest.com/pin/633387443432168/,no
-journaling/journaling-0002.jpg,journaling,journal|handwritten|notebook|pen,portrait,1199,1800,https://www.pinterest.com/pin/821203313355686776/,no
+journaling/journaling-0002.jpg,journaling,journal|handwritten|notebook|pen,portrait,1199,1800,https://www.pinterest.com/pin/821203313355686776/,yes
 journaling/journaling-0003.jpg,journaling,journal|handwritten|notebook|pen,portrait,1456,1941,https://www.pinterest.com/pin/384565255703040152/,no
 journaling/journaling-0004.jpg,journaling,journal|coffee|cozy|notebook|pen,portrait,1080,1620,https://www.pinterest.com/pin/540854236507179104/,no
 journaling/journaling-0005.jpg,journaling,journal|notebook|pen|bed|flat lay,portrait,1125,1390,https://www.pinterest.com/pin/748371663115145064/,no
@@ -398,7 +398,7 @@ reading/reading-0006.jpg,reading,book|grass|outdoors|reading,portrait,1200,1499,
 reading/reading-0007.jpg,reading,book|hammock|reading,portrait,1179,1942,https://www.pinterest.com/pin/1095219203161170156/,no
 reading/reading-0008.jpg,reading,grass|reading|book,portrait,4480,6720,https://www.pinterest.com/pin/932667404125559672/,no
 reading/reading-0009.jpg,reading,book|grass|reading,portrait,1080,1288,https://www.pinterest.com/pin/1006202741771398826/,no
-reading/reading-0010.jpg,reading,book|grass|reading,portrait,1200,1800,https://www.pinterest.com/pin/820710732138585152/,no
+reading/reading-0010.jpg,reading,book|grass|reading,portrait,1200,1800,https://www.pinterest.com/pin/820710732138585152/,yes
 reading/reading-0011.jpg,reading,bookstore|book|reading,portrait,1216,2160,https://www.pinterest.com/pin/315322411435499926/,no
 reading/reading-0012.jpg,reading,bookstore|book|reading,portrait,1080,1920,https://www.pinterest.com/pin/1143984742876754052/,no
 reading/reading-0013.jpg,reading,bookstore|book|reading,portrait,1275,1716,https://www.pinterest.com/pin/708472585144360701/,no
@@ -562,7 +562,7 @@ iphone-desk/iphone-desk-0002.jpg,iphone-desk,iphone|screen not visible|daylight|
 iphone-desk/iphone-desk-0003.jpg,iphone-desk,iphone|screen not visible|daylight|desk|airpods,portrait,2768,4160,https://www.pinterest.com/pin/847169379908274715/,no
 iphone-desk/iphone-desk-0004.jpg,iphone-desk,iphone|screen not visible|daylight|desk,portrait,1200,1992,https://www.pinterest.com/pin/1060386674770005995/,no
 iphone-desk/iphone-desk-0005.jpg,iphone-desk,iphone|screen not visible|daylight|laptop|coffee|cafe,portrait,1080,1920,https://www.pinterest.com/pin/1114148395334028405/,no
-iphone-desk/iphone-desk-0006.jpg,iphone-desk,iphone|screen not visible|daylight|notebook|coffee|bed,portrait,1080,1329,https://www.pinterest.com/pin/1020557965557023860/,no
+iphone-desk/iphone-desk-0006.jpg,iphone-desk,iphone|screen not visible|daylight|notebook|coffee|bed,portrait,1080,1329,https://www.pinterest.com/pin/1020557965557023860/,yes
 iphone-desk/iphone-desk-0007.jpg,iphone-desk,iphone|screen not visible|daylight|desk|laptop|coffee,portrait,3072,4096,https://www.pinterest.com/pin/751186412893940549/,no
 iphone-desk/iphone-desk-0008.jpg,iphone-desk,iphone|screen not visible|dark,portrait,1080,1349,https://www.pinterest.com/pin/25051341671720404/,no
 iphone-desk/iphone-desk-0009.jpg,iphone-desk,iphone|lock screen|daylight|desk,portrait,1440,1800,https://www.pinterest.com/pin/885168501774524526/,no
@@ -577,7 +577,7 @@ iphone-lifestyle/iphone-lifestyle-0001.jpg,iphone-lifestyle,iphone|screen not vi
 iphone-lifestyle/iphone-lifestyle-0002.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|subway,portrait,4928,7389,https://www.pinterest.com/pin/1066086543094594611/,no
 iphone-lifestyle/iphone-lifestyle-0003.jpg,iphone-lifestyle,iphone|screen not visible|dark|car|coffee|headphones,portrait,1080,1918,https://www.pinterest.com/pin/68539225574675504/,no
 iphone-lifestyle/iphone-lifestyle-0004.jpg,iphone-lifestyle,iphone|screen not visible|daylight,portrait,1080,1350,https://www.pinterest.com/pin/1030128114778903592/,no
-iphone-lifestyle/iphone-lifestyle-0005.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|coffee,portrait,1440,1918,https://www.pinterest.com/pin/643874078019606813/,no
+iphone-lifestyle/iphone-lifestyle-0005.jpg,iphone-lifestyle,iphone|screen not visible|daylight|hand|coffee,portrait,1440,1918,https://www.pinterest.com/pin/643874078019606813/,yes
 iphone-lifestyle/iphone-lifestyle-0006.jpg,iphone-lifestyle,iphone|back|daylight|hand,portrait,1920,2560,https://www.pinterest.com/pin/910712355904287255/,no
 iphone-lifestyle/iphone-lifestyle-0007.jpg,iphone-lifestyle,iphone|blank|daylight|hand|rain,portrait,1936,2592,https://www.pinterest.com/pin/646829565258720890/,no
 iphone-lifestyle/iphone-lifestyle-0008.jpg,iphone-lifestyle,iphone|lock screen|daylight|bed,portrait,1179,1572,https://www.pinterest.com/pin/862580134922012807/,no

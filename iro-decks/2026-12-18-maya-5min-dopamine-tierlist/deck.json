@@ -1,0 +1,129 @@
+{
+ "hue": 160,
+ "flip": true,
+ "big_size": 190,
+ "cover": [
+  "tier list of",
+  "Dopamine",
+  "in 5 minutes"
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your best 5 minutes?",
+ "subs": [
+  "earned",
+  "great",
+  "good",
+  "meh",
+  "cheap",
+  "stolen"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "5 min of learning",
+    "note": "(apps like iro)",
+    "label_size": 22
+   },
+   {
+    "icon": "person_walking",
+    "label": "a walk\noutside"
+   },
+   {
+    "icon": "phone_call",
+    "label": "calling\na friend"
+   },
+   {
+    "icon": "check",
+    "label": "finishing one\nsmall task"
+   }
+  ],
+  [
+   {
+    "icon": "music",
+    "label": "one song,\nfull volume"
+   },
+   {
+    "icon": "sun",
+    "label": "sun on\nyour face"
+   },
+   {
+    "icon": "shower",
+    "label": "cold water\non your face"
+   },
+   {
+    "icon": "broom",
+    "label": "tidying\none surface"
+   }
+  ],
+  [
+   {
+    "icon": "coffee",
+    "label": "a really\ngood coffee"
+   },
+   {
+    "icon": "books",
+    "label": "5 pages\nof a book"
+   },
+   {
+    "icon": "memo",
+    "label": "crossing off\na to-do"
+   },
+   {
+    "icon": "biceps",
+    "label": "20\npush-ups"
+   }
+  ],
+  [
+   {
+    "icon": "game",
+    "label": "one round of\na phone game"
+   },
+   {
+    "icon": "croissant",
+    "label": "a snack you\ndon't need"
+   },
+   {
+    "icon": "newspaper",
+    "label": "skimming\nthe news"
+   },
+   {
+    "icon": "shopping",
+    "label": "adding to cart\n(not buying)"
+   }
+  ],
+  [
+   {
+    "icon": "mobile_phone",
+    "label": "checking\nyour likes"
+   },
+   {
+    "icon": "email",
+    "label": "refreshing\nyour inbox"
+   },
+   {
+    "icon": "popcorn",
+    "label": "one episode\n\"for 5 min\""
+   },
+   {
+    "icon": "speech_balloon",
+    "label": "texting\nyour ex"
+   }
+  ],
+  [
+   {
+    "icon": "reels",
+    "label": "reels \"for\n5 minutes\""
+   },
+   {
+    "icon": "youtube",
+    "label": "one more\nshort"
+   },
+   {
+    "icon": "tv",
+    "label": "autoplay\nnext episode"
+   },
+   null
+  ]
+ ]
+}
