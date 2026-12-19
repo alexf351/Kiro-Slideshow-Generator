@@ -1,0 +1,19 @@
+{
+  "post_id": "105c9d41-071a-4ed3-956f-c2686d4795dd",
+  "platform": "tiktok",
+  "account": "alexlearns.ai",
+  "account_id": 116349,
+  "tiktok_draft": true,
+  "tiktok_draft_verified_with_get_post": true,
+  "uploaded_at": "2026-12-19T16:54:16Z",
+  "scheduled_at": "2026-12-19T17:10:00Z",
+  "media_ids": [
+    "3043b82a-70f9-4dc4-bee2-9d4accda498d",
+    "66e3ef4f-9acc-4eb9-81e0-9d76f8be5192",
+    "4fd7b7a6-af76-49f0-8d16-f7b6901f7c2b",
+    "9a7957c7-bd9b-4667-bf3e-b5e238fec2a2",
+    "cc378079-152d-4688-9c5c-d2249fb1b337",
+    "3a231155-4250-4e3c-bfe8-17e08c2bb754"
+  ],
+  "replaces": "slideshow-2026-12-19-alexlearns-chatgpt-annoyances (Alex: not app based)"
+}
