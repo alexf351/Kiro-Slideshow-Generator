@@ -1,0 +1,129 @@
+{
+ "hue": 40,
+ "flip": false,
+ "big_size": 190,
+ "cover": [
+  "tier list of",
+  "Glow ups",
+  "before 2027"
+ ],
+ "header": "be honest",
+ "footer": "what's your 2027 glow up?",
+ "subs": [
+  "real",
+  "great",
+  "good",
+  "meh",
+  "cheap",
+  "fake"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learn a skill",
+    "note": "(apps like iro)",
+    "label_size": 24
+   },
+   {
+    "icon": "person_walking",
+    "label": "a walk\nevery day"
+   },
+   {
+    "icon": "open_book",
+    "label": "10 pages\na day"
+   },
+   {
+    "icon": "hugging",
+    "label": "friends who\nhype you up"
+   }
+  ],
+  [
+   {
+    "icon": "cooking",
+    "label": "cooking\nreal meals"
+   },
+   {
+    "icon": "lotion",
+    "label": "skincare you\nactually do"
+   },
+   {
+    "icon": "haircut",
+    "label": "a really\ngood haircut"
+   },
+   {
+    "icon": "biceps",
+    "label": "lifting\nweights"
+   }
+  ],
+  [
+   {
+    "icon": "droplet",
+    "label": "drinking\nmore water"
+   },
+   {
+    "icon": "broom",
+    "label": "a clean\nroom"
+   },
+   {
+    "icon": "notebook",
+    "label": "journaling"
+   },
+   {
+    "icon": "dress",
+    "label": "one outfit you\nfeel great in"
+   }
+  ],
+  [
+   {
+    "icon": "notepad",
+    "label": "a new\nplanner"
+   },
+   {
+    "icon": "spiral_calendar",
+    "label": "a 30 day\nchallenge"
+   },
+   {
+    "icon": "clapper",
+    "label": "a 5am routine\nvideo"
+   },
+   {
+    "icon": "test_tube",
+    "label": "the viral\nserum"
+   }
+  ],
+  [
+   {
+    "icon": "framed_picture",
+    "label": "a vision board\nyou never see"
+   },
+   {
+    "icon": "megaphone",
+    "label": "\"new year\nnew me\" post"
+   },
+   {
+    "icon": "credit_card",
+    "label": "a gym you\nnever go to"
+   },
+   {
+    "icon": "phone_off",
+    "label": "deleting apps\nfor one day"
+   }
+  ],
+  [
+   {
+    "icon": "mobile_phone",
+    "label": "comparing\nyourself online"
+   },
+   {
+    "icon": "camera_flash",
+    "label": "filters"
+   },
+   {
+    "icon": "calendar",
+    "label": "waiting for\njan 1"
+   },
+   null
+  ]
+ ]
+}

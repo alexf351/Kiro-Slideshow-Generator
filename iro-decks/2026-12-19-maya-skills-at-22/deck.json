@@ -1,0 +1,50 @@
+{
+ "cover": [
+  "skills to learn at",
+  "22",
+  [
+   "so you're not",
+   "behind at 30"
+  ]
+ ],
+ "footer": "which one are you starting?",
+ "skills": [
+  {
+   "icon": "cooking",
+   "skill": "cooking 5 meals without a recipe",
+   "at22": "burn a few dinners",
+   "at30": "a real meal on a tired Tuesday"
+  },
+  {
+   "icon": "speech_balloon",
+   "skill": "talking to anyone",
+   "at22": "say hi first, even if it's awkward",
+   "at30": "every room feels easier"
+  },
+  {
+   "icon": "iro",
+   "skill": "5 min of learning a day",
+   "note": "(apps like iro)",
+   "at22": "learn, then scroll",
+   "at30": "8 years of 5 minutes adds up"
+  },
+  {
+   "icon": "money_bag",
+   "skill": "knowing where your money goes",
+   "at22": "check your spending weekly",
+   "at30": "no panic opening your bank app"
+  },
+  {
+   "icon": "plate",
+   "skill": "doing things alone",
+   "at22": "dinner, a movie, a trip, solo",
+   "at30": "you never wait on anyone to live"
+  },
+  {
+   "icon": "phone_arrow",
+   "skill": "being the friend who texts first",
+   "at22": "send the \"saw this and thought of you\" text",
+   "at30": "your friends are still your friends"
+  }
+ ]
+}
