@@ -17,6 +17,7 @@ import StockSearch from './StockSearch';
 import { THEME_PACKS } from './themes';
 import type { StockProvider } from './stockPhotos';
 import { useUI } from './ui';
+import { studioFetch } from './studioFetch';
 
 type Props = {
   // When set, the Library is in "pick a background" mode. Tapping any item
@@ -116,7 +117,7 @@ export default function Library({ pickMode, pexelsKey, unsplashKey, pixabayKey }
     if (!/^https?:$/.test(parsed.protocol)) { ui.notify('Use an http(s) image link.', { type: 'error' }); return; }
     setUrlBusy(true);
     try {
-      const res = await fetch(`/api/proxy-image?url=${encodeURIComponent(u)}`);
+      const res = await studioFetch(`/api/proxy-image?url=${encodeURIComponent(u)}`);
       if (!res.ok) throw new Error(`couldn’t fetch (${res.status})`);
       const blob = await res.blob();
       if (!blob.type.startsWith('image/')) throw new Error('that link isn’t an image — use the image address (right-click → Copy image address).');

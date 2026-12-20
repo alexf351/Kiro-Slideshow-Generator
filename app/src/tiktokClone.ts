@@ -18,6 +18,7 @@ import ironSpec from '../../IRO_SLIDESHOW_JSON_SPEC.md?raw';
 import { callClaude, extractToolUse, type ClaudeModelId, type RequestContentBlock } from './anthropic';
 import { addStockItem, blobToDataUrl, type MediaItem } from './mediaBank';
 import { PRESET_KEYS, type PresetKey } from './presets';
+import { apiUrl } from './basePath';
 
 export type SourceSlide = {
   index: number;
@@ -142,8 +143,8 @@ const EMIT_CLONE_TOOL = {
   },
 };
 
-const PROXY_ENDPOINT = '/api/proxy-tiktok-image';
-const SCRAPE_ENDPOINT = '/api/scrape-tiktok';
+const PROXY_ENDPOINT = apiUrl('/api/proxy-tiktok-image');
+const SCRAPE_ENDPOINT = apiUrl('/api/scrape-tiktok');
 
 export async function scrapeTikTok(url: string): Promise<ScrapeResult> {
   const res = await fetch(`${SCRAPE_ENDPOINT}?url=${encodeURIComponent(url)}`);

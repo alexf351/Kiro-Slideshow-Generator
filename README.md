@@ -1,5 +1,11 @@
 # Iro Slideshow Generator
 
+> **Legacy code: the Studio is not developed here any more.** Since December 10, 2026 it is
+> developed in Alex's Growth OS repository (private). This repository is now the **photo
+> library** (`iro-assets/`) and **Duet's deck workspace** (`iro-decks/`): only photos, the photo
+> index and decks are committed here. The code still runs as it was on that day (`4ac155c`),
+> and the Studio's deployment keeps serving it. See [`CLAUDE.md`](CLAUDE.md).
+
 [![CI](https://github.com/alexf351/Kiro-Slideshow-Generator/actions/workflows/ci.yml/badge.svg)](https://github.com/alexf351/Kiro-Slideshow-Generator/actions/workflows/ci.yml)
 
 A browser-based studio for making TikTok / Reels / Shorts **photo-slideshow** posts

@@ -7,8 +7,14 @@
 // Response shape — see ScrapeResult below. Image URLs returned here are
 // raw TikTok CDN URLs; the client should fetch them through
 // /api/proxy-tiktok-image to avoid hotlink protection.
+//
+// Public on purpose: other tools call this without any token. What keeps it
+// from being a general-purpose fetcher is that it only ever requests
+// tiktok.com hosts — the URL it is given AND every redirect hop after it
+// (a tiktok.com link that redirects somewhere else is not followed).
 
 import type { VercelRequest, VercelResponse } from '@vercel/node';
+import { fetchWithinAllowlist } from '../lib/safe-fetch.js';
 
 type SourceSlide = {
   index: number;
@@ -65,13 +71,25 @@ function headersFor(ua: string): Record<string, string> {
 // sees a real post URL.
 const SHORTLINK_HOSTS = new Set(['vm.tiktok.com', 'vt.tiktok.com', 'm.tiktok.com']);
 
+function isTikTokHost(parsed: URL): boolean {
+  if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return false;
+  return /(^|\.)tiktok\.com$/i.test(parsed.hostname);
+}
+
 function isTikTokUrl(u: string): boolean {
   try {
-    const parsed = new URL(u);
-    return /(^|\.)tiktok\.com$/i.test(parsed.hostname);
+    return isTikTokHost(new URL(u));
   } catch {
     return false;
   }
+}
+
+// fetch() that follows redirects only while they stay on tiktok.com. For a
+// normal TikTok link (short links included) every hop is on tiktok.com, so
+// this behaves exactly like redirect: 'follow'. A hop to any other host is
+// not requested; the redirect response itself comes back instead.
+function fetchTikTok(url: string, ua: string): Promise<Response> {
+  return fetchWithinAllowlist(url, { method: 'GET', headers: headersFor(ua) }, isTikTokHost);
 }
 
 function looksLikeShortlink(parsedUrl: URL): boolean {
@@ -85,11 +103,7 @@ function looksLikeShortlink(parsedUrl: URL): boolean {
 async function resolveTikTokUrl(input: string, ua: string): Promise<string> {
   const parsed = new URL(input);
   if (!looksLikeShortlink(parsed)) return input;
-  const res = await fetch(input, {
-    method: 'GET',
-    redirect: 'follow',
-    headers: headersFor(ua),
-  });
+  const res = await fetchTikTok(input, ua);
   return res.url || input;
 }
 
@@ -164,8 +178,12 @@ function extractCanonicalPostUrl(html: string): string | null {
   const m = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i);
   if (!m) return null;
   const href = m[1];
-  // Only follow if it points to a single-post page on tiktok.com.
-  if (!/https?:\/\/(www\.)?tiktok\.com\/@[^/]+\/(photo|video)\/\d+/.test(href)) return null;
+  // Only follow if it is a single-post page on tiktok.com: the address has to
+  // start with that, not merely contain it somewhere (a query string on
+  // another host would), and its host has to pass the same test as the
+  // address the caller gave.
+  if (!/^https?:\/\/(www\.)?tiktok\.com\/@[^/]+\/(photo|video)\/\d+/.test(href)) return null;
+  if (!isTikTokUrl(href)) return null;
   return href;
 }
 
@@ -269,7 +287,7 @@ async function fetchPage(url: string, ua: string): Promise<Response> {
   for (let a = 0; a < maxAttempts; a++) {
     let res: Response;
     try {
-      res = await fetch(url, { headers: headersFor(ua), redirect: 'follow' });
+      res = await fetchTikTok(url, ua);
     } catch (e) {
       if (a < maxAttempts - 1) { await new Promise((r) => setTimeout(r, 700 * (a + 1))); continue; }
       throw e;

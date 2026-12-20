@@ -59,7 +59,8 @@ export function buildReadyDecks(
   const decks: ReadyDeck[] = [];
   for (const [path, raw] of Object.entries(jsonFiles)) {
     const file = baseName(path);
-    if (!file.endsWith('.json')) continue;
+    // "<deck>.json.growthos.json" is a Growth OS record about a deck, not a deck.
+    if (!file.endsWith('.json') || file.endsWith('.growthos.json')) continue;
     const slug = file.slice(0, -'.json'.length);
     let deck: Record<string, unknown>;
     try {
