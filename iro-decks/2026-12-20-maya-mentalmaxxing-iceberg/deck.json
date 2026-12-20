@@ -1,0 +1,139 @@
+{
+ "cover": [
+  "Iceberg of",
+  "Mentalmaxxing",
+  "things"
+ ],
+ "header": "how deep did you go?",
+ "tiers": [
+  {
+   "icon_y": 205,
+   "box": 100,
+   "items": [
+    {
+     "icon": "droplet",
+     "label": "hydration",
+     "x": 290
+    },
+    {
+     "icon": "bed",
+     "label": "8-hour\nsleep",
+     "x": 455
+    },
+    {
+     "icon": "salad",
+     "label": "eating well",
+     "x": 625
+    },
+    {
+     "icon": "person_walking",
+     "label": "movement",
+     "x": 800
+    }
+   ]
+  },
+  {
+   "icon_y": 430,
+   "box": 100,
+   "items": [
+    {
+     "icon": "mountain",
+     "label": "discipline",
+     "x": 275
+    },
+    {
+     "icon": "alarm_clock",
+     "label": "punctuality",
+     "x": 450
+    },
+    {
+     "icon": "sun",
+     "label": "morning\nsunlight",
+     "x": 630
+    },
+    {
+     "icon": "ice",
+     "label": "cold\nplunge",
+     "x": 805
+    }
+   ]
+  },
+  {
+   "icon_y": 690,
+   "box": 100,
+   "items": [
+    {
+     "icon": "no_phones",
+     "label": "screen time\nlimits",
+     "x": 270
+    },
+    {
+     "icon": "chess",
+     "label": "high-iq\nhobby",
+     "x": 445
+    },
+    {
+     "icon": "bell_with_slash",
+     "label": "informational\ndiet",
+     "x": 630
+    },
+    {
+     "icon": "biceps",
+     "label": "strength\ntraining",
+     "x": 815
+    }
+   ]
+  },
+  {
+   "icon_y": 945,
+   "box": 100,
+   "items": [
+    {
+     "icon": "slot",
+     "label": "variable\nreward loops",
+     "x": 340
+    },
+    {
+     "icon": "lotus",
+     "label": "nervous system\nregulation",
+     "x": 545
+    },
+    {
+     "icon": "label",
+     "label": "affect\nlabeling",
+     "x": 745
+    }
+   ]
+  },
+  {
+   "icon_y": 1170,
+   "box": 84,
+   "items": [
+    {
+     "icon": "hourglass_not_done",
+     "label": "attention\nresidue",
+     "x": 375,
+     "size": 23
+    },
+    {
+     "icon": "iro",
+     "label": "learn, then scroll\n(apps like iro)",
+     "x": 545,
+     "size": 23
+    },
+    {
+     "icon": "thought",
+     "label": "cognitive\ndefusion",
+     "x": 720,
+     "size": 23
+    }
+   ]
+  }
+ ],
+ "head_scale": 1.18,
+ "head_x": 268,
+ "head_y": 372,
+ "t0_top": 175,
+ "t1_top": 948,
+ "t2_top": 1075
+}
