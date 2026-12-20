@@ -1,0 +1,17 @@
+{
+ "a": {
+  "part": 12,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {"key": "musixmatch", "name": "Musixmatch", "desc": "Lyrics that scroll<br>with the song, plus<br>translations", "bg": "#111"},
+   {"key": "iro", "name": "Iro AI", "desc": "5-minute lessons<br>that teach you to<br>actually use AI", "src": "iro-practice.png", "bg": "#FCFAF6"},
+   {"key": "stellarium", "name": "Stellarium", "desc": "Point your phone<br>at the sky and it<br>names the stars", "bg": "#0E1020"},
+   {"key": "depop", "name": "Depop", "desc": "Snap your old clothes<br>and AI writes the<br>listing to sell them", "bg": "#fff"},
+   {"key": "timetree", "name": "TimeTree", "desc": "One shared calendar<br>for your family,<br>partner or roommates", "bg": "#fff"},
+   {"key": "roadtrippers", "name": "Roadtrippers", "desc": "Finds weird roadside<br>stops along any<br>road trip route", "bg": "#fff"},
+   {"key": "tasty", "name": "Tasty", "desc": "Type in what's in<br>your fridge and get<br>a recipe for it", "bg": "#fff"},
+   {"key": "bff", "name": "BFF by Bumble", "desc": "Bumble's app for<br>making new friends,<br>and it's all free", "contain": true, "pos": "50% 50%", "bg": "#FFF07A"},
+   {"key": "paired", "name": "Paired", "desc": "A daily question you<br>and your partner<br>both answer", "pos": "50% 50%", "bg": "#8850F4"}
+  ]
+ }
+}
