@@ -1,0 +1,51 @@
+{
+ "part": "part 2",
+ "cover": [
+  "skills to learn at",
+  "22",
+  [
+   "so you're not",
+   "behind at 30"
+  ]
+ ],
+ "footer": "which one did you learn too late?",
+ "skills": [
+  {
+   "icon": "handshake",
+   "skill": "asking for more",
+   "at22": "ask \"is that your best price?\"",
+   "at30": "you stop taking the first offer"
+  },
+  {
+   "icon": "wrench",
+   "skill": "fixing small things yourself",
+   "at22": "a button, a toilet, a flat tire",
+   "at30": "stuff breaks and you don't panic"
+  },
+  {
+   "icon": "seedling",
+   "skill": "being bad at something new",
+   "at22": "join the beginner class anyway",
+   "at30": "you're never \"too old to start\""
+  },
+  {
+   "icon": "iro",
+   "skill": "learning a little every day",
+   "note": "(apps like iro)",
+   "at22": "5 min of learning, then scroll",
+   "at30": "you're the one people ask"
+  },
+  {
+   "icon": "door",
+   "skill": "knowing when to leave",
+   "at22": "leave the party when you want",
+   "at30": "you don't stay years too long"
+  },
+  {
+   "icon": "folded_hands",
+   "skill": "saying sorry with no \"but\"",
+   "at22": "\"i was wrong. i'm sorry.\" full stop",
+   "at30": "people trust you faster"
+  }
+ ]
+}
