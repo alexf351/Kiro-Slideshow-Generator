@@ -1,0 +1,51 @@
+{
+ "part": "part 3",
+ "cover": [
+  "skills to learn at",
+  "22",
+  [
+   "so you're not",
+   "behind at 30"
+  ]
+ ],
+ "footer": "which one is hardest for you?",
+ "skills": [
+  {
+   "icon": "alarm_clock",
+   "skill": "being on time",
+   "at22": "leave 10 minutes early",
+   "at30": "people count on you"
+  },
+  {
+   "icon": "magnifying_glass_tilted_left",
+   "skill": "reading the fine print",
+   "at22": "read the whole lease first",
+   "at30": "no surprise fees"
+  },
+  {
+   "icon": "iro",
+   "skill": "picking things up fast",
+   "at22": "5 min of learning, every day",
+   "at30": "new things don't scare you",
+   "note": "(apps like iro)"
+  },
+  {
+   "icon": "ear",
+   "skill": "taking feedback",
+   "at22": "say \"thanks, i'll try that\"",
+   "at30": "you get better, not defensive"
+  },
+  {
+   "icon": "angry_face",
+   "skill": "not replying while angry",
+   "at22": "write it, don't send it",
+   "at30": "small fights stay small"
+  },
+  {
+   "icon": "chequered_flag",
+   "skill": "finishing what you start",
+   "at22": "finish one small thing a week",
+   "at30": "your ideas turn into real things"
+  }
+ ]
+}

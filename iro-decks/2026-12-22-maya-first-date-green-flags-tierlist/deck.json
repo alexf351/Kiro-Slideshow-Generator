@@ -1,0 +1,143 @@
+{
+ "cover": [
+  "first date",
+  "green flags",
+  "ranked honestly"
+ ],
+ "person_h": 560,
+ "person_top": 300,
+ "person_cx": 515,
+ "ledge": [
+  0,
+  215,
+  973
+ ],
+ "base": [
+  250,
+  1025,
+  1165
+ ],
+ "sizes": [
+  170,
+  176,
+  120
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your #1 green flag?",
+ "subs": [
+  "keep them",
+  "second date",
+  "good sign",
+  "bare minimum",
+  "doesn't count",
+  "red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "bellhop_bell",
+    "label": "nice to\nthe waiter"
+   },
+   {
+    "icon": "ear",
+    "label": "actually\nlistens"
+   },
+   {
+    "icon": "iro",
+    "label": "always learning",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "elephant",
+    "label": "remembers\nsmall details"
+   }
+  ],
+  [
+   {
+    "icon": "alarm_clock",
+    "label": "on time"
+   },
+   {
+    "icon": "no_mobile_phones",
+    "label": "phone stays\naway"
+   },
+   {
+    "icon": "face_with_tears_of_joy",
+    "label": "laughs at\nthemselves"
+   },
+   {
+    "icon": "round_pushpin",
+    "label": "picks\nthe place"
+   }
+  ],
+  [
+   {
+    "icon": "telephone_receiver",
+    "label": "calls\ntheir mom"
+   },
+   {
+    "icon": "french_fries",
+    "label": "shares\ntheir fries"
+   },
+   {
+    "icon": "automobile",
+    "label": "walks you\nto your car"
+   },
+   {
+    "icon": "clinking_beer_mugs",
+    "label": "has close\nfriends"
+   }
+  ],
+  [
+   {
+    "icon": "door",
+    "label": "holds\nthe door"
+   },
+   {
+    "icon": "shower",
+    "label": "showered"
+   },
+   {
+    "icon": "briefcase",
+    "label": "has a job"
+   },
+   {
+    "icon": "camera",
+    "label": "looks like\ntheir photos"
+   }
+  ],
+  [
+   {
+    "icon": "headphone",
+    "label": "good music\ntaste"
+   },
+   {
+    "icon": "crystal_ball",
+    "label": "compatible\nzodiac sign"
+   },
+   {
+    "icon": "racing_car",
+    "label": "a nice car"
+   },
+   {
+    "icon": "straight_ruler",
+    "label": "being tall"
+   }
+  ],
+  [
+   {
+    "icon": "two_hearts",
+    "label": "\"we're\nsoulmates\""
+   },
+   {
+    "icon": "mobile_phone",
+    "label": "200 texts\nby morning"
+   },
+   {
+    "icon": "ring",
+    "label": "planning\nthe wedding"
+   },
+   null
+  ]
+ ]
+}

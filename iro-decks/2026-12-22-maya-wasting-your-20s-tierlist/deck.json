@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "are you",
+  "wasting",
+  "your 20s?"
+ ],
+ "person_h": 590,
+ "person_top": 300,
+ "person_cx": 541,
+ "base": [
+  250,
+  1040,
+  1190
+ ],
+ "sizes": [
+  176,
+  190,
+  140
+ ],
+ "header": "prove me wrong",
+ "footer": "which one are you guilty of?",
+ "subs": [
+  "never a waste",
+  "worth it",
+  "fine",
+  "depends",
+  "kind of a waste",
+  "total waste"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "cityscape",
+    "label": "moving to\na new city"
+   },
+   {
+    "icon": "telephone_receiver",
+    "label": "calling\nyour parents"
+   },
+   {
+    "icon": "money_bag",
+    "label": "saving\na little early"
+   },
+   {
+    "icon": "raising_hands",
+    "label": "friends who\npush you"
+   }
+  ],
+  [
+   {
+    "icon": "door",
+    "label": "quitting the\nwrong job"
+   },
+   {
+    "icon": "love_letter",
+    "label": "asking\nthem out"
+   },
+   {
+    "icon": "speaking_head",
+    "label": "a second\nlanguage"
+   },
+   {
+    "icon": "fork_and_knife_with_plate",
+    "label": "hosting\ndinners"
+   }
+  ],
+  [
+   {
+    "icon": "dog_face",
+    "label": "getting\na dog"
+   },
+   {
+    "icon": "guitar",
+    "label": "concerts"
+   },
+   {
+    "icon": "house",
+    "label": "living with\nroommates"
+   },
+   {
+    "icon": "graduation_cap",
+    "label": "a master's\ndegree"
+   }
+  ],
+  [
+   {
+    "icon": "heart_with_arrow",
+    "label": "dating apps"
+   },
+   {
+    "icon": "necktie",
+    "label": "a 9 to 5"
+   },
+   {
+    "icon": "american_football",
+    "label": "fantasy\nfootball"
+   },
+   {
+    "icon": "video_game",
+    "label": "video games"
+   }
+  ],
+  [
+   {
+    "icon": "beer_mug",
+    "label": "hungover\nsundays"
+   },
+   {
+    "icon": "sport_utility_vehicle",
+    "label": "a car you\ncan't afford"
+   },
+   {
+    "icon": "spiral_calendar",
+    "label": "plans you\ndidn't want"
+   },
+   {
+    "icon": "laptop",
+    "label": "working every\nweekend"
+   }
+  ],
+  [
+   {
+    "icon": "mobile_phone_with_arrow",
+    "label": "texting\nyour ex"
+   },
+   {
+    "icon": "mirror",
+    "label": "comparing\nyourself"
+   },
+   {
+    "icon": "face_with_symbols_on_mouth",
+    "label": "arguing\nonline"
+   },
+   null
+  ]
+ ]
+}
