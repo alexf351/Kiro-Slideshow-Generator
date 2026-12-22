@@ -1,0 +1,17 @@
+{
+ "a": {
+  "part": 13,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {"key": "radiogarden", "name": "Radio Garden", "desc": "Spin a globe and<br>listen to live radio<br>from any green dot", "bg": "#2010F0"},
+   {"key": "iro", "name": "Iro AI", "desc": "Pick an AI tool and<br>get good at it in<br>5 minutes a day", "src": "iro-paths.png", "bg": "#FBF7F2"},
+   {"key": "geoguessr", "name": "GeoGuessr", "desc": "It drops you in a real<br>place and you guess<br>where on Earth it is", "pos": "0% 0%", "bg": "#0C4A5A"},
+   {"key": "flashfood", "name": "Flashfood", "desc": "Big discounts on<br>groceries near their<br>best by date", "bg": "#fff"},
+   {"key": "bandlab", "name": "BandLab", "desc": "A free music studio<br>for recording songs<br>and making beats", "bg": "#000"},
+   {"key": "geocaching", "name": "Geocaching", "desc": "A real life treasure<br>hunt. There's probably<br>one near you now", "bg": "#fff"},
+   {"key": "zombiesrun", "name": "Zombies, Run!", "desc": "A running app where<br>zombies chase you in<br>your headphones", "fit": "width", "fadeTop": 560, "bg": "#070707"},
+   {"key": "artsculture", "name": "Google Arts<br>& Culture", "desc": "<div style=\"height:70px\"></div>Take a selfie and<br>find the painting<br>that looks like you", "pos": "0% 0%", "bg": "#E8EDFB"},
+   {"key": "marcopolo", "name": "Marco Polo", "desc": "Send friends video<br>messages they watch<br>when they're free", "bg": "#1C1B33"}
+  ]
+ }
+}

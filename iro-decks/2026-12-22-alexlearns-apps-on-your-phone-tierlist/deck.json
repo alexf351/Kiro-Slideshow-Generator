@@ -1,0 +1,14 @@
+{
+ "cover": [["the apps on", 158, 232], ["your phone", 158, 388], ["ranked honestly", 104, 512]],
+ "header": "prove me wrong",
+ "footer": "which app would you never delete?",
+ "subs": ["never deleting", "earns its spot", "solid", "it's fine", "why is it here", "delete tonight"],
+ "tiers": [
+  [["spotify","spotify"],["googlemaps","google maps"],["notes","notes"],["youtube","youtube"]],
+  [["whatsapp","whatsapp"],["chatgpt","chatgpt"],["venmo","venmo"],["pinterest","pinterest"]],
+  [["reddit","reddit"],["letterboxd","letterboxd"],["discord","discord"],["shazam","shazam"]],
+  [["instagram","instagram"],["applemusic","apple music"],["netflix","netflix"],["amazon","amazon"]],
+  [["snapchat","snapchat"],["linkedin","linkedin"],["duolingo","duolingo"],["applemaps","apple maps"]],
+  [["tiktok","tiktok"],["facebook","facebook"],["temu","temu"]]
+ ]
+}
