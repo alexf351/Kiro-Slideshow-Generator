@@ -1,0 +1,18 @@
+{
+ "a": {
+  "tile": ["APPS", "9"],
+  "title": "new iPhone<br>for Christmas?",
+  "sub": "9 apps to get first",
+  "apps": [
+   {"key": "locket", "name": "Locket", "desc": "Photos from your best<br>friends, live on your<br>home screen", "bg": "#2A2A30"},
+   {"key": "iro", "name": "Iro AI", "desc": "Actually get good at<br>AI in 5 minutes a<br>day, like a game", "src": "iro-learn-map.png", "bg": "#FBF7F2"},
+   {"key": "flighty", "name": "Flighty", "desc": "Live tracking for<br>your flight home,<br>delays included", "pos": "50% 0%", "bg": "#fff"},
+   {"key": "snapseed", "name": "Snapseed", "desc": "A free photo editor<br>with no ads and no<br>subscription", "bg": "#111"},
+   {"key": "libby", "name": "Libby", "desc": "Free ebooks and<br>audiobooks with your<br>library card", "bg": "#fff"},
+   {"key": "partiful", "name": "Partiful", "desc": "Send New Year's Eve<br>invites and see who's<br>actually coming", "bg": "#121016"},
+   {"key": "alltrails", "name": "AllTrails", "desc": "Find a good walk near<br>you, with photos<br>and reviews", "bg": "#fff"},
+   {"key": "splitwise", "name": "Splitwise", "desc": "Keeps track of who<br>owes who, so you<br>don't have to ask", "bg": "#fff"},
+   {"key": "vocabulary", "name": "Vocabulary", "desc": "A new word on your<br>home screen<br>every day", "bg": "#EFEBDD"}
+  ]
+ }
+}

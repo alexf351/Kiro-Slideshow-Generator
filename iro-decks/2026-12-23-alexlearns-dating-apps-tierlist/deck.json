@@ -1,0 +1,160 @@
+{
+ "cover": [
+  [
+   "every",
+   158,
+   232
+  ],
+  [
+   "dating app",
+   158,
+   388
+  ],
+  [
+   "ranked honestly",
+   104,
+   512
+  ]
+ ],
+ "header": "prove me wrong",
+ "footer": "which one are you still on?",
+ "subs": [
+  "meet the parents",
+  "second date",
+  "fine, one drink",
+  "just talking",
+  "left on read",
+  "delete tonight"
+ ],
+ "tiers": [
+  [
+   [
+    "hinge",
+    "hinge"
+   ],
+   [
+    "bumble",
+    "bumble"
+   ],
+   [
+    "grindr",
+    "grindr"
+   ],
+   [
+    "breeze",
+    "breeze"
+   ]
+  ],
+  [
+   [
+    "feeld",
+    "feeld"
+   ],
+   [
+    "raya",
+    "raya"
+   ],
+   [
+    "her",
+    "her"
+   ],
+   [
+    "coffeemeetsbagel",
+    "cmb"
+   ]
+  ],
+  [
+   [
+    "okcupid",
+    "okcupid"
+   ],
+   [
+    "taimi",
+    "taimi"
+   ],
+   [
+    "thursday",
+    "thursday"
+   ],
+   [
+    "innercircle",
+    "inner circle"
+   ]
+  ],
+  [
+   [
+    "match",
+    "match"
+   ],
+   [
+    "happn",
+    "happn"
+   ],
+   [
+    "boo",
+    "boo"
+   ],
+   [
+    "eharmony",
+    "eharmony"
+   ]
+  ],
+  [
+   [
+    "tinder",
+    "tinder"
+   ],
+   [
+    "pof",
+    "plenty of fish"
+   ],
+   [
+    "hily",
+    "hily"
+   ],
+   [
+    "theleague",
+    "the league"
+   ]
+  ],
+  [
+   [
+    "facebook",
+    "fb dating"
+   ],
+   [
+    "zoosk",
+    "zoosk"
+   ],
+   [
+    "badoo",
+    "badoo"
+   ]
+  ]
+ ],
+ "cover_order": [
+  "hinge",
+  "tinder",
+  "bumble",
+  "okcupid",
+  "grindr",
+  "raya",
+  "coffeemeetsbagel",
+  "facebook",
+  "feeld",
+  "badoo",
+  "match",
+  "her",
+  "boo",
+  "theleague",
+  "zoosk",
+  "pof",
+  "hily",
+  "breeze",
+  "happn",
+  "taimi",
+  "eharmony",
+  "thursday",
+  "innercircle"
+ ]
+}
