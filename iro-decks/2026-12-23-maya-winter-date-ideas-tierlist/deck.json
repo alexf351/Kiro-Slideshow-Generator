@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "winter date",
+  "ideas",
+  "ranked honestly"
+ ],
+ "person_h": 575,
+ "person_top": 290,
+ "person_cx": 541,
+ "base": [
+  245,
+  1030,
+  1165
+ ],
+ "sizes": [
+  165,
+  190,
+  120
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your go-to winter date?",
+ "subs": [
+  "cuffed",
+  "cozy",
+  "warm",
+  "lukewarm",
+  "cold",
+  "frozen out"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "sled",
+    "label": "sledding"
+   },
+   {
+    "icon": "christmas_tree",
+    "label": "a drive to\nsee the lights"
+   },
+   {
+    "icon": "steaming_bowl",
+    "label": "late night\nramen"
+   },
+   {
+    "icon": "snowman",
+    "label": "a snowball\nfight"
+   }
+  ],
+  [
+   {
+    "icon": "cookie",
+    "label": "baking\ncookies"
+   },
+   {
+    "icon": "tropical_fish",
+    "label": "an aquarium"
+   },
+   {
+    "icon": "takeout_box",
+    "label": "board games\n+ takeout"
+   },
+   {
+    "icon": "wrapped_gift",
+    "label": "a holiday\nmarket"
+   }
+  ],
+  [
+   {
+    "icon": "saxophone",
+    "label": "a jazz bar"
+   },
+   {
+    "icon": "coat",
+    "label": "thrift store\nchallenge"
+   },
+   {
+    "icon": "person_climbing",
+    "label": "indoor\nclimbing"
+   },
+   {
+    "icon": "puzzle_piece",
+    "label": "a puzzle\n+ wine"
+   }
+  ],
+  [
+   {
+    "icon": "microphone",
+    "label": "karaoke"
+   },
+   {
+    "icon": "skis",
+    "label": "a ski trip"
+   },
+   {
+    "icon": "house_with_garden",
+    "label": "a gingerbread\nhouse"
+   },
+   {
+    "icon": "hot_springs",
+    "label": "a spa day"
+   }
+  ],
+  [
+   {
+    "icon": "shopping_bags",
+    "label": "the mall"
+   },
+   {
+    "icon": "beach_with_umbrella",
+    "label": "a windy\nbeach walk"
+   },
+   {
+    "icon": "cityscape",
+    "label": "a rooftop\nbar"
+   },
+   {
+    "icon": "bottle_with_popping_cork",
+    "label": "a new year's\nparty"
+   }
+  ],
+  [
+   {
+    "icon": "cold_face",
+    "label": "a polar\nplunge"
+   },
+   {
+    "icon": "necktie",
+    "label": "their office\nholiday party"
+   },
+   {
+    "icon": "tulip",
+    "label": "waiting\ntill spring"
+   },
+   null
+  ]
+ ]
+}

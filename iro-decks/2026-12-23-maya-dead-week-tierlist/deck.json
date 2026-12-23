@@ -1,0 +1,141 @@
+{
+ "cover": [
+  "the week between",
+  "christmas and",
+  "new year's",
+  "ranked honestly"
+ ],
+ "person_h": 520,
+ "person_top": 262,
+ "person_cx": 530,
+ "base": [
+  215,
+  905,
+  1055,
+  1170
+ ],
+ "sizes": [
+  112,
+  124,
+  160,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your dead week plan?",
+ "subs": [
+  "best week ever",
+  "well rested",
+  "a good day",
+  "time isn't real",
+  "send help",
+  "wasted"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "pie",
+    "label": "leftovers\nfor breakfast"
+   },
+   {
+    "icon": "iro",
+    "note": "(apps like iro)",
+    "label": "learn, then scroll"
+   },
+   {
+    "icon": "bed",
+    "label": "a nap with\nno alarm"
+   },
+   {
+    "icon": "scarf",
+    "label": "a long\ncold walk"
+   }
+  ],
+  [
+   {
+    "icon": "popcorn",
+    "label": "a movie\nmarathon"
+   },
+   {
+    "icon": "people_hugging",
+    "label": "seeing\nold friends"
+   },
+   {
+    "icon": "open_book",
+    "label": "a whole book\nin one day"
+   },
+   {
+    "icon": "bathtub",
+    "label": "a 2-hour\nbath"
+   }
+  ],
+  [
+   {
+    "icon": "socks",
+    "label": "pajamas\ntill 4pm"
+   },
+   {
+    "icon": "wrapped_gift",
+    "label": "returning\ngifts"
+   },
+   {
+    "icon": "memo",
+    "label": "planning\n2027"
+   },
+   {
+    "icon": "cheese_wedge",
+    "label": "cheese\nas a meal"
+   }
+  ],
+  [
+   {
+    "icon": "tear-off_calendar",
+    "label": "forgetting\nwhat day it is"
+   },
+   {
+    "icon": "shopping_cart",
+    "label": "after-christmas\nsales"
+   },
+   {
+    "icon": "television",
+    "label": "rewatching the\nsame show"
+   },
+   {
+    "icon": "person_lifting_weights",
+    "label": "one gym\nvisit"
+   }
+  ],
+  [
+   {
+    "icon": "e-mail",
+    "label": "checking\nwork email"
+   },
+   {
+    "icon": "house_with_garden",
+    "label": "day 6 with\nthe family"
+   },
+   {
+    "icon": "cross_mark",
+    "label": "making plans\nto cancel"
+   },
+   {
+    "icon": "anxious_face_with_sweat",
+    "label": "stressing\nabout nye"
+   }
+  ],
+  [
+   {
+    "icon": "mobile_phone",
+    "label": "doomscrolling\ntill 3am"
+   },
+   {
+    "icon": "briefcase",
+    "label": "going back\nto work"
+   },
+   {
+    "icon": "hourglass_not_done",
+    "label": "just waiting\nfor the 31st"
+   },
+   null
+  ]
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "cover": [
+  "hobbies that",
+  "make you more",
+  "attractive",
+  "ranked honestly"
+ ],
+ "person_h": 555,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  228,
+  915,
+  1070,
+  1180
+ ],
+ "sizes": [
+  150,
+  118,
+  165,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "which hobby gets you every time?",
+ "subs": [
+  "instant crush",
+  "second look",
+  "cute",
+  "neutral",
+  "hmm",
+  "the ick"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "cooking",
+    "label": "cooking"
+   },
+   {
+    "icon": "iro",
+    "note": "(apps like iro)",
+    "label": "learning a skill"
+   },
+   {
+    "icon": "books",
+    "label": "reading\nactual books"
+   },
+   {
+    "icon": "guitar",
+    "label": "playing an\ninstrument"
+   }
+  ],
+  [
+   {
+    "icon": "mirror_ball",
+    "label": "dancing"
+   },
+   {
+    "icon": "amphora",
+    "label": "pottery"
+   },
+   {
+    "icon": "person_surfing",
+    "label": "surfing"
+   },
+   {
+    "icon": "potted_plant",
+    "label": "keeping\nplants alive"
+   }
+  ],
+  [
+   {
+    "icon": "camera",
+    "label": "photography"
+   },
+   {
+    "icon": "person_running",
+    "label": "running"
+   },
+   {
+    "icon": "bread",
+    "label": "baking\nbread"
+   },
+   {
+    "icon": "chess_pawn",
+    "label": "chess"
+   }
+  ],
+  [
+   {
+    "icon": "person_in_lotus_position",
+    "label": "yoga"
+   },
+   {
+    "icon": "flag_in_hole",
+    "label": "golf"
+   },
+   {
+    "icon": "video_game",
+    "label": "gaming"
+   },
+   {
+    "icon": "ping_pong",
+    "label": "pickleball"
+   }
+  ],
+  [
+   {
+    "icon": "selfie",
+    "label": "gym selfies"
+   },
+   {
+    "icon": "chart_increasing",
+    "label": "day trading"
+   },
+   {
+    "icon": "running_shoe",
+    "label": "collecting\nsneakers"
+   },
+   {
+    "icon": "american_football",
+    "label": "fantasy\nfootball"
+   }
+  ],
+  [
+   {
+    "icon": "mobile_phone",
+    "label": "doomscrolling"
+   },
+   {
+    "icon": "studio_microphone",
+    "label": "starting\na podcast"
+   },
+   {
+    "icon": "broken_heart",
+    "label": "talking about\nyour ex"
+   },
+   null
+  ]
+ ]
+}
