@@ -1,0 +1,143 @@
+{
+ "cover": [
+  "things people",
+  "ask ChatGPT",
+  "ranked honestly"
+ ],
+ "person_h": 640,
+ "person_top": 292,
+ "person_cx": 541,
+ "base": [
+  240,
+  1068,
+  1206
+ ],
+ "sizes": [
+  140,
+  158,
+  120
+ ],
+ "ledge": [
+  -330,
+  330,
+  760
+ ],
+ "header": "prove me wrong",
+ "footer": "which one did you ask today?",
+ "subs": [
+  "actually smart",
+  "good use",
+  "fair",
+  "ok but why",
+  "please don't",
+  "log off"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "graduation_cap",
+    "label": "explain it like\ni'm 5"
+   },
+   {
+    "icon": "magnifying_glass_tilted_left",
+    "label": "what am i\nmissing?"
+   },
+   {
+    "icon": "iro",
+    "label": "quizzing yourself",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "salad",
+    "label": "dinner from\nmy fridge"
+   }
+  ],
+  [
+   {
+    "icon": "microphone",
+    "label": "mock job\ninterview"
+   },
+   {
+    "icon": "airplane",
+    "label": "plan my trip"
+   },
+   {
+    "icon": "biceps",
+    "label": "a gym plan"
+   },
+   {
+    "icon": "door",
+    "label": "explain my\nlease"
+   }
+  ],
+  [
+   {
+    "icon": "email",
+    "label": "make this email\nnicer"
+   },
+   {
+    "icon": "laptop",
+    "label": "fix my excel\nformula"
+   },
+   {
+    "icon": "xmas",
+    "label": "last minute\ngift ideas"
+   },
+   {
+    "icon": "television",
+    "label": "what should\ni watch"
+   }
+  ],
+  [
+   {
+    "icon": "speech_balloon",
+    "label": "what does this\ntext mean"
+   },
+   {
+    "icon": "dog_face",
+    "label": "name my dog"
+   },
+   {
+    "icon": "anxious",
+    "label": "diagnose my\nsymptoms"
+   },
+   {
+    "icon": "crystal_ball",
+    "label": "my horoscope"
+   }
+  ],
+  [
+   {
+    "icon": "alarm_clock",
+    "label": "essay due at\nmidnight"
+   },
+   {
+    "icon": "ring",
+    "label": "write my\nwedding vows"
+   },
+   {
+    "icon": "love_letter",
+    "label": "reply to\nmy crush"
+   },
+   {
+    "icon": "slot",
+    "label": "lottery\nnumbers"
+   }
+  ],
+  [
+   {
+    "icon": "gear",
+    "label": "are you\nconscious?"
+   },
+   {
+    "icon": "mobile_phone_with_arrow",
+    "label": "should i text\nmy ex?"
+   },
+   {
+    "icon": "angry_face",
+    "label": "who's right,\nme or them?"
+   },
+   null
+  ]
+ ]
+}
