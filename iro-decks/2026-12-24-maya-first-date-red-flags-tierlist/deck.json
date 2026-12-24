@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "first date",
+  "red flags",
+  "ranked honestly"
+ ],
+ "person_h": 590,
+ "person_top": 292,
+ "person_cx": 541,
+ "base": [
+  250,
+  1040,
+  1180
+ ],
+ "sizes": [
+  170,
+  180,
+  120
+ ],
+ "header": "prove me wrong",
+ "footer": "what's an instant no for you?",
+ "subs": [
+  "run",
+  "big yikes",
+  "side eye",
+  "pink flag",
+  "let it go",
+  "not a red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f92f",
+    "label": "every ex\nis \"crazy\""
+   },
+   {
+    "icon": "2753",
+    "label": "asks you zero\nquestions"
+   },
+   {
+    "icon": "1f3e0",
+    "label": "still lives\nwith their ex"
+   },
+   {
+    "icon": "1f4f2",
+    "label": "on the apps\nat dinner"
+   }
+  ],
+  [
+   {
+    "icon": "1f4e2",
+    "label": "\"i'm just\nbrutally honest\""
+   },
+   {
+    "icon": "1f378",
+    "label": "flirting with\nthe bartender"
+   },
+   {
+    "icon": "1f64b",
+    "label": "brought\na friend"
+   },
+   {
+    "icon": "1f451",
+    "label": "orders\nfor you"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a5",
+    "label": "filming\nthe whole date"
+   },
+   {
+    "icon": "1f680",
+    "label": "pitching\ntheir startup"
+   },
+   {
+    "icon": "1f913",
+    "label": "correcting\nyour grammar"
+   },
+   {
+    "icon": "1f4bc",
+    "label": "only talks\nabout work"
+   }
+  ],
+  [
+   {
+    "icon": "1f436",
+    "label": "hates dogs"
+   },
+   {
+    "icon": "1f971",
+    "label": "has no\nhobbies"
+   },
+   {
+    "icon": "1f4e7",
+    "label": "9,000 unread\nemails"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "only quotes\nthe office"
+   }
+  ],
+  [
+   {
+    "icon": "1f6ec",
+    "label": "claps when the\nplane lands"
+   },
+   {
+    "icon": "1f9ca",
+    "label": "chews\ntheir ice"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "bad at\ntexting"
+   },
+   {
+    "icon": "1f969",
+    "label": "well done\nsteak"
+   }
+  ],
+  [
+   {
+    "icon": "1f62c",
+    "label": "being\nnervous"
+   },
+   {
+    "icon": "1f370",
+    "label": "ordering\ndessert first"
+   },
+   {
+    "icon": "1f319",
+    "label": "home\nby 9"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "cover": [
+  "ways to",
+  "glow up in 2027",
+  "ranked honestly"
+ ],
+ "person_h": 600,
+ "person_top": 285,
+ "person_cx": 541,
+ "ledge": [
+  -150,
+  260,
+  1172
+ ],
+ "base": [
+  238,
+  1030,
+  1168
+ ],
+ "sizes": [
+  170,
+  139,
+  112
+ ],
+ "header": "prove me wrong",
+ "footer": "what are you doing first?",
+ "subs": [
+  "new you",
+  "real glow",
+  "cute",
+  "looks nice",
+  "just vibes",
+  "still 2026"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "self improvement",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f6ab",
+    "label": "blocking\nyour ex"
+   },
+   {
+    "icon": "1f305",
+    "label": "no phone\nmornings"
+   },
+   {
+    "icon": "1f3af",
+    "label": "one big goal,\nnot ten"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a8",
+    "label": "a real\nhobby"
+   },
+   {
+    "icon": "1f4e3",
+    "label": "saying what\nyou mean"
+   },
+   {
+    "icon": "1faa9",
+    "label": "a dance\nclass"
+   },
+   {
+    "icon": "1f355",
+    "label": "a weekly\nfriend night"
+   }
+  ],
+  [
+   {
+    "icon": "1f457",
+    "label": "a closet\ncleanout"
+   },
+   {
+    "icon": "1f339",
+    "label": "a signature\nscent"
+   },
+   {
+    "icon": "1f4da",
+    "label": "a library\ncard"
+   },
+   {
+    "icon": "1f56f-fe0f",
+    "label": "a solo\ndinner date"
+   }
+  ],
+  [
+   {
+    "icon": "1f6cf-fe0f",
+    "label": "new\nbedding"
+   },
+   {
+    "icon": "1f6cb-fe0f",
+    "label": "moving\nyour couch"
+   },
+   {
+    "icon": "1f485",
+    "label": "a nail\nappointment"
+   },
+   {
+    "icon": "1f3b6",
+    "label": "a new\nplaylist"
+   }
+  ],
+  [
+   {
+    "icon": "2702-fe0f",
+    "label": "getting\nbangs"
+   },
+   {
+    "icon": "1f964",
+    "label": "a new\nwater bottle"
+   },
+   {
+    "icon": "1f4d3",
+    "label": "buying another\njournal"
+   },
+   {
+    "icon": "1f308",
+    "label": "a color\nanalysis"
+   }
+  ],
+  [
+   {
+    "icon": "1f4c5",
+    "label": "\"starting\nfebruary 1\""
+   },
+   {
+    "icon": "1fa9e",
+    "label": "copying an\ninfluencer"
+   },
+   {
+    "icon": "1f3ac",
+    "label": "saving glow\nup videos"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "signs you're",
+  "not wasting",
+  "your 20s",
+  "ranked honestly"
+ ],
+ "person_h": 575,
+ "person_top": 262,
+ "person_cx": 530,
+ "base": [
+  212,
+  955,
+  1095,
+  1200
+ ],
+ "sizes": [
+  136,
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "how many are you doing?",
+ "subs": [
+  "living right",
+  "great sign",
+  "on track",
+  "it counts",
+  "barely counts",
+  "nice try"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f4de",
+    "label": "friends you can\ncall at 2am"
+   },
+   {
+    "icon": "1f923",
+    "label": "laughing till\nyou cry"
+   },
+   {
+    "icon": "1f4a5",
+    "label": "failing at\nsomething big"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a2",
+    "label": "saying yes\nwhile scared"
+   },
+   {
+    "icon": "1f54a-fe0f",
+    "label": "saying sorry\nfirst"
+   },
+   {
+    "icon": "1f9f3",
+    "label": "a last minute\ntrip"
+   },
+   {
+    "icon": "1f342",
+    "label": "outgrowing\nold friends"
+   }
+  ],
+  [
+   {
+    "icon": "2615",
+    "label": "a cafe that\nknows you"
+   },
+   {
+    "icon": "1fa81",
+    "label": "a weird\nhobby"
+   },
+   {
+    "icon": "1f3d8-fe0f",
+    "label": "knowing your\nneighbors"
+   },
+   {
+    "icon": "1f409",
+    "label": "a bad tattoo"
+   }
+  ],
+  [
+   {
+    "icon": "1f9f9",
+    "label": "owning\na vacuum"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "replying the\nsame day"
+   },
+   {
+    "icon": "1f319",
+    "label": "leaving\nby midnight"
+   },
+   {
+    "icon": "1f37d-fe0f",
+    "label": "plates that\nmatch"
+   }
+  ],
+  [
+   {
+    "icon": "1f4cb",
+    "label": "a 5-year\nplan"
+   },
+   {
+    "icon": "1f4c5",
+    "label": "a packed\ncalendar"
+   },
+   {
+    "icon": "1f454",
+    "label": "a cool\njob title"
+   },
+   {
+    "icon": "1fab4",
+    "label": "an aesthetic\napartment"
+   }
+  ],
+  [
+   {
+    "icon": "1f3ac",
+    "label": "one viral\nvideo"
+   },
+   {
+    "icon": "1f3c6",
+    "label": "being ahead\nof friends"
+   },
+   {
+    "icon": "1f37f",
+    "label": "finishing\nnetflix"
+   }
+  ]
+ ]
+}
