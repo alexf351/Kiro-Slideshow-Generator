@@ -1,0 +1,15 @@
+{
+ "cover": [["your", 150, 398], ["subscriptions", 150, 536], ["ranked honestly", 104, 652]],
+ "header": "prove me wrong",
+ "footer": "which one are you never cancelling?",
+ "subs": ["never cancelling", "worth it", "most months", "auto-renewed", "forgot i had it", "cancel tonight"],
+ "tiers": [
+  [["spotify", "spotify"], ["youtube", "yt premium"], ["icloud", "icloud+"], ["amazon", "prime"]],
+  [["chatgpt", "chatgpt plus"], ["hbomax", "hbo max"], ["xbox", "game pass"], ["nytgames", "nyt games"]],
+  [["appletv", "apple tv"], ["strava", "strava"], ["audible", "audible"], ["discord", "discord nitro"]],
+  [["netflix", "netflix"], ["disney", "disney+"], ["uber", "uber one"], ["calm", "calm"]],
+  [["applemusic", "apple music"], ["duolingo", "duolingo"], ["peacock", "peacock"], ["linkedin", "linkedin"]],
+  [["tinder", "tinder gold"], ["snapchat", "snapchat+"], ["x", "x premium"]]
+ ],
+ "cover_order": ["spotify", "netflix", "youtube", "chatgpt", "disney", "amazon", "applemusic", "hbomax", "xbox", "icloud", "appletv", "duolingo", "strava", "audible", "peacock", "tinder", "discord", "uber", "nytgames", "calm", "snapchat", "linkedin", "x"]
+}
