@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "things that",
+  "make you instantly",
+  "more attractive",
+  "ranked honestly"
+ ],
+ "person_h": 560,
+ "person_top": 275,
+ "person_cx": 541,
+ "base": [
+  212,
+  945,
+  1080,
+  1190
+ ],
+ "sizes": [
+  150,
+  112,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what's an instant yes for you?",
+ "subs": [
+  "heart eyes",
+  "double take",
+  "cute",
+  "it's okay",
+  "trying hard",
+  "run"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "self improvement",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f602",
+    "label": "being funny"
+   },
+   {
+    "icon": "1f339",
+    "label": "smelling\nreally good"
+   },
+   {
+    "icon": "1f440",
+    "label": "eye contact"
+   }
+  ],
+  [
+   {
+    "icon": "1f697",
+    "label": "parking\nin one try"
+   },
+   {
+    "icon": "1f9cd-200d-2640-fe0f",
+    "label": "good posture"
+   },
+   {
+    "icon": "1f454",
+    "label": "rolled up\nsleeves"
+   },
+   {
+    "icon": "1f91d",
+    "label": "remembering\nnames"
+   }
+  ],
+  [
+   {
+    "icon": "1f453",
+    "label": "glasses"
+   },
+   {
+    "icon": "1f488",
+    "label": "a fresh\nhaircut"
+   },
+   {
+    "icon": "1f415",
+    "label": "being good\nwith dogs"
+   },
+   {
+    "icon": "1f45f",
+    "label": "clean shoes"
+   }
+  ],
+  [
+   {
+    "icon": "1f9e5",
+    "label": "a nice coat"
+   },
+   {
+    "icon": "231a",
+    "label": "a fancy\nwatch"
+   },
+   {
+    "icon": "1f5e3-fe0f",
+    "label": "an accent"
+   },
+   {
+    "icon": "1f409",
+    "label": "tattoos"
+   }
+  ],
+  [
+   {
+    "icon": "1f45c",
+    "label": "a designer\nlogo"
+   },
+   {
+    "icon": "1f576-fe0f",
+    "label": "sunglasses\nindoors"
+   },
+   {
+    "icon": "1f4aa",
+    "label": "a six-pack"
+   },
+   {
+    "icon": "1f609",
+    "label": "winking"
+   }
+  ],
+  [
+   {
+    "icon": "1f4ac",
+    "label": "talking over\npeople"
+   },
+   {
+    "icon": "1f4a8",
+    "label": "way too much\ncologne"
+   },
+   {
+    "icon": "1f4b0",
+    "label": "bragging\nabout money"
+   }
+  ]
+ ]
+}

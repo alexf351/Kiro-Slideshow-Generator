@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "things you'll",
+  "regret not doing",
+  "in your 20s",
+  "ranked honestly"
+ ],
+ "person_h": 575,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  955,
+  1095,
+  1200
+ ],
+ "sizes": [
+  136,
+  122,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what do you regret not doing?",
+ "subs": [
+  "regret forever",
+  "it stings",
+  "a little",
+  "you'll live",
+  "not really",
+  "zero regrets"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f30d",
+    "label": "living abroad"
+   },
+   {
+    "icon": "1f475",
+    "label": "your grandma's\nstories"
+   },
+   {
+    "icon": "1f680",
+    "label": "betting on\nyourself"
+   }
+  ],
+  [
+   {
+    "icon": "1f9f4",
+    "label": "wearing\nsunscreen"
+   },
+   {
+    "icon": "2764-fe0f",
+    "label": "saying i love\nyou first"
+   },
+   {
+    "icon": "1f690",
+    "label": "a road trip\nwith friends"
+   },
+   {
+    "icon": "1f9b7",
+    "label": "flossing"
+   }
+  ],
+  [
+   {
+    "icon": "1f30a",
+    "label": "a summer\nfling"
+   },
+   {
+    "icon": "26fa",
+    "label": "sleeping\nin a tent"
+   },
+   {
+    "icon": "1f487",
+    "label": "a terrible\nhaircut"
+   },
+   {
+    "icon": "1faa9",
+    "label": "dancing sober"
+   }
+  ],
+  [
+   {
+    "icon": "1fa82",
+    "label": "skydiving"
+   },
+   {
+    "icon": "1f3c5",
+    "label": "a marathon"
+   },
+   {
+    "icon": "1f3aa",
+    "label": "a music\nfestival"
+   },
+   {
+    "icon": "1f4d6",
+    "label": "writing\na book"
+   }
+  ],
+  [
+   {
+    "icon": "1f48d",
+    "label": "getting\nmarried by 25"
+   },
+   {
+    "icon": "1f3e1",
+    "label": "buying\na house"
+   },
+   {
+    "icon": "23f0",
+    "label": "being a\n5am person"
+   },
+   {
+    "icon": "1f60e",
+    "label": "looking cool"
+   }
+  ],
+  [
+   {
+    "icon": "1f3e2",
+    "label": "staying late\nat work"
+   },
+   {
+    "icon": "1f35c",
+    "label": "posting\nevery meal"
+   },
+   {
+    "icon": "1f6cd-fe0f",
+    "label": "chasing\nevery trend"
+   }
+  ]
+ ]
+}

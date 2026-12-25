@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "second date",
+  "ideas",
+  "ranked honestly"
+ ],
+ "person_h": 640,
+ "person_top": 272,
+ "person_cx": 541,
+ "base": [
+  212,
+  1070,
+  1190
+ ],
+ "sizes": [
+  150,
+  170,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your go-to second date?",
+ "subs": [
+  "soulmates",
+  "third date",
+  "cute",
+  "it's fine",
+  "risky",
+  "ghosted"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f32e",
+    "label": "a street\nfood crawl"
+   },
+   {
+    "icon": "1f35d",
+    "label": "making pasta\ntogether"
+   },
+   {
+    "icon": "1f436",
+    "label": "meeting\ntheir dog"
+   },
+   {
+    "icon": "1f52d",
+    "label": "stargazing"
+   }
+  ],
+  [
+   {
+    "icon": "1f3ce-fe0f",
+    "label": "go-karting"
+   },
+   {
+    "icon": "1f483",
+    "label": "a salsa\nclass"
+   },
+   {
+    "icon": "1f6b2",
+    "label": "a bike ride"
+   },
+   {
+    "icon": "1f5dd-fe0f",
+    "label": "an escape\nroom"
+   }
+  ],
+  [
+   {
+    "icon": "1f33a",
+    "label": "a botanical\ngarden"
+   },
+   {
+    "icon": "1f3a8",
+    "label": "a paint night"
+   },
+   {
+    "icon": "1f992",
+    "label": "the zoo"
+   },
+   {
+    "icon": "1f377",
+    "label": "a wine tasting"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a2",
+    "label": "a theme park"
+   },
+   {
+    "icon": "1f6f6",
+    "label": "kayaking"
+   },
+   {
+    "icon": "1f46f",
+    "label": "a double date"
+   },
+   {
+    "icon": "1f95e",
+    "label": "a breakfast\ndate"
+   }
+  ],
+  [
+   {
+    "icon": "1f3cb-fe0f",
+    "label": "a gym date"
+   },
+   {
+    "icon": "1f37a",
+    "label": "the same\nbar again"
+   },
+   {
+    "icon": "1f3ad",
+    "label": "their improv\nshow"
+   },
+   {
+    "icon": "1fa9b",
+    "label": "a day at ikea"
+   }
+  ],
+  [
+   {
+    "icon": "1f4e6",
+    "label": "helping\nthem move"
+   },
+   {
+    "icon": "1f492",
+    "label": "a stranger's\nwedding"
+   },
+   {
+    "icon": "1f937",
+    "label": "\"idk, you\npick\""
+   }
+  ]
+ ]
+}
