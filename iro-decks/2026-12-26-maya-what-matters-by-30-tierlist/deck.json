@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "things that",
+  "actually matter",
+  "by 30",
+  "ranked honestly"
+ ],
+ "person_h": 600,
+ "person_top": 246,
+ "person_cx": 560,
+ "base": [
+  212,
+  960,
+  1096,
+  1200
+ ],
+ "sizes": [
+  136,
+  132,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what matters most to you?",
+ "subs": [
+  "everything",
+  "a lot",
+  "it helps",
+  "kind of",
+  "barely",
+  "nothing"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f54a-fe0f",
+    "label": "peace\nand quiet"
+   },
+   {
+    "icon": "1fac2",
+    "label": "friends\nwho stayed"
+   },
+   {
+    "icon": "1f9ed",
+    "label": "knowing what\nyou want"
+   }
+  ],
+  [
+   {
+    "icon": "1f6cf-fe0f",
+    "label": "a really good\nmattress"
+   },
+   {
+    "icon": "1f3e6",
+    "label": "an emergency\nfund"
+   },
+   {
+    "icon": "270b",
+    "label": "saying no\nwithout guilt"
+   },
+   {
+    "icon": "1f9b4",
+    "label": "a back that\ndoesn't hurt"
+   }
+  ],
+  [
+   {
+    "icon": "1f4bc",
+    "label": "liking\nyour job"
+   },
+   {
+    "icon": "1f35d",
+    "label": "one signature\ndish"
+   },
+   {
+    "icon": "1f9fe",
+    "label": "doing your\nown taxes"
+   },
+   {
+    "icon": "1fa7a",
+    "label": "a doctor you\nactually call"
+   }
+  ],
+  [
+   {
+    "icon": "1f6cb-fe0f",
+    "label": "a real couch"
+   },
+   {
+    "icon": "1f377",
+    "label": "knowing\nabout wine"
+   },
+   {
+    "icon": "1f9f4",
+    "label": "a skincare\nroutine"
+   },
+   {
+    "icon": "1fab4",
+    "label": "keeping one\nplant alive"
+   }
+  ],
+  [
+   {
+    "icon": "1f393",
+    "label": "a fancy\ndegree"
+   },
+   {
+    "icon": "1f4db",
+    "label": "your job title"
+   },
+   {
+    "icon": "1f382",
+    "label": "a huge 30th\nbirthday"
+   },
+   {
+    "icon": "1f9e9",
+    "label": "having it all\nfigured out"
+   }
+  ],
+  [
+   {
+    "icon": "231b",
+    "label": "other people's\ntimelines"
+   },
+   {
+    "icon": "1f50d",
+    "label": "what your ex\nis doing"
+   },
+   {
+    "icon": "1f3eb",
+    "label": "who was cool\nin high school"
+   }
+  ]
+ ]
+}

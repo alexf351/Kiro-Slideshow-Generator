@@ -1,0 +1,224 @@
+{
+ "cover": [
+  "what your",
+  "hobby says",
+  "about your IQ"
+ ],
+ "left": "IQ 70",
+ "right": "IQ 160",
+ "left_img": "disco.png",
+ "left_h": 250,
+ "header": "prove me wrong",
+ "bands": [
+  [
+   74,
+   "calls it\na hobby"
+  ],
+  [
+   100,
+   "perfectly normal"
+  ],
+  [
+   122.5,
+   "quietly\nsmart"
+  ],
+  [
+   150,
+   "has a workshop"
+  ]
+ ],
+ "items": [
+  {
+   "icon": "1f9f4",
+   "label": "skincare",
+   "x": 265,
+   "y": 222
+  },
+  {
+   "icon": "1f3ab",
+   "label": "concerts",
+   "x": 380,
+   "y": 222
+  },
+  {
+   "icon": "1f3d5-fe0f",
+   "label": "camping",
+   "x": 495,
+   "y": 222
+  },
+  {
+   "icon": "1f375",
+   "label": "matcha runs",
+   "x": 235,
+   "y": 345
+  },
+  {
+   "icon": "2708-fe0f",
+   "label": "travel",
+   "x": 374,
+   "y": 350
+  },
+  {
+   "icon": "1f436",
+   "label": "my dog",
+   "x": 510,
+   "y": 345
+  },
+  {
+   "icon": "1f52e",
+   "label": "horoscopes",
+   "x": 152,
+   "y": 462
+  },
+  {
+   "icon": "1f9f6",
+   "label": "knitting",
+   "x": 575,
+   "y": 465
+  },
+  {
+   "icon": "1f50a",
+   "label": "reels on\nfull volume",
+   "x": 122,
+   "y": 598
+  },
+  {
+   "icon": "1f95e",
+   "label": "brunch",
+   "x": 212,
+   "y": 580
+  },
+  {
+   "icon": "2600-fe0f",
+   "label": "tanning",
+   "x": 112,
+   "y": 745
+  },
+  {
+   "icon": "1f4f1",
+   "label": "doomscrolling",
+   "x": 178,
+   "y": 1000
+  },
+  {
+   "icon": "1f4fa",
+   "label": "netflix",
+   "x": 374,
+   "y": 505
+  },
+  {
+   "icon": "26f3",
+   "label": "golf",
+   "x": 320,
+   "y": 628
+  },
+  {
+   "icon": "1f3d3",
+   "label": "pickleball",
+   "x": 430,
+   "y": 628
+  },
+  {
+   "icon": "1f97e",
+   "label": "hiking",
+   "x": 310,
+   "y": 752
+  },
+  {
+   "icon": "1f3ae",
+   "label": "gaming",
+   "x": 436,
+   "y": 752
+  },
+  {
+   "icon": "1f938",
+   "label": "pilates",
+   "x": 310,
+   "y": 878
+  },
+  {
+   "icon": "1f50d",
+   "label": "true crime",
+   "x": 436,
+   "y": 878
+  },
+  {
+   "icon": "1f3a4",
+   "label": "karaoke",
+   "x": 310,
+   "y": 1004
+  },
+  {
+   "icon": "1f634",
+   "label": "naps",
+   "x": 436,
+   "y": 1004
+  },
+  {
+   "icon": "1f522",
+   "label": "sudoku",
+   "x": 560,
+   "y": 1000
+  },
+  {
+   "icon": "1f4d4",
+   "label": "journaling",
+   "x": 602,
+   "y": 580
+  },
+  {
+   "icon": "1f3b9",
+   "label": "piano",
+   "x": 660,
+   "y": 848
+  },
+  {
+   "icon": "1f5e3-fe0f",
+   "label": "a second\nlanguage",
+   "x": 608,
+   "y": 700
+  },
+  {
+   "icon": "iro",
+   "label": "learn, then scroll\n(apps like iro)",
+   "x": 768,
+   "y": 600
+  },
+  {
+   "icon": "1f9e9",
+   "label": "puzzles",
+   "x": 746,
+   "y": 738
+  },
+  {
+   "icon": "265f-fe0f",
+   "label": "chess",
+   "x": 760,
+   "y": 866
+  },
+  {
+   "icon": "1f989",
+   "label": "birdwatching",
+   "x": 862,
+   "y": 738
+  },
+  {
+   "icon": "1f41d",
+   "label": "beekeeping",
+   "x": 858,
+   "y": 862
+  },
+  {
+   "icon": "1fab4",
+   "label": "bonsai",
+   "x": 800,
+   "y": 992
+  },
+  {
+   "icon": "1f570-fe0f",
+   "label": "building\nclocks",
+   "x": 898,
+   "y": 982
+  }
+ ]
+}

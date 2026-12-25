@@ -1,0 +1,139 @@
+{
+ "cover": [
+  "signs they",
+  "actually",
+  "like you",
+  "ranked honestly"
+ ],
+ "person_h": 590,
+ "person_top": 250,
+ "person_cx": 545,
+ "base": [
+  212,
+  968,
+  1098,
+  1200
+ ],
+ "sizes": [
+  136,
+  136,
+  136,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what gives it away for you?",
+ "subs": [
+  "smitten",
+  "pretty sure",
+  "good sign",
+  "could be",
+  "eh",
+  "just polite"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f370",
+    "label": "save you the\nlast bite"
+   },
+   {
+    "icon": "1f3e0",
+    "label": "text you\n\"home safe?\""
+   },
+   {
+    "icon": "2615",
+    "label": "know your\ncoffee order"
+   },
+   {
+    "icon": "1f46f",
+    "label": "their friends\nknow your name"
+   }
+  ],
+  [
+   {
+    "icon": "1f633",
+    "label": "get nervous\naround you"
+   },
+   {
+    "icon": "1f4c5",
+    "label": "plan the\nnext one first"
+   },
+   {
+    "icon": "1f3a7",
+    "label": "send you\nsongs"
+   },
+   {
+    "icon": "1f602",
+    "label": "laugh at your\nworst jokes"
+   }
+  ],
+  [
+   {
+    "icon": "1fa91",
+    "label": "always sit\nnext to you"
+   },
+   {
+    "icon": "1f9e5",
+    "label": "lend you\ntheir hoodie"
+   },
+   {
+    "icon": "1f4f1",
+    "label": "send you\nreels all day"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "ask about\nyour day"
+   }
+  ],
+  [
+   {
+    "icon": "1fa9e",
+    "label": "copy how\nyou sit"
+   },
+   {
+    "icon": "1f61c",
+    "label": "tease you\na lot"
+   },
+   {
+    "icon": "1f45f",
+    "label": "compliment\nyour shoes"
+   },
+   {
+    "icon": "2600-fe0f",
+    "label": "text you\ngood morning"
+   }
+  ],
+  [
+   {
+    "icon": "1f440",
+    "label": "view every\nstory"
+   },
+   {
+    "icon": "1f525",
+    "label": "reply with\nfire emojis"
+   },
+   {
+    "icon": "1f4c6",
+    "label": "\"we should\nhang out\""
+   },
+   {
+    "icon": "1f44b",
+    "label": "wave at you\nonce"
+   }
+  ],
+  [
+   {
+    "icon": "2764-fe0f",
+    "label": "like all\nyour posts"
+   },
+   {
+    "icon": "1f319",
+    "label": "only text\nafter midnight"
+   },
+   {
+    "icon": "1f614",
+    "label": "\"you're such a\ngood friend\""
+   }
+  ]
+ ]
+}
