@@ -1,0 +1,15 @@
+{
+ "cover": [["apps that came", 126, 396], ["with your iPhone", 126, 526], ["ranked honestly", 104, 648]],
+ "header": "prove me wrong",
+ "footer": "which one did you delete first?",
+ "subs": ["untouchable", "daily driver", "solid", "it's fine", "opened it once", "in the junk folder"],
+ "tiers": [
+  [["notes", "notes"], ["findmy", "find my"], ["wallet", "wallet"], ["calculator", "calculator"]],
+  [["messages", "messages"], ["photos", "photos"], ["clock", "clock"], ["voicememos", "voice memos"]],
+  [["applemaps", "maps"], ["passwords", "passwords"], ["safari", "safari"], ["facetime", "facetime"]],
+  [["weather", "weather"], ["reminders", "reminders"], ["podcasts", "podcasts"], ["applemusic", "apple music"]],
+  [["siri", "siri"], ["news", "apple news"], ["journal", "journal"], ["freeform", "freeform"]],
+  [["tips", "tips"], ["stocks", "stocks"], ["mail", "mail"]]
+ ],
+ "cover_order": ["facetime", "photos", "clock", "weather", "mail", "notes", "reminders", "stocks", "news", "podcasts", "findmy", "applemaps", "wallet", "safari", "messages", "applemusic", "calculator", "voicememos", "passwords", "journal", "freeform", "siri", "tips"]
+}

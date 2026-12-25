@@ -1,0 +1,67 @@
+{
+ "a": {
+  "part": 14,
+  "sub": "worth keeping on your phone",
+  "apps": [
+   {
+    "key": "flush",
+    "name": "Flush",
+    "desc": "Shows the closest<br>public bathrooms<br>on a map",
+    "bg": "#fff"
+   },
+   {
+    "key": "iro",
+    "name": "Iro AI",
+    "desc": "Type any goal and it<br>builds you 5 minute<br>AI lessons for it",
+    "src": "iro-create.png",
+    "bg": "#FBF7F2"
+   },
+   {
+    "key": "bemyeyes",
+    "name": "Be My Eyes",
+    "desc": "Blind people video call<br>you and borrow your<br>eyes for a minute",
+    "bg": "#C9A27E"
+   },
+   {
+    "key": "whering",
+    "name": "Whering",
+    "desc": "Puts your closet on<br>your phone and shuffles<br>outfits for you",
+    "bg": "#fff"
+   },
+   {
+    "key": "slopes",
+    "name": "Slopes",
+    "desc": "Tracks every ski run,<br>your top speed and<br>your vertical",
+    "bg": "#fff"
+   },
+   {
+    "key": "hipcamp",
+    "name": "Hipcamp",
+    "desc": "Book campsites on<br>private land, not just<br>the crowded parks",
+    "fit": "width",
+    "fadeTop": 760,
+    "bg": "#fff"
+   },
+   {
+    "key": "relive",
+    "name": "Relive",
+    "desc": "Turns your hike or run<br>into a 3D video of<br>the route",
+    "bg": "#111"
+   },
+   {
+    "key": "zooniverse",
+    "name": "Zooniverse",
+    "desc": "Help real scientists<br>find galaxies from<br>your couch",
+    "bg": "#111"
+   },
+   {
+    "key": "zello",
+    "name": "Zello",
+    "desc": "Turns your phone into<br>a walkie talkie. Hold<br>the button and talk",
+    "bg": "#0a0a0a",
+    "fit": "width",
+    "fadeTop": 690
+   }
+  ]
+ }
+}
