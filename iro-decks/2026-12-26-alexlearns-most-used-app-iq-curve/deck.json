@@ -1,0 +1,15 @@
+{
+ "cover": [["what your", 118, 392], ["most used app", 118, 514], ["says about your IQ", 104, 632]],
+ "left": "IQ 70", "right": "IQ 160",
+ "phones": {"left": ["tiktok", "TikTok", "6h 41m"], "right": ["calculator", "Calculator", "4m"]},
+ "header": "prove me wrong",
+ "footer": "where did yours land?",
+ "bands": [[75.5, "still\nscrolling"], [100, "perfectly normal"], [122.5, "quietly\nsmart"], [148, "charges it\nonce a week"]],
+ "items": [
+  ["temu", "temu", 116, 782], ["tiktok", "tiktok", 122, 644], ["linkedin", "linkedin", 110, 508], ["snapchat", "snapchat", 214, 512], ["facebook", "facebook", 196, 376], ["x", "x", 184, 990],
+  ["instagram", "instagram", 308, 340], ["youtube", "youtube", 424, 330], ["spotify", "spotify", 374, 506], ["netflix", "netflix", 308, 634], ["googlemaps", "google maps", 425, 634],
+  ["amazon", "amazon", 312, 762], ["chatgpt", "chatgpt", 438, 762], ["duolingo", "duolingo", 312, 890], ["pinterest", "pinterest", 438, 890], ["tinder", "tinder", 312, 1010], ["messages", "messages", 438, 1010],
+  ["applemusic", "apple music", 540, 400], ["reddit", "reddit", 588, 540], ["discord", "discord", 632, 676], ["letterboxd", "letterboxd", 652, 814], ["whatsapp", "whatsapp", 562, 990],
+  ["notes", "notes", 748, 590], ["applemaps", "apple maps", 864, 552], ["wikipedia", "wikipedia", 766, 728], ["kindle", "kindle", 882, 690], ["chess", "chess.com", 776, 850], ["weather", "weather", 890, 826], ["libby", "libby", 772, 974], ["calculator", "calculator", 887, 962]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "cover": [["apps everyone", 126, 396], ["downloads in January", 94, 508], ["ranked honestly", 94, 618]],
+ "header": "prove me wrong",
+ "footer": "which one lasted you one week?",
+ "subs": ["lasts all year", "makes it to summer", "makes it to april", "gone by march", "gone by february", "gone by jan 10"],
+ "tiers": [
+  [["iro", "iro ai"], ["libby", "libby"], ["strava", "strava"], ["ynab", "ynab"]],
+  [["hevy", "hevy"], ["kindle", "kindle"], ["nrc", "nike run club"], ["finch", "finch"]],
+  [["headspace", "headspace"], ["rocketmoney", "rocket money"], ["alltrails", "alltrails"], ["insighttimer", "insight timer"]],
+  [["goodreads", "goodreads"], ["calm", "calm"], ["peloton", "peloton"], ["audible", "audible"]],
+  [["babbel", "babbel"], ["fabulous", "fabulous"], ["blinkist", "blinkist"], ["c25k", "couch to 5k"]],
+  [["duolingo", "duolingo"], ["planetfitness", "planet fitness"], ["notion", "notion"]]
+ ],
+ "cover_order": ["strava", "duolingo", "calm", "goodreads", "notion", "peloton", "babbel", "libby", "headspace", "nrc", "planetfitness", "finch", "kindle", "fabulous", "rocketmoney", "blinkist", "alltrails", "ynab", "audible", "hevy", "insighttimer", "c25k"]
+}
