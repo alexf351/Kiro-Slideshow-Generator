@@ -1,0 +1,225 @@
+{
+ "cover": [
+  "30 ways to use",
+  "AI at work,",
+  "ranked"
+ ],
+ "left": "wastes your time",
+ "right": "gets you promoted",
+ "title": "Ways to use AI at work",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Wastes your time",
+ "x_right": "Gets you promoted",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "agents",
+   "label": "running\n40 agents",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "megaprompt",
+   "label": "a 3-page\nprompt",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "models",
+   "label": "testing every\nnew model",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "robotarm",
+   "label": "automating a\n2-min task",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "notion",
+   "label": "building a\nsecond brain",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "soundhuman",
+   "label": "hiding that\nit's AI",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "owntool",
+   "label": "building your\nown tool",
+   "x": 668,
+   "y": 274
+  },
+  {
+   "q": "hard-worth",
+   "t": "teach",
+   "label": "teaching\nyour team",
+   "x": 850,
+   "y": 280
+  },
+  {
+   "q": "hard-worth",
+   "t": "messy",
+   "label": "cleaning up\nmessy files",
+   "x": 580,
+   "y": 404
+  },
+  {
+   "q": "hard-worth",
+   "t": "watch",
+   "label": "fixing a slow\nprocess",
+   "x": 730,
+   "y": 410
+  },
+  {
+   "q": "hard-worth",
+   "t": "pitch",
+   "label": "the big\npitch",
+   "x": 872,
+   "y": 414
+  },
+  {
+   "q": "hard-worth",
+   "t": "sources",
+   "label": "fact-checking it",
+   "x": 626,
+   "y": 538
+  },
+  {
+   "q": "hard-worth",
+   "t": "weekly",
+   "label": "status reports",
+   "x": 794,
+   "y": 542
+  },
+  {
+   "q": "easy-waste",
+   "t": "linkedin",
+   "label": "AI linkedin\nposts",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "headshot",
+   "label": "AI\nheadshots",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "keyboard",
+   "label": "copy-paste,\nno reading",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "mail",
+   "label": "summarizing a\n3-line email",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "chatgpt",
+   "label": "saying\nthank you",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "gmail",
+   "label": "\"make it\nprofessional\"",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "notes",
+   "label": "notes nobody\nreads",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "fired",
+   "label": "\"will i\nget fired?\"",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "excel",
+   "label": "excel\nformulas",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "claude",
+   "label": "\"poke holes\nin this\"",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "agenda",
+   "label": "meeting\nagendas",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "draft",
+   "label": "first\ndrafts",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "jargon",
+   "label": "decoding\njargon",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "rehearse",
+   "label": "rehearsing\nhard talks",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "oneonone",
+   "label": "1:1 prep",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "todos",
+   "label": "notes into\nto-dos",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning AI\n(apps like iro)",
+   "x": 866,
+   "y": 1048
+  }
+ ]
+}

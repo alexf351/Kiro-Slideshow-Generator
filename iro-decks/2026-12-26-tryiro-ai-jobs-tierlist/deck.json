@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "jobs",
+  "AI is coming for",
+  "ranked honestly"
+ ],
+ "person_h": 700,
+ "person_top": 290,
+ "person_cx": 541,
+ "base": [
+  180,
+  1115,
+  1232
+ ],
+ "sizes": [
+  150,
+  132,
+  112
+ ],
+ "header": "prove me wrong",
+ "legend": "S+ = safest from AI     F = first to go",
+ "footer": "where would you put your job?",
+ "subs": [
+  "safest",
+  "pretty safe",
+  "safe for now",
+  "getting weird",
+  "update resume",
+  "first to go"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "anyone learning AI",
+    "note": "(apps like iro)",
+    "label_size": 22
+   },
+   {
+    "icon": "plunger",
+    "label": "plumbers"
+   },
+   {
+    "icon": "steth",
+    "label": "nurses"
+   },
+   {
+    "icon": "plug",
+    "label": "electricians"
+   }
+  ],
+  [
+   {
+    "icon": "fire",
+    "label": "firefighters"
+   },
+   {
+    "icon": "crayon",
+    "label": "kindergarten\nteachers"
+   },
+   {
+    "icon": "scissors",
+    "label": "hairstylists"
+   },
+   {
+    "icon": "pan",
+    "label": "chefs"
+   }
+  ],
+  [
+   {
+    "icon": "heart",
+    "label": "surgeons"
+   },
+   {
+    "icon": "plane",
+    "label": "pilots"
+   },
+   {
+    "icon": "couch",
+    "label": "therapists"
+   },
+   {
+    "icon": "mic",
+    "label": "comedians"
+   }
+  ],
+  [
+   {
+    "icon": "laptop",
+    "label": "software\nengineers"
+   },
+   {
+    "icon": "house",
+    "label": "realtors"
+   },
+   {
+    "icon": "news",
+    "label": "journalists"
+   },
+   {
+    "icon": "masks",
+    "label": "actors"
+   }
+  ],
+  [
+   {
+    "icon": "scale",
+    "label": "lawyers"
+   },
+   {
+    "icon": "chart",
+    "label": "investment\nbankers"
+   },
+   {
+    "icon": "abacus",
+    "label": "accountants"
+   },
+   {
+    "icon": "calendar",
+    "label": "middle\nmanagers"
+   }
+  ],
+  [
+   {
+    "icon": "briefcase",
+    "label": "consultants"
+   },
+   {
+    "icon": "selfie",
+    "label": "linkedin\ninfluencers"
+   },
+   {
+    "icon": "keyboard",
+    "label": "prompt\nengineers"
+   },
+   null
+  ]
+ ]
+}

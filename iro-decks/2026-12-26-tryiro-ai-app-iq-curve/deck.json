@@ -1,0 +1,186 @@
+{
+ "cover": [
+  "what your",
+  "AI app says",
+  "about your IQ"
+ ],
+ "left": "IQ 70",
+ "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [
+  [
+   77.5,
+   "asks it for\nthe weather"
+  ],
+  [
+   100,
+   "perfectly normal"
+  ],
+  [
+   122.5,
+   "quietly\nsmart"
+  ],
+  [
+   148,
+   "hasn't slept"
+  ]
+ ],
+ "items": [
+  {
+   "icon": "alexa",
+   "label": "alexa",
+   "x": 116,
+   "y": 782
+  },
+  {
+   "icon": "siri",
+   "label": "siri",
+   "x": 122,
+   "y": 644
+  },
+  {
+   "icon": "snapchat",
+   "label": "snapchat ai",
+   "x": 204,
+   "y": 512
+  },
+  {
+   "icon": "metaai",
+   "label": "meta ai",
+   "x": 188,
+   "y": 376
+  },
+  {
+   "icon": "cai",
+   "label": "character.ai",
+   "x": 181,
+   "y": 990
+  },
+  {
+   "icon": "grok",
+   "label": "grok",
+   "x": 308,
+   "y": 336
+  },
+  {
+   "icon": "none",
+   "label": "no AI at all",
+   "x": 424,
+   "y": 330
+  },
+  {
+   "icon": "chatgpt",
+   "label": "chatgpt",
+   "x": 374,
+   "y": 506
+  },
+  {
+   "icon": "copilot",
+   "label": "copilot",
+   "x": 316,
+   "y": 634
+  },
+  {
+   "icon": "gemini",
+   "label": "gemini",
+   "x": 434,
+   "y": 634
+  },
+  {
+   "icon": "capcut",
+   "label": "capcut",
+   "x": 312,
+   "y": 762
+  },
+  {
+   "icon": "suno",
+   "label": "suno",
+   "x": 438,
+   "y": 762
+  },
+  {
+   "icon": "speechify",
+   "label": "speechify",
+   "x": 312,
+   "y": 890
+  },
+  {
+   "icon": "poe",
+   "label": "poe",
+   "x": 438,
+   "y": 890
+  },
+  {
+   "icon": "midjourney",
+   "label": "midjourney",
+   "x": 536,
+   "y": 404
+  },
+  {
+   "icon": "claude",
+   "label": "claude",
+   "x": 588,
+   "y": 540
+  },
+  {
+   "icon": "perplexity",
+   "label": "perplexity",
+   "x": 632,
+   "y": 676
+  },
+  {
+   "icon": "deepseek",
+   "label": "deepseek",
+   "x": 562,
+   "y": 990
+  },
+  {
+   "icon": "gemini-notebook",
+   "label": "gemini\nnotebook",
+   "x": 654,
+   "y": 814
+  },
+  {
+   "icon": "iro",
+   "label": "iro ai",
+   "x": 748,
+   "y": 590
+  },
+  {
+   "icon": "cursor",
+   "label": "cursor",
+   "x": 766,
+   "y": 728
+  },
+  {
+   "icon": "n8n",
+   "label": "n8n",
+   "x": 882,
+   "y": 690
+  },
+  {
+   "icon": "claudecode",
+   "label": "claude code",
+   "x": 776,
+   "y": 850
+  },
+  {
+   "icon": "ollama",
+   "label": "ollama",
+   "x": 890,
+   "y": 826
+  },
+  {
+   "icon": "huggingface",
+   "label": "hugging face",
+   "x": 772,
+   "y": 974
+  },
+  {
+   "icon": "wolfram",
+   "label": "wolfram\nalpha",
+   "x": 896,
+   "y": 956
+  }
+ ]
+}
