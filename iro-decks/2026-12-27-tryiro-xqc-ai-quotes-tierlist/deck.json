@@ -1,0 +1,169 @@
+{
+ "cover": [
+  "things xQc said",
+  "to his AI",
+  "ranked honestly"
+ ],
+ "sizes": [
+  132,
+  132,
+  112
+ ],
+ "base": [
+  175,
+  1118,
+  1232
+ ],
+ "person_h": 745,
+ "person_top": 238,
+ "person_cx": 541,
+ "header": "prove me wrong",
+ "legend": "S+ = a genuinely good prompt     F = pure rage",
+ "footer": "which one have you typed?",
+ "subs": [
+  "elite prompt",
+  "it works",
+  "AI gets it",
+  "too vague",
+  "does nothing",
+  "pure rage"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "bee",
+    "q": [
+     "when I say swarm",
+     "I mean open up a",
+     "bunch of sub agents"
+    ]
+   },
+   {
+    "icon": "roll",
+    "q": [
+     "I want him to roll"
+    ],
+    "note": "(did the roll on camera)"
+   },
+   {
+    "icon": "money",
+    "q": [
+     "I have 2.5 million",
+     "tokens"
+    ],
+    "note": "(gave it a budget)"
+   }
+  ],
+  [
+   {
+    "icon": "handshake",
+    "q": [
+     "Don't talk to me,",
+     "talk to him."
+    ]
+   },
+   {
+    "icon": "laptop",
+    "q": [
+     "You need to",
+     "execute the code.",
+     "That's your job"
+    ]
+   },
+   {
+    "icon": "zebra",
+    "q": [
+     "zebra mutant centaur",
+     "doublehorned flying",
+     "bat evolution"
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "swarm",
+    "q": [
+     "Swarm everything",
+     "to the maximum",
+     "capacity."
+    ]
+   },
+   {
+    "icon": "cook",
+    "q": [
+     "megacook"
+    ]
+   },
+   {
+    "icon": "git",
+    "q": [
+     "Do the git thing."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "chef",
+    "q": [
+     "You just cook",
+     "something for me"
+    ]
+   },
+   {
+    "icon": "brain",
+    "q": [
+     "Stop thinking and",
+     "start doing, man"
+    ]
+   },
+   {
+    "icon": "slop",
+    "q": [
+     "Do your job.",
+     "I'll do my job."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "nomistake",
+    "q": [
+     "Make no mistakes."
+    ]
+   },
+   {
+    "icon": "yap",
+    "q": [
+     "I yapped to you",
+     "for hours. Figure",
+     "out what I want."
+    ]
+   },
+   {
+    "icon": "angry",
+    "q": [
+     "Everybody back to",
+     "work before I get",
+     "really mad."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "shush",
+    "q": [
+     "don't speak when",
+     "I'm speaking"
+    ]
+   },
+   {
+    "icon": "fire",
+    "q": [
+     "Fire everybody and",
+     "close the chat"
+    ]
+   },
+   null
+  ]
+ ]
+}
