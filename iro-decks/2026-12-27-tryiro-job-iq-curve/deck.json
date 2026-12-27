@@ -1,0 +1,186 @@
+{
+ "cover": [
+  "what your",
+  "job says",
+  "about your IQ"
+ ],
+ "left": "IQ 70",
+ "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [
+  [
+   77.5,
+   "has a\npodcast"
+  ],
+  [
+   100,
+   "in a meeting"
+  ],
+  [
+   122.5,
+   "skips the\nmeeting"
+  ],
+  [
+   148,
+   "actually runs the place"
+  ]
+ ],
+ "items": [
+  {
+   "icon": "ceo",
+   "label": "ceo",
+   "x": 116,
+   "y": 782
+  },
+  {
+   "icon": "trader",
+   "label": "day trader",
+   "x": 122,
+   "y": 644
+  },
+  {
+   "icon": "speaker",
+   "label": "motivational\nspeaker",
+   "x": 190,
+   "y": 494
+  },
+  {
+   "icon": "vc",
+   "label": "venture\ncapitalist",
+   "x": 176,
+   "y": 352
+  },
+  {
+   "icon": "crypto",
+   "label": "crypto founder",
+   "x": 172,
+   "y": 990
+  },
+  {
+   "icon": "banker",
+   "label": "investment\nbanker",
+   "x": 318,
+   "y": 312
+  },
+  {
+   "icon": "doctor",
+   "label": "doctor",
+   "x": 446,
+   "y": 330
+  },
+  {
+   "icon": "pm",
+   "label": "manager",
+   "x": 374,
+   "y": 506
+  },
+  {
+   "icon": "marketer",
+   "label": "marketer",
+   "x": 314,
+   "y": 634
+  },
+  {
+   "icon": "lawyer",
+   "label": "lawyer",
+   "x": 434,
+   "y": 634
+  },
+  {
+   "icon": "recruiter",
+   "label": "recruiter",
+   "x": 312,
+   "y": 762
+  },
+  {
+   "icon": "dev",
+   "label": "software dev",
+   "x": 438,
+   "y": 762
+  },
+  {
+   "icon": "realtor",
+   "label": "realtor",
+   "x": 312,
+   "y": 890
+  },
+  {
+   "icon": "accountant",
+   "label": "accountant",
+   "x": 438,
+   "y": 890
+  },
+  {
+   "icon": "teacher",
+   "label": "teacher",
+   "x": 566,
+   "y": 416
+  },
+  {
+   "icon": "bartender",
+   "label": "bartender",
+   "x": 588,
+   "y": 548
+  },
+  {
+   "icon": "trucker",
+   "label": "truck driver",
+   "x": 632,
+   "y": 680
+  },
+  {
+   "icon": "farmer",
+   "label": "farmer",
+   "x": 662,
+   "y": 814
+  },
+  {
+   "icon": "pilot",
+   "label": "pilot",
+   "x": 560,
+   "y": 990
+  },
+  {
+   "icon": "iro",
+   "label": "anyone learning AI\n(apps like iro)",
+   "x": 764,
+   "y": 536
+  },
+  {
+   "icon": "librarian",
+   "label": "librarian",
+   "x": 882,
+   "y": 690
+  },
+  {
+   "icon": "mechanic",
+   "label": "mechanic",
+   "x": 766,
+   "y": 712
+  },
+  {
+   "icon": "crane",
+   "label": "crane\noperator",
+   "x": 772,
+   "y": 836
+  },
+  {
+   "icon": "atc",
+   "label": "air traffic\ncontroller",
+   "x": 890,
+   "y": 814
+  },
+  {
+   "icon": "nurse",
+   "label": "night shift\nnurse",
+   "x": 768,
+   "y": 974
+  },
+  {
+   "icon": "ea",
+   "label": "executive\nassistant",
+   "x": 889,
+   "y": 962
+  }
+ ]
+}
