@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "talking stage",
+  "green flags",
+  "ranked honestly"
+ ],
+ "person_h": 660,
+ "person_top": 262,
+ "person_cx": 545,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "how long should it last?",
+ "subs": [
+  "lock it in",
+  "great sign",
+  "good sign",
+  "cute",
+  "means nothing",
+  "red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f4c5",
+    "label": "says when\nthey're busy"
+   },
+   {
+    "icon": "1f39f-fe0f",
+    "label": "asks you out\nby week one"
+   },
+   {
+    "icon": "1f50b",
+    "label": "same energy\nin person"
+   },
+   {
+    "icon": "1f48c",
+    "label": "says \"i like\nyou\" first"
+   }
+  ],
+  [
+   {
+    "icon": "1f4de",
+    "label": "calls instead\nof texting"
+   },
+   {
+    "icon": "1f64c",
+    "label": "asks how your\nbig day went"
+   },
+   {
+    "icon": "23f1-fe0f",
+    "label": "no games with\nreply times"
+   },
+   {
+    "icon": "1f5d1-fe0f",
+    "label": "deletes the\napps first"
+   }
+  ],
+  [
+   {
+    "icon": "1f399-fe0f",
+    "label": "sends you\nvoice notes"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "double texts\nwith no shame"
+   },
+   {
+    "icon": "1f436",
+    "label": "sends you\npet pics"
+   },
+   {
+    "icon": "1f4cd",
+    "label": "saves places\nto take you"
+   }
+  ],
+  [
+   {
+    "icon": "1f9f8",
+    "label": "gives you\na nickname"
+   },
+   {
+    "icon": "1f7e9",
+    "label": "sends their\nwordle score"
+   },
+   {
+    "icon": "1f642",
+    "label": "matches\nyour emojis"
+   },
+   {
+    "icon": "1f91d",
+    "label": "follows you\nback fast"
+   }
+  ],
+  [
+   {
+    "icon": "26a1",
+    "label": "replies in\n4 seconds"
+   },
+   {
+    "icon": "1f525",
+    "label": "a 40 day\nsnap streak"
+   },
+   {
+    "icon": "1f60f",
+    "label": "calls you\n\"trouble\""
+   },
+   {
+    "icon": "2708-fe0f",
+    "label": "talks about\nfuture trips"
+   }
+  ],
+  [
+   {
+    "icon": "1f937",
+    "label": "\"let's see where\nthis goes\""
+   },
+   {
+    "icon": "1f47b",
+    "label": "vanishes, then\n\"hey stranger\""
+   },
+   {
+    "icon": "231b",
+    "label": "still talking\nin month four"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "cover": [
+  "30 ways to",
+  "spend your",
+  "20s, ranked"
+ ],
+ "left": "forgotten by 30",
+ "right": "pays off at 40",
+ "title": "Ways to spend your 20s",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Forgotten by 30",
+ "x_right": "Pays off at 40",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "daytrading",
+   "label": "day trading",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "watch",
+   "label": "saving for a\nfancy watch",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "influencer",
+   "label": "being an\ninfluencer",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "boss",
+   "label": "impressing\nyour boss",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "everyone",
+   "label": "pleasing\neveryone",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "routine",
+   "label": "a 14-step\nmorning",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "business",
+   "label": "starting a\nbusiness",
+   "x": 668,
+   "y": 274
+  },
+  {
+   "q": "hard-worth",
+   "t": "therapy",
+   "label": "going to\ntherapy",
+   "x": 850,
+   "y": 280
+  },
+  {
+   "q": "hard-worth",
+   "t": "debt",
+   "label": "paying off\ndebt",
+   "x": 580,
+   "y": 404
+  },
+  {
+   "q": "hard-worth",
+   "t": "oldfriends",
+   "label": "keeping\nold friends",
+   "x": 730,
+   "y": 410
+  },
+  {
+   "q": "hard-worth",
+   "t": "speaking",
+   "label": "asking for\na raise",
+   "x": 872,
+   "y": 414
+  },
+  {
+   "q": "hard-worth",
+   "t": "leaving",
+   "label": "leaving the\nwrong person",
+   "x": 626,
+   "y": 538
+  },
+  {
+   "q": "hard-worth",
+   "t": "classics",
+   "label": "reading classics",
+   "x": 782,
+   "y": 542
+  },
+  {
+   "q": "easy-waste",
+   "t": "matcha",
+   "label": "a $9 matcha\na day",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "elevator",
+   "label": "elevator\nselfies",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "iphone",
+   "label": "the newest\niphone",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "cocktails",
+   "label": "$22\ncocktails",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "bag",
+   "label": "a designer\nbag",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "unread",
+   "label": "buying books,\nnot reading",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "sunset",
+   "label": "photos\nof sunsets",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "catchup",
+   "label": "\"we should\ncatch up\"",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "walk",
+   "label": "a walk\nafter dinner",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "friends",
+   "label": "photos with\nyour friends",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "silent",
+   "label": "phone\non silent",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "train",
+   "label": "a cheap\ntrain trip",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "dumb",
+   "label": "laughing\nat yourself",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "water",
+   "label": "drinking\nmore water",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "lunch",
+   "label": "packing\nyour lunch",
+   "x": 604,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "beach",
+   "label": "a lazy\nbeach day",
+   "x": 734,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning a skill\n(apps like iro)",
+   "x": 868,
+   "y": 1048
+  }
+ ]
+}

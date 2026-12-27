@@ -1,0 +1,140 @@
+{
+ "cover": [
+  "signs you're",
+  "doing better",
+  "than you think",
+  "ranked honestly"
+ ],
+ "person_h": 575,
+ "person_top": 266,
+ "person_cx": 536,
+ "base": [
+  212,
+  968,
+  1098,
+  1200
+ ],
+ "sizes": [
+  136,
+  136,
+  136,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "how many do you have?",
+ "subs": [
+  "thriving",
+  "really well",
+  "pretty well",
+  "getting there",
+  "doesn't count",
+  "means nothing"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f31e",
+    "label": "sundays don't\nscare you"
+   },
+   {
+    "icon": "1f90f",
+    "label": "old problems\nfeel small"
+   },
+   {
+    "icon": "1f60c",
+    "label": "liking your\nown company"
+   }
+  ],
+  [
+   {
+    "icon": "1f64b",
+    "label": "admitting you\nwere wrong"
+   },
+   {
+    "icon": "1f4b8",
+    "label": "paying a bill\nwithout panic"
+   },
+   {
+    "icon": "1f4a1",
+    "label": "friends ask\nyou for advice"
+   },
+   {
+    "icon": "2615",
+    "label": "a nice, boring\ntuesday"
+   }
+  ],
+  [
+   {
+    "icon": "1f6d2",
+    "label": "groceries past\nthursday"
+   },
+   {
+    "icon": "2702-fe0f",
+    "label": "cancelling a\nsubscription"
+   },
+   {
+    "icon": "1f62d",
+    "label": "crying, then\nfeeling better"
+   },
+   {
+    "icon": "1f9b7",
+    "label": "booking the\ndentist"
+   }
+  ],
+  [
+   {
+    "icon": "26fd",
+    "label": "a full tank\nof gas"
+   },
+   {
+    "icon": "1f9e6",
+    "label": "two matching\nsocks"
+   },
+   {
+    "icon": "1f6c1",
+    "label": "a towel just\nfor guests"
+   },
+   {
+    "icon": "1f4e7",
+    "label": "unread emails\nunder 100"
+   }
+  ],
+  [
+   {
+    "icon": "1f4f1",
+    "label": "10k followers"
+   },
+   {
+    "icon": "1f3e2",
+    "label": "a corner\noffice"
+   },
+   {
+    "icon": "1f4b3",
+    "label": "a gold\ncredit card"
+   },
+   {
+    "icon": "1f3ad",
+    "label": "everyone thinks\nyou're fine"
+   }
+  ],
+  [
+   {
+    "icon": "2764-fe0f",
+    "label": "likes from\nstrangers"
+   },
+   {
+    "icon": "1f52e",
+    "label": "your horoscope\nsaid so"
+   },
+   {
+    "icon": "1f911",
+    "label": "looking rich"
+   }
+  ]
+ ]
+}
