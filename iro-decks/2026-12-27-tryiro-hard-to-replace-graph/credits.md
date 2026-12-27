@@ -1,0 +1,8 @@
+# Credits
+
+- Cover left: paper coffee cup by Ceyda Çiftci (@ceydaciftci) on Unsplash, photo P4JxJuVGX5A, Unsplash License, background removed.
+- Cover right: bronze figure of The Thinker by Tingey Injury Law Firm (@tingeyinjurylawfirm) on Unsplash, photo LJhXYHxPfEY, Unsplash License, background removed.
+- Slide 2 donuts: Rod Long (@rodlong), Unsplash photo 6SMF42-JTAc. Slide 2 microphone: israel palacio (@othentikisra), Unsplash photo Y20JJ_ddy9M. Both Unsplash License.
+- Slide 2 photos from the photo library: study-0033 (pin 706291154104600528), work-career-0078 (pin 1049198044430920831), luxury-0024 (pin 104990235055200529), study-0001 (pin 14284923807519522), entrepreneur-0042 (pin 681591724897132667), entrepreneur-0054 (pin 727401777322365096), work-career-0103 (pin 316307573850472623), work-career-0067 (pin 564498134566038390), ai-0023 (pin 322922235754575213), entrepreneur-0053 (pin 858920960174857462), work-career-0098 (pin 1137510818395905389), coding-0016 (pin 1145462486515533676), philosophy-0001 (pin 1150529036089826292), work-career-0095 (pin 996421486309163239), journaling-0019 (pin 1115344664005244581), journaling-0015 (pin 682717624803924107), discipline-0011 (pin 811773901628758038), corporate-tv-0007 (pin 393079873728542792), work-career-0019 (pin 980095937668020904), coding-0014 (pin 300052393920700254), philosophy-0011 (pin 831688256162048194).
+- App icons on slide 2, from each app's App Store listing: Microsoft Outlook, Google Docs, Zoom, Microsoft Teams, Slack, Google Sheets. Iro 4.0 app icon (d1-bold-violet).
+- Layout first copied from two @ben.growth999 slideshows (see the Dec 26 deck). The rankings are our own opinions, no sources.

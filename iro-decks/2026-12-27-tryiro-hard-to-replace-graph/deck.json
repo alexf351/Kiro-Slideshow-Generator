@@ -1,0 +1,226 @@
+{
+ "cover": [
+  "30 ways to become",
+  "hard to replace,",
+  "ranked"
+ ],
+ "left": "easy to replace",
+ "right": "hard to replace",
+ "title": "Become hard to replace",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Easy to replace",
+ "x_right": "Hard to replace",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "mba",
+   "label": "getting\nan MBA",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "weeks",
+   "label": "60-hour\nweeks",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "outlook",
+   "label": "inbox zero",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "pto",
+   "label": "never taking\nPTO",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "alone",
+   "label": "doing it all\nyourself",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "zoom",
+   "label": "being in\nevery call",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "replacement",
+   "label": "training your\nreplacement",
+   "x": 668,
+   "y": 266
+  },
+  {
+   "q": "hard-worth",
+   "t": "sell",
+   "label": "learning\nto sell",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "q": "hard-worth",
+   "t": "boss",
+   "label": "saying no to\nyour boss",
+   "x": 582,
+   "y": 402
+  },
+  {
+   "q": "hard-worth",
+   "t": "oldsystem",
+   "label": "knowing the\nold system",
+   "x": 730,
+   "y": 406
+  },
+  {
+   "q": "hard-worth",
+   "t": "client",
+   "label": "owning the\nbig client",
+   "x": 872,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "mic",
+   "label": "public speaking",
+   "x": 626,
+   "y": 540
+  },
+  {
+   "q": "hard-worth",
+   "t": "people",
+   "label": "managing people",
+   "x": 804,
+   "y": 544
+  },
+  {
+   "q": "easy-waste",
+   "t": "teams",
+   "label": "always green\non teams",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "donuts",
+   "label": "bringing\ndonuts",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "slack",
+   "label": "\"great\npoint!\"",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "sheets",
+   "label": "gatekeeping\nthe file",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "desk",
+   "label": "the perfect\ndesk setup",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "jokes",
+   "label": "laughing at\nboss jokes",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "title",
+   "label": "a fancy\njob title",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "busy",
+   "label": "looking\nbusy",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "gdocs",
+   "label": "sending\nthe recap",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "dumb",
+   "label": "asking dumb\nquestions",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "credit",
+   "label": "sharing\ncredit",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "mistakes",
+   "label": "owning your\nmistakes",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "coffee",
+   "label": "coffee with\nother teams",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "shortcuts",
+   "label": "keyboard\nshortcuts",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "wins",
+   "label": "a list of\nyour wins",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "leave",
+   "label": "leaving\non time",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning AI\n(apps like iro)",
+   "x": 866,
+   "y": 1048
+  }
+ ],
+ "cover_size": 101
+}
