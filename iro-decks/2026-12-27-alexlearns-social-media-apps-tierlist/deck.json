@@ -4,9 +4,9 @@
  "footer": "which one is in the wrong tier?",
  "subs": ["worth the scroll", "mostly a good time", "depends on the day", "just out of habit", "only there to lurk", "log off tonight"],
  "tiers": [
-  [["pinterest", "pinterest"], ["locket", "locket"], ["letterboxd", "letterboxd"], ["reddit", "reddit"]],
+  [["pinterest", "pinterest"], ["locket", "locket"], ["letterboxd", "letterboxd"], ["substack", "substack"]],
   [["youtube", "youtube"], ["discord", "discord"], ["strava", "strava"], ["tumblr", "tumblr"]],
-  [["tiktok", "tiktok"], ["substack", "substack"], ["bluesky", "bluesky"], ["twitch", "twitch"]],
+  [["tiktok", "tiktok"], ["reddit", "reddit"], ["bluesky", "bluesky"], ["twitch", "twitch"]],
   [["instagram", "instagram"], ["snapchat", "snapchat"], ["whatsapp", "whatsapp"], ["telegram", "telegram"]],
   [["threads", "threads"], ["x", "x"], ["bereal", "bereal"], ["lemon8", "lemon8"]],
   [["facebook", "facebook"], ["linkedin", "linkedin"], ["nextdoor", "nextdoor"]]
