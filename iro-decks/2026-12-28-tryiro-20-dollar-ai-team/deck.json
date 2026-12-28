@@ -1,0 +1,14 @@
+{
+ "cover": ["Build your", "AI team.", "You have $20."],
+ "cover_logos": [["claude", 8], ["midjourney", 7], ["perplexity", 6], ["claudecode", 9]],
+ "small": "made-up prices, just for this game",
+ "roles": [
+  {"role": "thinker", "picks": [["claude", "Claude", "writes like a person", 8], ["chatgpt", "ChatGPT", "pretty good at everything", 7], ["grok", "Grok", "fast, no filter", 3]]},
+  {"role": "coach", "picks": [["coursera", "Coursera", "comes with a certificate", 6], ["iro", "Iro AI", "teaches you to use the rest", 2, "steal"], ["youtube", "YouTube", "good luck staying on topic", 1]]},
+  {"role": "researcher", "picks": [["perplexity", "Perplexity", "shows its sources", 6], ["gemini", "Gemini", "lives inside Google", 5], ["gemini-notebook", "Gemini Notebook", "only reads what you give it", 3]]},
+  {"role": "designer", "picks": [["midjourney", "Midjourney", "the best looking images", 7], ["canva", "Canva", "done in ten minutes", 4], ["capcut", "CapCut", "the video person", 2]]},
+  {"role": "coder", "picks": [["claudecode", "Claude Code", "builds the whole thing", 9], ["cursor", "Cursor", "builds it with you", 6], ["lovable", "Lovable", "for people who can't code", 4]]}
+ ],
+ "last": ["What's your", "$20 team?"],
+ "last_sub": "one from each row"
+}

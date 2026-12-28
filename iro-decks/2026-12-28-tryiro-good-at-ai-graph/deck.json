@@ -1,0 +1,226 @@
+{
+ "cover": [
+  "30 ways to get",
+  "good at AI in 2027,",
+  "ranked"
+ ],
+ "left": "wastes your year",
+ "right": "actually works",
+ "title": "Get good at AI in 2027",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Wastes your year",
+ "x_right": "Actually works",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "prompts500",
+   "label": "memorizing\n500 prompts",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "course",
+   "label": "a $2,000\nAI course",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "ollama",
+   "label": "running AI\nat home",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "papers",
+   "label": "reading\nAI papers",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "math",
+   "label": "learning the\nmath first",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "conf",
+   "label": "AI\nconferences",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "claudecode",
+   "label": "learning\nClaude Code",
+   "x": 668,
+   "y": 266
+  },
+  {
+   "q": "hard-worth",
+   "t": "thirty",
+   "label": "using it 30\ndays straight",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "q": "hard-worth",
+   "t": "n8n",
+   "label": "learning\nn8n",
+   "x": 582,
+   "y": 402
+  },
+  {
+   "q": "hard-worth",
+   "t": "hack",
+   "label": "a weekend\nhackathon",
+   "x": 730,
+   "y": 406
+  },
+  {
+   "q": "hard-worth",
+   "t": "parents",
+   "label": "teaching\nyour parents",
+   "x": 872,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "python",
+   "label": "a little python",
+   "x": 626,
+   "y": 540
+  },
+  {
+   "q": "hard-worth",
+   "t": "docs",
+   "label": "reading the docs",
+   "x": 804,
+   "y": 544
+  },
+  {
+   "q": "easy-waste",
+   "t": "youtube",
+   "label": "watching\nAI demos",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "midjourney",
+   "label": "12 free\ntrials",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "grok",
+   "label": "arguing which\nis best",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "saved",
+   "label": "saving posts\nfor later",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "guru",
+   "label": "following\nAI gurus",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "packs",
+   "label": "$27 prompt\npacks",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "chatgpt",
+   "label": "\"act as an\nexpert\"",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "deepseek",
+   "label": "switching apps\nevery week",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "claude",
+   "label": "\"ask me\nquestions first\"",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "gemini",
+   "label": "\"quiz me\non this\"",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "gdocs",
+   "label": "uploading\nthe real file",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "example",
+   "label": "showing it\nan example",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "voice",
+   "label": "talking to it\nout loud",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "perplexity",
+   "label": "asking for\nsources",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "audience",
+   "label": "saying who\nit's for",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "phone",
+   "label": "sending a\nscreenshot",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "5 min a day\non iro",
+   "x": 866,
+   "y": 1048
+  }
+ ],
+ "cover_size": 101
+}

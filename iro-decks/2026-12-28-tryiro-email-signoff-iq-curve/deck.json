@@ -1,0 +1,14 @@
+{
+ "cover": ["what your", "email sign-off", "says about your IQ"],
+ "cover_left": "Kind regards,", "cover_right": "k",
+ "left": "IQ 70", "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [[77.5, "cc'd your\nboss"], [100, "per my last email"], [122.5, "answers in\none word"], [148, "never opened the email"]],
+ "items": [
+  ["Kind regards,", 168, 300], ["Warmest regards,", 192, 402], ["Respectfully,", 164, 504], ["Cordially,", 146, 606], ["Ciao,", 124, 708], ["Yours,", 124, 810], ["Warmly,", 160, 1026],
+  ["Happy Friday!", 416, 290],
+  ["Best,", 374, 508], ["Thanks!", 374, 610], ["Best regards,", 374, 712], ["Regards,", 300, 814], ["Cheers,", 446, 814], ["Sincerely,", 284, 916], ["All the best,", 462, 916], ["Thanks in advance,", 374, 1018],
+  ["Talk soon", 580, 404], ["Thanks.", 556, 610], ["Thx", 580, 712], ["- J", 612, 814], ["tks", 566, 1018],
+  ["pls fix", 730, 558], ["Sent from my iPhone", 794, 660], ["noted", 716, 762], ["ok", 858, 762], ["no sign-off at all", 814, 864, "empty"], ["call me", 720, 966], ["k", 888, 966]
+ ]
+}
