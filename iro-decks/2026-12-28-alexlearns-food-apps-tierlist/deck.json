@@ -1,0 +1,132 @@
+{
+ "cover": [
+  [
+   "every food app",
+   128,
+   440
+  ],
+  [
+   "ranked honestly",
+   94,
+   556
+  ]
+ ],
+ "header": "prove me wrong",
+ "footer": "which one is in the wrong tier?",
+ "subs": [
+  "worth the storage",
+  "order it again",
+  "fine if you're hungry",
+  "only with a coupon",
+  "delete tonight"
+ ],
+ "tiers": [
+  [
+   [
+    "tacobell",
+    "taco bell"
+   ],
+   [
+    "tgtg",
+    "too good to go"
+   ],
+   [
+    "dominos",
+    "domino's"
+   ],
+   [
+    "popeyes",
+    "popeyes"
+   ]
+  ],
+  [
+   [
+    "wingstop",
+    "wingstop"
+   ],
+   [
+    "chipotle",
+    "chipotle"
+   ],
+   [
+    "dunkin",
+    "dunkin'"
+   ],
+   [
+    "doordash",
+    "doordash"
+   ]
+  ],
+  [
+   [
+    "wendys",
+    "wendy's"
+   ],
+   [
+    "canes",
+    "raising cane's"
+   ],
+   [
+    "instacart",
+    "instacart"
+   ],
+   [
+    "burgerking",
+    "burger king"
+   ]
+  ],
+  [
+   [
+    "chickfila",
+    "chick-fil-a"
+   ],
+   [
+    "fiveguys",
+    "five guys"
+   ],
+   [
+    "subway",
+    "subway"
+   ],
+   [
+    "kfc",
+    "kfc"
+   ]
+  ],
+  [
+   [
+    "starbucks",
+    "starbucks"
+   ],
+   [
+    "mcdonalds",
+    "mcdonald's"
+   ],
+   [
+    "ubereats",
+    "uber eats"
+   ]
+  ]
+ ],
+ "cover_order": [
+  "mcdonalds",
+  "chickfila",
+  "starbucks",
+  "ubereats",
+  "tacobell",
+  "chipotle",
+  "doordash",
+  "wendys",
+  "dominos",
+  "popeyes",
+  "wingstop",
+  "dunkin",
+  "burgerking",
+  "canes",
+  "tgtg",
+  "subway",
+  "kfc",
+  "instacart",
+  "fiveguys"
+ ]
+}
