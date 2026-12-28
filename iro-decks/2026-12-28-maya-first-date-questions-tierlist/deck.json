@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "first date",
+  "questions",
+  "ranked honestly"
+ ],
+ "person_h": 640,
+ "person_top": 270,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what do you always ask?",
+ "subs": [
+  "ask tonight",
+  "great one",
+  "solid",
+  "small talk",
+  "job interview",
+  "check please"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f913",
+    "label": "what do you\nnerd out on?"
+   },
+   {
+    "icon": "1faa6",
+    "label": "what hill will\nyou die on?"
+   },
+   {
+    "icon": "1f35c",
+    "label": "best thing you\nate this week?"
+   },
+   {
+    "icon": "1f9d2",
+    "label": "what were you\nlike at 12?"
+   }
+  ],
+  [
+   {
+    "icon": "1f3b5",
+    "label": "last song you\ncried to?"
+   },
+   {
+    "icon": "1f454",
+    "label": "worst job\nyou've had?"
+   },
+   {
+    "icon": "1f3a4",
+    "label": "what's your\nkaraoke song?"
+   },
+   {
+    "icon": "1faf6",
+    "label": "who knows you\nthe best?"
+   }
+  ],
+  [
+   {
+    "icon": "1f5fa-fe0f",
+    "label": "what's your\ndream trip?"
+   },
+   {
+    "icon": "1f319",
+    "label": "early bird or\nnight owl?"
+   },
+   {
+    "icon": "1f476",
+    "label": "do you want\nkids?"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "what are you\nwatching?"
+   }
+  ],
+  [
+   {
+    "icon": "1f3e1",
+    "label": "where did you\ngrow up?"
+   },
+   {
+    "icon": "1f46d",
+    "label": "any siblings?"
+   },
+   {
+    "icon": "1f431",
+    "label": "cats or dogs?"
+   },
+   {
+    "icon": "2649",
+    "label": "what's your\nsign?"
+   }
+  ],
+  [
+   {
+    "icon": "1f4bc",
+    "label": "so what do\nyou do?"
+   },
+   {
+    "icon": "1f4c8",
+    "label": "what's your\n5-year plan?"
+   },
+   {
+    "icon": "1f4cf",
+    "label": "how tall\nare you?"
+   },
+   {
+    "icon": "1f4f1",
+    "label": "been on here\nlong?"
+   }
+  ],
+  [
+   {
+    "icon": "1f494",
+    "label": "why are you\nstill single?"
+   },
+   {
+    "icon": "1f4b0",
+    "label": "how much do\nyou make?"
+   },
+   {
+    "icon": "1f62c",
+    "label": "so what's wrong\nwith you?"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "hobbies to",
+  "start in 2027",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "which one are you starting?",
+ "subs": [
+  "start today",
+  "so worth it",
+  "good pick",
+  "it's fine",
+  "just for show",
+  "skip it"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f3cb-fe0f",
+    "label": "strength\ntraining"
+   },
+   {
+    "icon": "1f3ca",
+    "label": "swimming"
+   },
+   {
+    "icon": "1f91d",
+    "label": "volunteering"
+   }
+  ],
+  [
+   {
+    "icon": "1f3ad",
+    "label": "improv\nclasses"
+   },
+   {
+    "icon": "1f94a",
+    "label": "boxing"
+   },
+   {
+    "icon": "1faa1",
+    "label": "sewing your\nown clothes"
+   },
+   {
+    "icon": "1f3b6",
+    "label": "joining\na choir"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a8",
+    "label": "painting"
+   },
+   {
+    "icon": "1f4da",
+    "label": "a book club"
+   },
+   {
+    "icon": "1f6b2",
+    "label": "cycling"
+   },
+   {
+    "icon": "1fa84",
+    "label": "learning\nmagic tricks"
+   }
+  ],
+  [
+   {
+    "icon": "1f3be",
+    "label": "tennis"
+   },
+   {
+    "icon": "1f9f1",
+    "label": "building\nlegos"
+   },
+   {
+    "icon": "1f56f-fe0f",
+    "label": "making\ncandles"
+   },
+   {
+    "icon": "1f455",
+    "label": "flipping\nthrift finds"
+   }
+  ],
+  [
+   {
+    "icon": "1f9ca",
+    "label": "cold plunges"
+   },
+   {
+    "icon": "1f45f",
+    "label": "a run club\nfor the dates"
+   },
+   {
+    "icon": "1f4f9",
+    "label": "vlogging\nyour life"
+   },
+   {
+    "icon": "1f950",
+    "label": "trying every\nnew cafe"
+   }
+  ],
+  [
+   {
+    "icon": "1f3b0",
+    "label": "sports\nbetting"
+   },
+   {
+    "icon": "1f6cd-fe0f",
+    "label": "online\nshopping"
+   },
+   {
+    "icon": "1f4c7",
+    "label": "\"networking\""
+   }
+  ]
+ ]
+}

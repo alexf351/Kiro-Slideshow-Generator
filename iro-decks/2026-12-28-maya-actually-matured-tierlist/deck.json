@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "signs you've",
+  "actually matured",
+  "ranked honestly"
+ ],
+ "person_h": 680,
+ "person_top": 256,
+ "person_cx": 545,
+ "base": [
+  212,
+  1050,
+  1165
+ ],
+ "sizes": [
+  140,
+  120,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "be honest, how many?",
+ "subs": [
+  "fully grown",
+  "grown",
+  "growing up",
+  "adult-ish",
+  "just older",
+  "still 15"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "self improvement",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f910",
+    "label": "not needing\nthe last word"
+   },
+   {
+    "icon": "1f49a",
+    "label": "being happy\nfor your ex"
+   },
+   {
+    "icon": "1f937",
+    "label": "letting people\nbe wrong"
+   }
+  ],
+  [
+   {
+    "icon": "1f64b",
+    "label": "asking\nfor help"
+   },
+   {
+    "icon": "1f4de",
+    "label": "calling mom\njust because"
+   },
+   {
+    "icon": "1f634",
+    "label": "sleeping on it\nfirst"
+   },
+   {
+    "icon": "1f4b5",
+    "label": "tipping well\nevery time"
+   }
+  ],
+  [
+   {
+    "icon": "1f9fd",
+    "label": "excited about\na new sponge"
+   },
+   {
+    "icon": "1f4d6",
+    "label": "reading the\nmanual"
+   },
+   {
+    "icon": "2602-fe0f",
+    "label": "checking the\nweather first"
+   },
+   {
+    "icon": "1f4a7",
+    "label": "water between\ndrinks"
+   }
+  ],
+  [
+   {
+    "icon": "1f373",
+    "label": "having a\nfavorite burner"
+   },
+   {
+    "icon": "1f50b",
+    "label": "a drawer of\nbatteries"
+   },
+   {
+    "icon": "1f35d",
+    "label": "\"we have food\nat home\""
+   },
+   {
+    "icon": "1f9f0",
+    "label": "owning\na toolbox"
+   }
+  ],
+  [
+   {
+    "icon": "2615",
+    "label": "drinking\nblack coffee"
+   },
+   {
+    "icon": "1f9e5",
+    "label": "only wearing\nbeige"
+   },
+   {
+    "icon": "1f474",
+    "label": "saying \"kids\nthese days\""
+   },
+   {
+    "icon": "1f933",
+    "label": "a linkedin\nheadshot"
+   }
+  ],
+  [
+   {
+    "icon": "1f56f-fe0f",
+    "label": "\"i'm an\nold soul\""
+   },
+   {
+    "icon": "1f382",
+    "label": "turning 30"
+   },
+   {
+    "icon": "1f3ad",
+    "label": "\"i hate\ndrama\""
+   }
+  ]
+ ]
+}
