@@ -4,9 +4,9 @@
 9 apps I found that are worth keeping on your phone, part 16
 
 1. MarineTraffic
-2. Iro AI
-3. AfterShip
-4. Flipp
+2. AfterShip
+3. Flipp
+4. Iro AI
 5. Watch Duty
 6. SeatGeek
 7. Citizen

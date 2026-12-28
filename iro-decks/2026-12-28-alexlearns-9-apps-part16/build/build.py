@@ -1,4 +1,4 @@
-"""alexlearns "9 apps I found" part 16 for Mon Dec 28, 10 slides, 1080x1350 PNG. Iro AI is app 2 (slide 3).
+"""alexlearns "9 apps I found" part 16 for Mon Dec 28, 10 slides, 1080x1350 PNG. Iro AI is app 4 (slide 5).
 Same look and measurements as part 15 (gold grid cover). Fresh app set.
 Run: python3 build/build.py    Iro 4.0 only: icon-iro.png = purple penguin, screens-iro.png = iro-4.0/raw/en/03-practice-match-exercise.png
 Icons and screens: each app's US App Store page, Dec 28, 2026."""
@@ -14,9 +14,9 @@ PART, SUB = 16, "worth keeping on your phone"
 # key, name, three lines, crop box of the app screen inside the capture, background
 APPS = [
     ("marinetraffic", "MarineTraffic", ["Look up any ship you", "can see and find out", "where it's headed"], (832, 62, 1083, 612), "#ffffff"),
-    ("iro", "Iro AI", ["Quick games that", "actually make you", "good at using AI"], None, "#FBF7F2"),
     ("aftership", "AfterShip", ["Every package you", "ordered, from every", "store, in one list"], (440, 238, 698, 782), "#ffffff"),
     ("flipp", "Flipp", ["Search one item, see", "which store near you", "has it on sale"], (834, 171, 1081, 703), "#ffffff"),
+    ("iro", "Iro AI", ["Quick games that", "actually make you", "good at using AI"], None, "#FBF7F2"),
     ("watchduty", "Watch Duty", ["Live wildfire and flood", "maps, run by people", "and not by AI. Free"], (54, 168, 311, 733), "#ffffff"),
     ("seatgeek", "SeatGeek", ["Scores every seat, so", "you know if it's a deal", "or a ripoff"], (1198, 198, 1490, 782), "#ffffff"),
     ("citizen", "Citizen", ["Hear sirens? This", "shows what happened", "and how close it is"], (443, 170, 695, 735), "#000000"),

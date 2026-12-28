@@ -1,22 +1,26 @@
 {
-  "post_id": "0fad2b86-6032-47de-bf0e-7f6b719b8dc4",
+  "post_id": "00292af2-3873-4976-bec4-06fb0f62e887",
   "platform": "tiktok",
   "account": "alexlearns.ai",
   "account_id": 116349,
   "tiktok_draft": true,
   "draft_verified_with_get_post": true,
-  "uploaded_at": "2026-12-28T09:41:42Z",
-  "scheduled_at": "2026-12-28T14:50:00Z",
+  "uploaded_at": "2026-12-28T23:59:19Z",
+  "scheduled_at": "2026-12-29T00:02:00Z",
   "media_ids": [
-    "9ad87cac-0a05-47ae-b423-55148b8bb249",
-    "c30c9095-66e8-4228-9369-72411b082c33",
-    "0450cfaf-f1b6-4277-a0de-a1b7f4997948",
-    "fe4d27cd-e27c-4aab-9af3-b0c57028a6d5",
-    "4efc2851-9367-47db-81a6-b665bd0cd608",
-    "589d7e25-3038-4b96-b25a-c9921423b148",
-    "173685ee-b310-47ac-a5f4-e12b38f58271",
-    "e15dc57b-97f3-49c7-94fc-8de493eaebd5",
-    "49dffb4b-7b8c-4380-b939-feb558a08b02",
-    "c0f2b34b-2eb8-40d7-9be6-7ea88a171a80"
-  ]
+    "2026ae14-a60e-49a2-b732-83d621af6bff",
+    "64d72f6f-b70b-47f4-a6ef-5a7ee6944b7d",
+    "81102372-e654-49b0-9c32-be461007dc91",
+    "3f822798-b507-4676-b93b-4182cf5287e4",
+    "c579a234-6bb3-4cab-ad89-be85bfe50a3a",
+    "b1bb796e-7030-4685-8a93-f36367a95772",
+    "f6da2e11-938b-4498-8666-be02aaa90462",
+    "ae19dcf5-1776-47e8-a4c0-2e9e4e03753a",
+    "93234b0c-3c68-497a-9ede-37a1e6160384",
+    "065f262e-b914-4f2b-9709-46a910ad2c97"
+  ],
+  "replaces": {
+    "post_id": "0fad2b86-6032-47de-bf0e-7f6b719b8dc4",
+    "note": "first version, Iro AI at 2 of 9, reached TikTok drafts Dec 28; Alex asked for Iro at 4 of 9"
+  }
 }
