@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "habits that",
+  "will change",
+  "your 2027"
+ ],
+ "person_h": 640,
+ "person_top": 268,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1180
+ ],
+ "sizes": [
+  140,
+  140,
+  140
+ ],
+ "header": "prove me wrong",
+ "footer": "which one will actually stick?",
+ "subs": [
+  "life changing",
+  "big difference",
+  "worth it",
+  "helps a bit",
+  "overrated",
+  "does nothing"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "5 min of learning",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f45f",
+    "label": "a walk after\nyou eat"
+   },
+   {
+    "icon": "1f437",
+    "label": "saving before\nyou spend"
+   },
+   {
+    "icon": "1f46d",
+    "label": "texting one\nfriend a day"
+   }
+  ],
+  [
+   {
+    "icon": "1f6aa",
+    "label": "phone in\nanother room"
+   },
+   {
+    "icon": "1f4d6",
+    "label": "one page\nbefore bed"
+   },
+   {
+    "icon": "1f372",
+    "label": "cooking on\nsundays"
+   },
+   {
+    "icon": "1f4b3",
+    "label": "a no-spend\nday a week"
+   }
+  ],
+  [
+   {
+    "icon": "1f6cf-fe0f",
+    "label": "making\nyour bed"
+   },
+   {
+    "icon": "1f964",
+    "label": "water before\ncoffee"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "stretching\nduring tv"
+   },
+   {
+    "icon": "270d-fe0f",
+    "label": "writing down\none good thing"
+   }
+  ],
+  [
+   {
+    "icon": "1f463",
+    "label": "10k steps"
+   },
+   {
+    "icon": "1f961",
+    "label": "meal prep"
+   },
+   {
+    "icon": "1f4dd",
+    "label": "tomorrow's\nto-do list"
+   },
+   {
+    "icon": "1f9fa",
+    "label": "laundry the\nsame day"
+   }
+  ],
+  [
+   {
+    "icon": "1f6bf",
+    "label": "cold showers"
+   },
+   {
+    "icon": "1f5bc-fe0f",
+    "label": "a vision\nboard"
+   },
+   {
+    "icon": "1f4ca",
+    "label": "tracking\n14 habits"
+   },
+   {
+    "icon": "1f9f4",
+    "label": "a 12-step\nmorning"
+   }
+  ],
+  [
+   {
+    "icon": "1f501",
+    "label": "starting over\nevery monday"
+   },
+   {
+    "icon": "1f6cd-fe0f",
+    "label": "buying all the\ngear first"
+   },
+   {
+    "icon": "1f4e3",
+    "label": "announcing\nyour goals"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "cover": [
+  "icks,",
+  "ranked honestly"
+ ],
+ "person_h": 690,
+ "person_top": 300,
+ "person_cx": 541,
+ "base": [
+  238,
+  1120
+ ],
+ "sizes": [
+  190,
+  128
+ ],
+ "header": "prove me wrong",
+ "footer": "what's your weirdest ick?",
+ "subs": [
+  "run",
+  "lost me",
+  "ew",
+  "kinda ew",
+  "i'll allow it",
+  "not an ick"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f37d-fe0f",
+    "label": "rude to\nthe waiter"
+   },
+   {
+    "icon": "1f43a",
+    "label": "says \"i'm\nan alpha\""
+   },
+   {
+    "icon": "1f4b8",
+    "label": "venmos you\nfor a coffee"
+   },
+   {
+    "icon": "1f6ae",
+    "label": "littering"
+   }
+  ],
+  [
+   {
+    "icon": "1f4e2",
+    "label": "speakerphone\nin public"
+   },
+   {
+    "icon": "1f9d1-200d-1f3eb",
+    "label": "explains your\njob to you"
+   },
+   {
+    "icon": "1f37c",
+    "label": "baby voice\nin public"
+   },
+   {
+    "icon": "1f3a7",
+    "label": "airpods in\nat dinner"
+   }
+  ],
+  [
+   {
+    "icon": "1f3d3",
+    "label": "chasing a\nping pong ball"
+   },
+   {
+    "icon": "1f392",
+    "label": "running with\na backpack on"
+   },
+   {
+    "icon": "1f64f",
+    "label": "missing the\nhigh five"
+   },
+   {
+    "icon": "26f3",
+    "label": "practicing a golf\nswing in line"
+   }
+  ],
+  [
+   {
+    "icon": "1f9f9",
+    "label": "says\n\"adulting\""
+   },
+   {
+    "icon": "1f933",
+    "label": "using a\nselfie stick"
+   },
+   {
+    "icon": "1f3a4",
+    "label": "sings at you\nin the car"
+   },
+   {
+    "icon": "1f4aa",
+    "label": "posting\ngym quotes"
+   }
+  ],
+  [
+   {
+    "icon": "1f60b",
+    "label": "says \"yummy\""
+   },
+   {
+    "icon": "1f4dc",
+    "label": "reads the\nmenu out loud"
+   },
+   {
+    "icon": "1f44b",
+    "label": "waves back at\na stranger"
+   },
+   {
+    "icon": "1f45f",
+    "label": "trips over\nnothing"
+   }
+  ],
+  [
+   {
+    "icon": "1f4b3",
+    "label": "splitting\nthe bill"
+   },
+   {
+    "icon": "1f3a5",
+    "label": "crying at a\npixar movie"
+   },
+   {
+    "icon": "26a1",
+    "label": "texting\nback fast"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "2027 ins",
+  "and outs",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what's out for you?",
+ "subs": [
+  "so in",
+  "in",
+  "kinda in",
+  "on thin ice",
+  "out",
+  "so out"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "learning a skill",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f35d",
+    "label": "phone-free\ndinners"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "texting first"
+   },
+   {
+    "icon": "1f49b",
+    "label": "caring\nout loud"
+   }
+  ],
+  [
+   {
+    "icon": "1f556",
+    "label": "dinner at 6pm"
+   },
+   {
+    "icon": "1f457",
+    "label": "repeating\noutfits"
+   },
+   {
+    "icon": "1faa9",
+    "label": "house parties"
+   },
+   {
+    "icon": "1f4f7",
+    "label": "digital\ncameras"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a7",
+    "label": "wired\nheadphones"
+   },
+   {
+    "icon": "1f4f0",
+    "label": "print\nmagazines"
+   },
+   {
+    "icon": "1f37f",
+    "label": "solo movie\nnights"
+   },
+   {
+    "icon": "1f5e3-fe0f",
+    "label": "yapping"
+   }
+  ],
+  [
+   {
+    "icon": "1f375",
+    "label": "matcha"
+   },
+   {
+    "icon": "1f45c",
+    "label": "tote bags"
+   },
+   {
+    "icon": "1f378",
+    "label": "espresso\nmartinis"
+   },
+   {
+    "icon": "1f399-fe0f",
+    "label": "5 minute\nvoice notes"
+   }
+  ],
+  [
+   {
+    "icon": "1f4bc",
+    "label": "hustle\nculture"
+   },
+   {
+    "icon": "1f957",
+    "label": "$20 salads"
+   },
+   {
+    "icon": "1f46b",
+    "label": "soft\nlaunching"
+   },
+   {
+    "icon": "1f4c6",
+    "label": "being \"so busy\""
+   }
+  ],
+  [
+   {
+    "icon": "1f494",
+    "label": "situationships"
+   },
+   {
+    "icon": "1f60e",
+    "label": "acting like you\ndon't care"
+   },
+   {
+    "icon": "1f621",
+    "label": "rage bait"
+   }
+  ]
+ ]
+}
