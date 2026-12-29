@@ -1,0 +1,226 @@
+{
+ "cover": [
+  "30 ways to get",
+  "smarter in 2027,",
+  "ranked"
+ ],
+ "left": "just looks smart",
+ "right": "actually smarter",
+ "title": "Get smarter in 2027",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Just looks smart",
+ "x_right": "Actually smarter",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "books",
+   "label": "100 books\na year",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "badbook",
+   "label": "finishing every\nbad book",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "speed",
+   "label": "speed\nreading",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "masters",
+   "label": "a second\nmaster's",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "latin",
+   "label": "learning\nlatin",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "early",
+   "label": "waking up\nat 4am",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "duolingo",
+   "label": "a new\nlanguage",
+   "x": 668,
+   "y": 266
+  },
+  {
+   "q": "hard-worth",
+   "t": "writing",
+   "label": "writing\nevery day",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "q": "hard-worth",
+   "t": "stats",
+   "label": "basic\nstatistics",
+   "x": 582,
+   "y": 402
+  },
+  {
+   "q": "hard-worth",
+   "t": "teach",
+   "label": "teaching it to\nsomeone",
+   "x": 730,
+   "y": 406
+  },
+  {
+   "q": "hard-worth",
+   "t": "offline",
+   "label": "a weekend\noffline",
+   "x": 872,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "hard",
+   "label": "hard old\nbooks",
+   "x": 626,
+   "y": 540
+  },
+  {
+   "q": "hard-worth",
+   "t": "mind",
+   "label": "changing your mind",
+   "x": 804,
+   "y": 544
+  },
+  {
+   "q": "easy-waste",
+   "t": "iqtest",
+   "label": "online\nIQ tests",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "pills",
+   "label": "brain\npills",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "speechify",
+   "label": "audiobooks\nat 3x",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "highlight",
+   "label": "highlighting\neverything",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "glasses",
+   "label": "fake\nglasses",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "stoic",
+   "label": "quoting\nstoics",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "notebook",
+   "label": "a prettier\nnotebook",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "argue",
+   "label": "winning fights\nonline",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "sleep",
+   "label": "sleeping\n8 hours",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "walk",
+   "label": "a walk, no\nheadphones",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "dunno",
+   "label": "saying \"i\ndon't know\"",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "hand",
+   "label": "notes\nby hand",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "pages",
+   "label": "10 pages\na day",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "question",
+   "label": "one more\nquestion",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "word",
+   "label": "looking up\none word",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "museum",
+   "label": "a museum",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "one AI lesson\na day (iro)",
+   "x": 866,
+   "y": 1048
+  }
+ ],
+ "cover_size": 106
+}

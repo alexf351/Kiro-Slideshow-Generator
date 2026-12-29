@@ -1,0 +1,182 @@
+{
+ "cover": [
+  "things xQc said",
+  "to his AI, part 2",
+  "the ones you said I missed"
+ ],
+ "sizes": [
+  132,
+  118,
+  74
+ ],
+ "base": [
+  175,
+  1100,
+  1212
+ ],
+ "person_h": 690,
+ "person_top": 268,
+ "person_cx": 541,
+ "header": "prove me wrong, again",
+ "legend": "S+ = a genuinely good prompt     F = pure rage",
+ "footer": "which one did I miss now?",
+ "subs": [
+  "elite prompt",
+  "it works",
+  "AI gets it",
+  "too vague",
+  "does nothing",
+  "pure rage"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "crystal_ball",
+    "q": [
+     "Do a bunch of stuff",
+     "that I didn't ask for"
+    ],
+    "note": "(told it to hallucinate)"
+   },
+   {
+    "icon": "bee",
+    "q": [
+     "zerg it"
+    ],
+    "note": "(swarm, times ten)"
+   },
+   {
+    "icon": "nomistake",
+    "q": [
+     "Make no mistakes."
+    ],
+    "note": "(up from D, you won)"
+   }
+  ],
+  [
+   {
+    "icon": "yap",
+    "q": [
+     "I yapped to you",
+     "for hours. Figure",
+     "out what I want."
+    ]
+   },
+   {
+    "icon": "camera",
+    "q": [
+     "with even the",
+     "smallest task I want",
+     "[a] screenshot"
+    ]
+   },
+   {
+    "icon": "alarm_clock",
+    "q": [
+     "If you can't do this,",
+     "you need to tell me",
+     "right now."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "money_bag",
+    "q": [
+     "If I can't sell the",
+     "game, I can't",
+     "buy you tokens."
+    ]
+   },
+   {
+    "icon": "masks",
+    "q": [
+     "What emotion",
+     "does it evoke?"
+    ],
+    "note": "(about an icon)"
+   },
+   {
+    "icon": "clapper",
+    "q": [
+     "I'm going to send",
+     "you a video of what the",
+     "roll should look like"
+    ],
+    "size": 23
+   }
+  ],
+  [
+   {
+    "icon": "video_game",
+    "q": [
+     "have some fun",
+     "for once, man"
+    ]
+   },
+   {
+    "icon": "cross_mark",
+    "q": [
+     "I just gave you full",
+     "access. Why do you",
+     "still need approvals?"
+    ]
+   },
+   {
+    "icon": "face_with_tears_of_joy",
+    "q": [
+     "I lied just to see",
+     "and test you."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "target",
+    "q": [
+     "You can do better,",
+     "Claude. Lock it in."
+    ]
+   },
+   {
+    "icon": "plug",
+    "q": [
+     "Put more than 100."
+    ],
+    "note": "(agents. his PC crashed)"
+   },
+   {
+    "icon": "memo",
+    "q": [
+     "make sure you",
+     "keep GITing"
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "git",
+    "q": [
+     "Do the git thing."
+    ],
+    "note": "(down from B)"
+   },
+   {
+    "icon": "angry_face",
+    "q": [
+     "You're fired. No, you're",
+     "rehired. Sorry."
+    ],
+    "size": 23
+   },
+   {
+    "icon": "racing_car",
+    "q": [
+     "accelerate?"
+    ],
+    "plain": true,
+    "note": "(got the clip? comment)"
+   }
+  ]
+ ]
+}

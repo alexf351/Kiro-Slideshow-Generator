@@ -1,0 +1,14 @@
+{
+ "cover": ["what you ask", "ChatGPT says", "about your IQ"],
+ "cover_left": "am i the\nsmartest user\nyou have?", "cover_right": "?",
+ "left": "IQ 70", "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [[77.5, "says good\nmorning to it"], [100, "says please"], [122.5, "asks\ntwice"], [148, "types one word"]],
+ "items": [
+  ["am i the smartest\nuser you have?", 186, 282], ["are you\nmad at me?", 154, 390], ["make me a\nmillionaire", 146, 498], ["is water wet", 168, 606], ["good\nmorning", 146, 684], ["hey bestie", 156, 792], ["what day is it", 166, 1050],
+  ["write my\nbumble bio", 404, 356],
+  ["fix my\ngrammar", 374, 512], ["reply nicely", 374, 624], ["cover letter pls", 374, 706], ["dinner ideas", 374, 788], ["translate\nthis", 284, 870], ["summarize\nthis pdf", 462, 870], ["birthday caption", 374, 976],
+  ["are you\nsure?", 566, 452], ["source?", 572, 624], ["make it\nless weird", 600, 712], ["be honest", 548, 1052],
+  ["argue\nwith me", 716, 500], ["stop agreeing\nwith me", 826, 612], ["wrong.", 762, 726], ["again", 882, 726], ["what would\nchange your mind?", 806, 816], ["why", 688, 934], ["no", 786, 934], ["?", 890, 934]
+ ]
+}
