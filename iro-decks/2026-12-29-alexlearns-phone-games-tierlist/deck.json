@@ -1,0 +1,132 @@
+{
+ "cover": [
+  [
+   "every phone game",
+   110,
+   440
+  ],
+  [
+   "ranked honestly",
+   94,
+   556
+  ]
+ ],
+ "header": "prove me wrong",
+ "footer": "which one is in the wrong tier?",
+ "subs": [
+  "worth the battery",
+  "one more round",
+  "waiting room",
+  "only on a plane",
+  "hide your wallet"
+ ],
+ "tiers": [
+  [
+   [
+    "stardew",
+    "stardew valley"
+   ],
+   [
+    "subwaysurfers",
+    "subway surfers"
+   ],
+   [
+    "balatro",
+    "balatro"
+   ],
+   [
+    "minecraft",
+    "minecraft"
+   ]
+  ],
+  [
+   [
+    "clashroyale",
+    "clash royale"
+   ],
+   [
+    "geometrydash",
+    "geometry dash"
+   ],
+   [
+    "pokemongo",
+    "pokémon go"
+   ],
+   [
+    "pvz",
+    "plants vs zombies"
+   ]
+  ],
+  [
+   [
+    "blockblast",
+    "block blast"
+   ],
+   [
+    "8ballpool",
+    "8 ball pool"
+   ],
+   [
+    "crossyroad",
+    "crossy road"
+   ],
+   [
+    "brawlstars",
+    "brawl stars"
+   ]
+  ],
+  [
+   [
+    "candycrush",
+    "candy crush"
+   ],
+   [
+    "templerun",
+    "temple run"
+   ],
+   [
+    "amongus",
+    "among us"
+   ],
+   [
+    "codmobile",
+    "call of duty"
+   ]
+  ],
+  [
+   [
+    "roblox",
+    "roblox"
+   ],
+   [
+    "monopolygo",
+    "monopoly go"
+   ],
+   [
+    "royalmatch",
+    "royal match"
+   ]
+  ]
+ ],
+ "cover_order": [
+  "roblox",
+  "minecraft",
+  "clashroyale",
+  "subwaysurfers",
+  "candycrush",
+  "pokemongo",
+  "amongus",
+  "brawlstars",
+  "balatro",
+  "stardew",
+  "blockblast",
+  "geometrydash",
+  "monopolygo",
+  "8ballpool",
+  "templerun",
+  "codmobile",
+  "pvz",
+  "crossyroad",
+  "royalmatch"
+ ]
+}

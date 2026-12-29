@@ -1,0 +1,15 @@
+{
+  "post_id": "263a9b7c-4500-4fa0-9462-9f2954ed76ef",
+  "platform": "tiktok",
+  "account": "alexlearns.ai",
+  "account_id": 116349,
+  "tiktok_draft": true,
+  "draft_verified_with_get_post": true,
+  "draft_check": "get_post read after scheduling and before delivery: tiktok.draft true, status scheduled",
+  "uploaded_at": "2026-12-29T14:16:15Z",
+  "scheduled_at": "2026-12-29T15:03:00Z",
+  "media_ids": [
+    "8ae7ecec-0037-4d48-a6f5-aec51b853f17",
+    "b2f755e8-813f-4abe-8582-180262b28d0d"
+  ]
+}
