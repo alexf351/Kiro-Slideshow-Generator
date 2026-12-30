@@ -1,0 +1,27 @@
+{
+ "title": "7 paradoxes that get worse the longer you think",
+ "hook_text": "7 paradoxes that get worse the longer you think (sorry in advance)",
+ "format": "list, one idea per slide",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [
+  1080,
+  1440
+ ],
+ "language": "en",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "caption": "try explaining one of these to a friend. it gets worse. which one got you?\n\nlmk what you think in the comments\n\n#paradox #philosophy #shipoftheseus #learnontiktok #student",
+ "build": "build.mjs",
+ "created_at": "2026-12-30T10:11:10Z",
+ "face": "Meme Man"
+}
