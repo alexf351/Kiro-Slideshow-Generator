@@ -1,0 +1,187 @@
+{
+ "cover": [
+  "what your",
+  "college major",
+  "says about your IQ"
+ ],
+ "left": "IQ 70",
+ "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [
+  [
+   77.5,
+   "at a networking\nevent"
+  ],
+  [
+   100,
+   "in office hours"
+  ],
+  [
+   122.5,
+   "did the\nreading"
+  ],
+  [
+   148,
+   "fun at every party"
+  ]
+ ],
+ "items": [
+  {
+   "icon": "business",
+   "label": "business",
+   "x": 116,
+   "y": 782
+  },
+  {
+   "icon": "finance",
+   "label": "finance",
+   "x": 122,
+   "y": 644
+  },
+  {
+   "icon": "econ",
+   "label": "economics",
+   "x": 190,
+   "y": 494
+  },
+  {
+   "icon": "law",
+   "label": "pre-law",
+   "x": 168,
+   "y": 352
+  },
+  {
+   "icon": "cs",
+   "label": "computer science",
+   "x": 172,
+   "y": 990
+  },
+  {
+   "icon": "comms",
+   "label": "communications",
+   "x": 308,
+   "y": 312
+  },
+  {
+   "icon": "premed",
+   "label": "pre-med",
+   "x": 454,
+   "y": 330
+  },
+  {
+   "icon": "psych",
+   "label": "psychology",
+   "x": 374,
+   "y": 506
+  },
+  {
+   "icon": "marketing",
+   "label": "marketing",
+   "x": 314,
+   "y": 634
+  },
+  {
+   "icon": "polisci",
+   "label": "poli sci",
+   "x": 434,
+   "y": 634
+  },
+  {
+   "icon": "eng",
+   "label": "engineering",
+   "x": 312,
+   "y": 762
+  },
+  {
+   "icon": "bio",
+   "label": "biology",
+   "x": 438,
+   "y": 762
+  },
+  {
+   "icon": "acct",
+   "label": "accounting",
+   "x": 312,
+   "y": 890
+  },
+  {
+   "icon": "film",
+   "label": "film",
+   "x": 438,
+   "y": 890
+  },
+  {
+   "icon": "nursing",
+   "label": "nursing",
+   "x": 566,
+   "y": 416
+  },
+  {
+   "icon": "education",
+   "label": "education",
+   "x": 588,
+   "y": 548
+  },
+  {
+   "icon": "history",
+   "label": "history",
+   "x": 632,
+   "y": 680
+  },
+  {
+   "icon": "ag",
+   "label": "agriculture",
+   "x": 662,
+   "y": 814
+  },
+  {
+   "icon": "math",
+   "label": "math",
+   "x": 560,
+   "y": 990
+  },
+  {
+   "icon": "iro",
+   "label": "learning AI on the side\n(apps like iro)",
+   "x": 778,
+   "y": 536
+  },
+  {
+   "icon": "english",
+   "label": "english",
+   "x": 882,
+   "y": 690
+  },
+  {
+   "icon": "philosophy",
+   "label": "philosophy",
+   "x": 766,
+   "y": 712
+  },
+  {
+   "icon": "theater",
+   "label": "theater",
+   "x": 772,
+   "y": 836
+  },
+  {
+   "icon": "art",
+   "label": "art history",
+   "x": 884,
+   "y": 814
+  },
+  {
+   "icon": "forestry",
+   "label": "forestry",
+   "x": 768,
+   "y": 974
+  },
+  {
+   "icon": "geology",
+   "label": "geology",
+   "x": 889,
+   "y": 962
+  }
+ ],
+ "cover_size": 106
+}

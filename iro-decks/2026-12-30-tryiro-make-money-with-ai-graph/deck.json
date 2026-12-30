@@ -1,0 +1,226 @@
+{
+ "cover": [
+  "30 ways to make",
+  "money with AI,",
+  "ranked"
+ ],
+ "left": "wastes your time",
+ "right": "worth your time",
+ "title": "Make money with AI",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Wastes your time",
+ "x_right": "Worth your time",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "cursor",
+   "label": "another AI\nwrapper app",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "youtube",
+   "label": "a faceless\nyoutube channel",
+   "x": 286,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "trading",
+   "label": "a trading\nbot",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "instagram",
+   "label": "an AI\ninfluencer",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "agents",
+   "label": "a \"company\" of\n40 agents",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "suno",
+   "label": "an AI\nalbum",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "n8n",
+   "label": "automations for\nlocal shops",
+   "x": 668,
+   "y": 266
+  },
+  {
+   "q": "hard-worth",
+   "t": "claudecode",
+   "label": "an app for one\nboring problem",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "q": "hard-worth",
+   "t": "training",
+   "label": "training a\nteam on AI",
+   "x": 582,
+   "y": 402
+  },
+  {
+   "q": "hard-worth",
+   "t": "lovable",
+   "label": "websites for\nsmall shops",
+   "x": 730,
+   "y": 406
+  },
+  {
+   "q": "hard-worth",
+   "t": "consult",
+   "label": "AI help in\nyour field",
+   "x": 872,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "substack",
+   "label": "a niche\nnewsletter",
+   "x": 626,
+   "y": 540
+  },
+  {
+   "q": "hard-worth",
+   "t": "capcut",
+   "label": "AI video ads for brands",
+   "x": 804,
+   "y": 544
+  },
+  {
+   "q": "easy-waste",
+   "t": "chatgpt",
+   "label": "selling\nprompt packs",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "kindle",
+   "label": "AI ebooks\non kindle",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "midjourney",
+   "label": "AI art on\nt-shirts",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "canva",
+   "label": "AI logo\ngigs",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "course",
+   "label": "a course on\ncourses",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "tiktok",
+   "label": "reposting\nAI slop",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "linkedin",
+   "label": "AI hustle\nposts",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "quotes",
+   "label": "a stoic\nquotes page",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "raise",
+   "label": "asking for\na raise",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "gdocs",
+   "label": "a better\nresume",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "ebay",
+   "label": "better ebay\nlistings",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "excel",
+   "label": "fixing messy\nspreadsheets",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "interview",
+   "label": "practicing\ninterviews",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "edits",
+   "label": "faster\nclient work",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "cafe",
+   "label": "captions for\nlocal cafes",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "gmail",
+   "label": "chasing\ninvoices",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning AI first\n(apps like iro)",
+   "x": 866,
+   "y": 1048
+  }
+ ],
+ "cover_size": 106
+}

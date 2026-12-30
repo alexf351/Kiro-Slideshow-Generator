@@ -1,0 +1,248 @@
+{
+ "cover": [
+  "every game xQc",
+  "made with AI",
+  "ranked honestly"
+ ],
+ "sizes": [
+  132,
+  132,
+  74
+ ],
+ "base": [
+  190,
+  1040,
+  1150
+ ],
+ "person_top": 300,
+ "person_cx": 541,
+ "slides": [
+  {
+   "file": "slide-02",
+   "header": "prove me wrong",
+   "legend": "33 games started. 0 released (as of dec 29).",
+   "footer": "it gets worse, swipe",
+   "tiers": [
+    0,
+    1,
+    2
+   ],
+   "line_h": 190
+  },
+  {
+   "file": "slide-03",
+   "header": "the other 18",
+   "legend": "some of these lasted one stream",
+   "footer": "which one would you play?",
+   "tiers": [
+    3,
+    4,
+    5
+   ],
+   "line_h": 163
+  }
+ ],
+ "tiers": [
+  {
+   "tier": "S+",
+   "sub": "actual goty",
+   "games": [
+    {
+     "f": "rolly",
+     "name": "Rolly",
+     "note": "mouse on a cheese wheel"
+    },
+    {
+     "f": "the-last-drive",
+     "name": "The Last Drive",
+     "note": "60 sec to pack a car"
+    },
+    {
+     "f": "hank",
+     "name": "Hank",
+     "note": "severance, but scary"
+    }
+   ]
+  },
+  {
+   "tier": "A",
+   "sub": "would buy it",
+   "games": [
+    {
+     "f": "black-gold",
+     "name": "Black Gold",
+     "note": "a mole who sells oil"
+    },
+    {
+     "f": "pong-master",
+     "name": "Pong Master",
+     "note": "he did the mocap himself"
+    },
+    {
+     "f": "nightlights",
+     "name": "Nightlights",
+     "note": "you rig claw machines"
+    },
+    {
+     "f": "sweatshop",
+     "name": "Sweatshop",
+     "note": "an office of AI agents"
+    },
+    {
+     "f": "western-rob-run",
+     "name": "Western Rob Run",
+     "note": "rob a town, take a train"
+    },
+    {
+     "f": "fossil",
+     "name": "Fossil",
+     "note": "one spear, many raptors"
+    }
+   ]
+  },
+  {
+   "tier": "B",
+   "sub": "one good hour",
+   "games": [
+    {
+     "f": "sable-ring",
+     "name": "Sable Ring",
+     "note": "mocapped with a broom"
+    },
+    {
+     "f": "smack-it",
+     "name": "Smack It",
+     "note": "do not punch the sheep"
+    },
+    {
+     "f": "moonrush",
+     "name": "Moonrush",
+     "note": "the AI made it all up"
+    },
+    {
+     "f": "rustwake",
+     "name": "Rustwake",
+     "note": "roomba turns into a tank"
+    },
+    {
+     "f": "brinefall",
+     "name": "Brinefall",
+     "note": "1 diver vs all the fish"
+    },
+    {
+     "f": "underlook",
+     "name": "Underlook",
+     "note": "fortnite, then a heist"
+    }
+   ]
+  },
+  {
+   "tier": "C",
+   "sub": "mobile ad",
+   "games": [
+    {
+     "f": "fishbones",
+     "name": "Fishbones",
+     "note": "feed fish, get cash"
+    },
+    {
+     "f": "crown-march",
+     "name": "Crown March",
+     "note": "4 castles, one hero"
+    },
+    {
+     "f": "briarfall",
+     "name": "Briarfall",
+     "note": "one axe vs a forest"
+    },
+    {
+     "f": "digging",
+     "name": "Digging",
+     "note": "motherload, but 3D"
+    },
+    {
+     "f": "sleighshot",
+     "name": "Sleighshot",
+     "note": "santa has a cannon"
+    },
+    {
+     "f": "shade",
+     "name": "Shade",
+     "note": "grim reaper in a hoodie"
+    }
+   ]
+  },
+  {
+   "tier": "D",
+   "sub": "tech demo",
+   "games": [
+    {
+     "f": "throw",
+     "name": "Throw",
+     "note": "a rope, like tarzan"
+    },
+    {
+     "f": "swarm-runner",
+     "name": "Swarm Runner",
+     "note": "the maze rebuilds itself"
+    },
+    {
+     "f": "ridge-rush",
+     "name": "Ridge Rush",
+     "note": "hill climb racing in 3D"
+    },
+    {
+     "f": "bottleworks",
+     "name": "Bottleworks",
+     "note": "he won't release it"
+    },
+    {
+     "f": "mist",
+     "name": "Mist",
+     "note": "kids vanish from school"
+    },
+    {
+     "f": "brinebud-drift",
+     "name": "Brinebud Drift",
+     "note": "eat, or get eaten"
+    }
+   ]
+  },
+  {
+   "tier": "F",
+   "sub": "he shelved it",
+   "games": [
+    {
+     "f": "skateboarding",
+     "name": "Skateboarding",
+     "note": "“worst game of all time”"
+    },
+    {
+     "f": "board-man",
+     "name": "Board Man",
+     "note": "played once, deleted"
+    },
+    {
+     "f": "surfing",
+     "name": "Surfing",
+     "note": "a whole ocean, no game"
+    },
+    {
+     "f": "harrowtoll",
+     "name": "Harrowtoll",
+     "note": "the grinch robs houses"
+    },
+    {
+     "f": "goty",
+     "name": "GOTY",
+     "note": "rats in your bedroom"
+    },
+    {
+     "f": "rot-run",
+     "name": "Rot Run",
+     "note": "the roblox one"
+    }
+   ]
+  }
+ ]
+}
