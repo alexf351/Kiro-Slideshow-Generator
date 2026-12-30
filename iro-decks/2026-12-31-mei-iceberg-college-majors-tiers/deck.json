@@ -1,0 +1,16 @@
+{
+ "title": "Iceberg of college majors",
+ "hook_text": "Iceberg of college majors",
+ "format": "iceberg",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [1080, 1440],
+ "language": "en",
+ "slides": ["slide-01.jpg", "slide-02.jpg"],
+ "caption": "undecided is the most honest answer on here.\n\n#college #iceberg #collegemajor #niche",
+ "build": "build.mjs",
+ "created_at": "2026-12-30T18:12:08Z",
+ "replaces": "2026-12-31-mei-iceberg-college-majors-meme",
+ "template": "Mei iceberg: 5 tiers (4, 4, 4, 3, 1), white tier lines, cut-outs with no circles, no credit text. Edit the T list in build.mjs and the cover words."
+}
