@@ -1,0 +1,30 @@
+{
+ "title": "8 skills that are genuinely hard to learn",
+ "hook_text": "8 skills that are genuinely hard to learn (with difficulty scores)",
+ "format": "list with scores, one idea per slide",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [
+  1080,
+  1440
+ ],
+ "language": "en",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg",
+  "slide-09.jpg"
+ ],
+ "caption": "the scores are opinion so fight me on them. what's your 10/10?\n\nlmk what you think in the comments\n\n#skills #learnontiktok #selfimprovement #student #college",
+ "build": "build.mjs",
+ "created_at": "2026-12-30T08:50:41Z",
+ "status": "draft for review, not in Post Bridge",
+ "replaces": "2026-12-30-mei-8-hard-skills",
+ "look": "white page, real photos, classic meme character on the cover"
+}
