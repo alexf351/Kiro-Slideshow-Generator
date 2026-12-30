@@ -5,10 +5,12 @@
   "social_account_id": 120418,
   "tiktok_draft": true,
   "draft_verified_with_get_post": true,
-  "scheduled_at": "2026-12-31T14:30:00Z",
+  "scheduled_at": null,
   "uploaded_at": "2026-12-30T08:51:43Z",
   "slides": [
     "slide-01.jpg",
     "slide-02.jpg"
-  ]
+  ],
+  "superseded_by": "2026-12-31-mei-iceberg-college-majors-meme",
+  "note": "Raccoon slides were replaced in the same post before it went out."
 }

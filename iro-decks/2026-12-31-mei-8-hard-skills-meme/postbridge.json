@@ -1,0 +1,22 @@
+{
+  "post_id": "0675356b-af88-4d64-9aad-16d5c087a453",
+  "platform": "tiktok",
+  "account": "mei.learns.ai",
+  "social_account_id": 120418,
+  "tiktok_draft": true,
+  "draft_verified_with_get_post": true,
+  "scheduled_at": "2026-12-30T14:50:00Z",
+  "uploaded_at": "2026-12-30T09:57:30Z",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg",
+    "slide-07.jpg",
+    "slide-08.jpg",
+    "slide-09.jpg"
+  ],
+  "note": "Post updated in place: these slides replaced the raccoon slides."
+}

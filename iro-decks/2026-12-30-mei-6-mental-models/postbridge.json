@@ -5,7 +5,7 @@
   "social_account_id": 120418,
   "tiktok_draft": true,
   "draft_verified_with_get_post": true,
-  "scheduled_at": "2026-12-31T14:40:00Z",
+  "scheduled_at": null,
   "uploaded_at": "2026-12-30T08:51:44Z",
   "slides": [
     "slide-01.jpg",
@@ -15,5 +15,7 @@
     "slide-05.jpg",
     "slide-06.jpg",
     "slide-07.jpg"
-  ]
+  ],
+  "superseded_by": "2026-12-31-mei-6-mental-models-meme",
+  "note": "Raccoon slides were replaced in the same post before it went out."
 }
