@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "relationship",
+  "green flags",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what makes someone a keeper?",
+ "subs": [
+  "keeper",
+  "green flag",
+  "sweet",
+  "cute, i guess",
+  "means nothing",
+  "red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f54a-fe0f",
+    "label": "says sorry\nfirst"
+   },
+   {
+    "icon": "1f372",
+    "label": "soup when\nyou're sick"
+   },
+   {
+    "icon": "1f4e3",
+    "label": "brags\nabout you"
+   },
+   {
+    "icon": "1f91d",
+    "label": "never yells\nin a fight"
+   }
+  ],
+  [
+   {
+    "icon": "1f3c6",
+    "label": "cheers for\nyour wins"
+   },
+   {
+    "icon": "1f9fd",
+    "label": "does the\ndishes unasked"
+   },
+   {
+    "icon": "1f92b",
+    "label": "comfortable\nsilence"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "waits for the\nnext episode"
+   }
+  ],
+  [
+   {
+    "icon": "1f4c5",
+    "label": "still plans\ndate night"
+   },
+   {
+    "icon": "1f46f",
+    "label": "likes your\nfriends"
+   },
+   {
+    "icon": "1f6d2",
+    "label": "grocery runs\ntogether"
+   },
+   {
+    "icon": "1f697",
+    "label": "warms up\nthe car"
+   }
+  ],
+  [
+   {
+    "icon": "1f455",
+    "label": "matching\npajamas"
+   },
+   {
+    "icon": "1f4cd",
+    "label": "shares their\nlocation"
+   },
+   {
+    "icon": "1f577-fe0f",
+    "label": "kills\nthe spider"
+   },
+   {
+    "icon": "1f3b6",
+    "label": "gives you\nthe aux"
+   }
+  ],
+  [
+   {
+    "icon": "1f4f1",
+    "label": "posts you on\ntheir story"
+   },
+   {
+    "icon": "1f510",
+    "label": "knows your\npassword"
+   },
+   {
+    "icon": "1f381",
+    "label": "huge birthday\ngifts"
+   },
+   {
+    "icon": "1f607",
+    "label": "you never\nfight"
+   }
+  ],
+  [
+   {
+    "icon": "1f517",
+    "label": "together 24/7"
+   },
+   {
+    "icon": "1f624",
+    "label": "\"i'm jealous\nbecause i care\""
+   },
+   {
+    "icon": "1f98b",
+    "label": "\"i'll change\""
+   }
+  ]
+ ]
+}

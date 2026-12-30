@@ -1,0 +1,227 @@
+{
+ "cover": [
+  "30 ways to",
+  "spend money in",
+  "your 20s, ranked"
+ ],
+ "left": "regret it by 30",
+ "right": "worth every cent",
+ "title": "Spending money in your 20s",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Regret it by 30",
+ "x_right": "Worth every cent",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "car",
+   "label": "a brand new\ncar",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "yacht",
+   "label": "a yacht day\nfor the pics",
+   "x": 282,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "firstclass",
+   "label": "one first\nclass seat",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "highrise",
+   "label": "a high-rise\napartment",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "desk",
+   "label": "a $3,000\ndesk setup",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "sneakers",
+   "label": "sneakers you\nnever wear",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "friendstrip",
+   "label": "the trip with\nyour friends",
+   "x": 682,
+   "y": 274
+  },
+  {
+   "q": "hard-worth",
+   "t": "abroad",
+   "label": "a month\nabroad",
+   "x": 850,
+   "y": 280
+  },
+  {
+   "q": "hard-worth",
+   "t": "alone",
+   "label": "living\nalone once",
+   "x": 576,
+   "y": 404
+  },
+  {
+   "q": "hard-worth",
+   "t": "parents",
+   "label": "a trip with\nyour parents",
+   "x": 740,
+   "y": 410
+  },
+  {
+   "q": "hard-worth",
+   "t": "suit",
+   "label": "one suit\nthat fits",
+   "x": 872,
+   "y": 414
+  },
+  {
+   "q": "hard-worth",
+   "t": "flyhome",
+   "label": "flying home\nmore often",
+   "x": 616,
+   "y": 538
+  },
+  {
+   "q": "hard-worth",
+   "t": "boxing",
+   "label": "boxing lessons",
+   "x": 784,
+   "y": 542
+  },
+  {
+   "q": "easy-waste",
+   "t": "hoodie",
+   "label": "another\nblack hoodie",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "bowl",
+   "label": "a $19\nsmoothie bowl",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "gym",
+   "label": "a gym you\nnever go to",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "rounds",
+   "label": "rounds for\nstrangers",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "haul",
+   "label": "a skincare\nhaul",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "delivery",
+   "label": "delivery\nevery night",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "planner",
+   "label": "planners you\nquit by feb",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "shipping",
+   "label": "adding stuff for\nfree shipping",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "flowers",
+   "label": "flowers for\nno reason",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "picnic",
+   "label": "a picnic with\nyour friends",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "coffee",
+   "label": "good coffee\nat home",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "usedbook",
+   "label": "a $4\nused book",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "cards",
+   "label": "a deck\nof cards",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "fruit",
+   "label": "farmers\nmarket fruit",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "museum",
+   "label": "a museum\nticket",
+   "x": 596,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "shoes",
+   "label": "shoes that\ndon't hurt",
+   "x": 712,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "self improvement\n(apps like iro)",
+   "x": 856,
+   "y": 1048
+  }
+ ],
+ "cover_size": 116,
+ "title_size": 74
+}

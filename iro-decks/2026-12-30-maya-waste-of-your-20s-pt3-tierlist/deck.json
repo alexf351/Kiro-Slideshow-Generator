@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "what's a waste",
+  "of your 20s?",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  128,
+  128,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what would you move?",
+ "subs": [
+  "never a waste",
+  "worth it",
+  "kinda worth it",
+  "depends",
+  "mostly a waste",
+  "total waste"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "5 min of learning",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f37d-fe0f",
+    "label": "dinner with\nyour parents"
+   },
+   {
+    "icon": "1f492",
+    "label": "your friends'\nweddings"
+   },
+   {
+    "icon": "1f64b",
+    "label": "asking dumb\nquestions"
+   }
+  ],
+  [
+   {
+    "icon": "1f3e0",
+    "label": "moving\nback home"
+   },
+   {
+    "icon": "1f9ed",
+    "label": "switching\ncareers"
+   },
+   {
+    "icon": "1f392",
+    "label": "a gap year"
+   },
+   {
+    "icon": "1f483",
+    "label": "a year of\nbeing single"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a4",
+    "label": "karaoke on\na tuesday"
+   },
+   {
+    "icon": "1f3e2",
+    "label": "a tiny\napartment"
+   },
+   {
+    "icon": "265f-fe0f",
+    "label": "learning\nchess"
+   },
+   {
+    "icon": "1f3c3",
+    "label": "training\nfor a 5k"
+   }
+  ],
+  [
+   {
+    "icon": "2696-fe0f",
+    "label": "law school"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "reality tv"
+   },
+   {
+    "icon": "1f3aa",
+    "label": "festival\ntickets"
+   },
+   {
+    "icon": "1f3a7",
+    "label": "learning\nto dj"
+   }
+  ],
+  [
+   {
+    "icon": "1faa9",
+    "label": "clubbing every\nweekend"
+   },
+   {
+    "icon": "1f4ac",
+    "label": "group chat\ndrama"
+   },
+   {
+    "icon": "1f525",
+    "label": "keeping every\nstreak alive"
+   },
+   {
+    "icon": "1f511",
+    "label": "splitting rent\nwith your ex"
+   }
+  ],
+  [
+   {
+    "icon": "23f3",
+    "label": "waiting for\nthe right time"
+   },
+   {
+    "icon": "1f636",
+    "label": "hating your job\nin silence"
+   },
+   {
+    "icon": "1f5ef-fe0f",
+    "label": "winning every\nargument"
+   }
+  ]
+ ]
+}
