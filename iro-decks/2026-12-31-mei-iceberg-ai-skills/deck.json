@@ -1,0 +1,21 @@
+{
+ "title": "Iceberg of AI skills",
+ "hook_text": "Iceberg of AI skills",
+ "format": "iceberg, five tiers",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [
+  1080,
+  1440
+ ],
+ "language": "en",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg"
+ ],
+ "caption": "the last AI skill anyone learns is closing the tab.\n\n#ai #aiskills #iceberg #niche",
+ "build": "build.mjs",
+ "created_at": "2026-12-30T23:55:10Z",
+ "face": "Meme Man"
+}

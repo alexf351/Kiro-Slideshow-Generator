@@ -1,12 +1,10 @@
 # Caption (TikTok @mei.learns.ai, exact text sent to Post Bridge)
 
 Hook (slide 1): 7 paradoxes that get worse the longer you think (sorry in advance)
-No Iro in this one (it was in 8 hard skills).
+No Iro in this one. Folder is named for Jan 2; moved to Dec 31 on Dec 30.
 
 ```
-try explaining one of these to a friend. it gets worse. which one got you?
+nobody has solved the heap. they just stopped counting.
 
-lmk what you think in the comments
-
-#paradox #philosophy #shipoftheseus #learnontiktok #student
+#philosophy #paradox #criticalthinking #niche
 ```
