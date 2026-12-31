@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "talking stage",
+  "red flags",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what ended yours?",
+ "subs": [
+  "run",
+  "red flag",
+  "yikes",
+  "weird",
+  "petty",
+  "not a red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1fae5",
+    "label": "hides you from\ntheir friends"
+   },
+   {
+    "icon": "1f4c5",
+    "label": "cancels an\nhour before"
+   },
+   {
+    "icon": "1f3f7-fe0f",
+    "label": "\"i don't do\nlabels\""
+   },
+   {
+    "icon": "1f515",
+    "label": "goes quiet\nevery weekend"
+   }
+  ],
+  [
+   {
+    "icon": "1f976",
+    "label": "hot one day,\ncold the next"
+   },
+   {
+    "icon": "1f5fa-fe0f",
+    "label": "you plan\neverything"
+   },
+   {
+    "icon": "1f498",
+    "label": "\"i love you\"\non day three"
+   },
+   {
+    "icon": "1f937",
+    "label": "won't say what\nthey want"
+   }
+  ],
+  [
+   {
+    "icon": "1f4ac",
+    "label": "\"wyd\" and\nnothing else"
+   },
+   {
+    "icon": "1f440",
+    "label": "likes your story,\nskips your text"
+   },
+   {
+    "icon": "1f47b",
+    "label": "talks about\ntheir ex daily"
+   },
+   {
+    "icon": "1f484",
+    "label": "only compliments\nyour looks"
+   }
+  ],
+  [
+   {
+    "icon": "1f44a",
+    "label": "calls you\n\"bro\""
+   },
+   {
+    "icon": "1f44d",
+    "label": "replies with\na thumbs up"
+   },
+   {
+    "icon": "1f4f8",
+    "label": "no photos with\nany friends"
+   },
+   {
+    "icon": "1f4a8",
+    "label": "\"guess what\"\nthen vanishes"
+   }
+  ],
+  [
+   {
+    "icon": "1f7e2",
+    "label": "green\nbubbles"
+   },
+   {
+    "icon": "2328-fe0f",
+    "label": "types with\nno vowels"
+   },
+   {
+    "icon": "1f3cb-fe0f",
+    "label": "a gym\nprofile pic"
+   },
+   {
+    "icon": "2709-fe0f",
+    "label": "ends texts\nwith a period"
+   }
+  ],
+  [
+   {
+    "icon": "1f422",
+    "label": "takes a day\nto reply"
+   },
+   {
+    "icon": "1f9d8",
+    "label": "wants to\ngo slow"
+   },
+   {
+    "icon": "1f9ed",
+    "label": "asks where\nthis is going"
+   }
+  ]
+ ]
+}

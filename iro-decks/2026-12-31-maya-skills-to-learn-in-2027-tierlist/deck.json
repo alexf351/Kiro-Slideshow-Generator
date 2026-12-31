@@ -1,0 +1,137 @@
+{
+ "cover": [
+  "skills to learn",
+  "in 2027",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1160
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "what are you learning first?",
+ "subs": [
+  "learn it now",
+  "worth it",
+  "useful",
+  "just for fun",
+  "party trick",
+  "skip it"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "label": "5 min of learning",
+    "note": "(apps like iro)"
+   },
+   {
+    "icon": "1f442",
+    "label": "listening without\nfixing it"
+   },
+   {
+    "icon": "1f645",
+    "label": "saying no\nnicely"
+   },
+   {
+    "icon": "1fa79",
+    "label": "basic\nfirst aid"
+   }
+  ],
+  [
+   {
+    "icon": "1f3a4",
+    "label": "public\nspeaking"
+   },
+   {
+    "icon": "1f91d",
+    "label": "negotiating"
+   },
+   {
+    "icon": "1f5e3-fe0f",
+    "label": "a second\nlanguage"
+   },
+   {
+    "icon": "1f4e7",
+    "label": "writing a\nclear email"
+   }
+  ],
+  [
+   {
+    "icon": "1f697",
+    "label": "changing\na tire"
+   },
+   {
+    "icon": "1f4ca",
+    "label": "making a\nspreadsheet"
+   },
+   {
+    "icon": "1f35d",
+    "label": "one perfect\npasta"
+   },
+   {
+    "icon": "1f4f7",
+    "label": "taking good\nphotos"
+   }
+  ],
+  [
+   {
+    "icon": "1f3b8",
+    "label": "playing\nguitar"
+   },
+   {
+    "icon": "1f6f9",
+    "label": "skateboarding"
+   },
+   {
+    "icon": "1f35e",
+    "label": "baking\nsourdough"
+   },
+   {
+    "icon": "1f3bf",
+    "label": "skiing"
+   }
+  ],
+  [
+   {
+    "icon": "1f939",
+    "label": "juggling"
+   },
+   {
+    "icon": "1f9e9",
+    "label": "solving a\nrubik's cube"
+   },
+   {
+    "icon": "2615",
+    "label": "latte art"
+   },
+   {
+    "icon": "1f58a-fe0f",
+    "label": "spinning\na pen"
+   }
+  ],
+  [
+   {
+    "icon": "1f4e6",
+    "label": "dropshipping"
+   },
+   {
+    "icon": "1fa99",
+    "label": "crypto\ntrading"
+   },
+   {
+    "icon": "1f4d6",
+    "label": "speed\nreading"
+   }
+  ]
+ ]
+}

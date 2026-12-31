@@ -1,0 +1,256 @@
+{
+ "cover": [
+  "30 ways to",
+  "spend 2027,",
+  "ranked"
+ ],
+ "left": "gone by february",
+ "right": "worth it all year",
+ "title": "Ways to spend 2027",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Gone by February",
+ "x_right": "Worth it all year",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "75hard",
+   "label": "75 hard,\nthird attempt",
+   "x": 138,
+   "y": 296,
+   "photo": "discipline-0032"
+  },
+  {
+   "q": "hard-waste",
+   "t": "100books",
+   "label": "100 books, just\nfor the number",
+   "x": 282,
+   "y": 318,
+   "photo": "reading-0002"
+  },
+  {
+   "q": "hard-waste",
+   "t": "weekends",
+   "label": "working every\nweekend",
+   "x": 420,
+   "y": 290,
+   "photo": "entrepreneur-0019"
+  },
+  {
+   "q": "hard-waste",
+   "t": "ex",
+   "label": "chasing\nyour ex",
+   "x": 142,
+   "y": 486,
+   "photo": "philosophy-0012"
+  },
+  {
+   "q": "hard-waste",
+   "t": "noplan",
+   "label": "quitting with\nno plan",
+   "x": 290,
+   "y": 512,
+   "photo": "work-career-0039"
+  },
+  {
+   "q": "hard-waste",
+   "t": "newperson",
+   "label": "a whole new\npersonality",
+   "x": 426,
+   "y": 462,
+   "photo": "surrealist-0020"
+  },
+  {
+   "q": "hard-worth",
+   "t": "move",
+   "label": "moving\nsomewhere new",
+   "x": 686,
+   "y": 266,
+   "photo": "work-career-0057"
+  },
+  {
+   "q": "hard-worth",
+   "t": "feelings",
+   "label": "saying how\nyou feel",
+   "x": 850,
+   "y": 280,
+   "photo": "lifestyle-0028"
+  },
+  {
+   "q": "hard-worth",
+   "t": "dinner",
+   "label": "hosting a\ndinner",
+   "x": 578,
+   "y": 413,
+   "photo": "female-aesthetics-0025"
+  },
+  {
+   "q": "hard-worth",
+   "t": "solo",
+   "label": "a solo trip",
+   "x": 740,
+   "y": 410,
+   "photo": "male-aesthetics-0008"
+  },
+  {
+   "q": "hard-worth",
+   "t": "leavejob",
+   "label": "leaving a job\nyou hate",
+   "x": 872,
+   "y": 414,
+   "photo": "work-career-0051"
+  },
+  {
+   "q": "hard-worth",
+   "t": "project",
+   "label": "finishing one\nbig project",
+   "x": 616,
+   "y": 547,
+   "photo": "entrepreneur-0024"
+  },
+  {
+   "q": "hard-worth",
+   "t": "10k",
+   "label": "your first 10k",
+   "x": 784,
+   "y": 542,
+   "photo": "discipline-0031"
+  },
+  {
+   "q": "easy-waste",
+   "t": "word",
+   "label": "a word of\nthe year",
+   "x": 134,
+   "y": 752,
+   "photo": "journaling-0017"
+  },
+  {
+   "q": "easy-waste",
+   "t": "case",
+   "label": "a cuter\nphone case",
+   "x": 276,
+   "y": 768,
+   "photo": "iphone-back-hands-0019"
+  },
+  {
+   "q": "easy-waste",
+   "t": "comments",
+   "label": "arguing in\nthe comments",
+   "x": 416,
+   "y": 750,
+   "photo": "iphone-back-hands-0014"
+  },
+  {
+   "q": "easy-waste",
+   "t": "cafe",
+   "label": "working from\na loud cafe",
+   "x": 142,
+   "y": 900,
+   "photo": "work-career-0018"
+  },
+  {
+   "q": "easy-waste",
+   "t": "wine",
+   "label": "a third glass\nof wine",
+   "x": 288,
+   "y": 914,
+   "photo": "luxury-0019"
+  },
+  {
+   "q": "easy-waste",
+   "t": "outfit",
+   "label": "outfit pics you\nnever post",
+   "x": 424,
+   "y": 898,
+   "photo": "iphone-mirror-selfies-0017"
+  },
+  {
+   "q": "easy-waste",
+   "t": "recipes",
+   "label": "saving recipes,\nnever cooking",
+   "x": 206,
+   "y": 1052,
+   "photo": "discipline-0035"
+  },
+  {
+   "q": "easy-waste",
+   "t": "apps",
+   "label": "reorganizing\nyour apps",
+   "x": 366,
+   "y": 1052,
+   "photo": "iphone-hands-0003"
+  },
+  {
+   "q": "easy-worth",
+   "t": "library",
+   "label": "a library card",
+   "x": 580,
+   "y": 752,
+   "photo": "study-0032"
+  },
+  {
+   "q": "easy-worth",
+   "t": "friendwalk",
+   "label": "a long walk\nwith a friend",
+   "x": 726,
+   "y": 766,
+   "photo": "lifestyle-0030"
+  },
+  {
+   "q": "easy-worth",
+   "t": "sun",
+   "label": "sitting in\nthe sun",
+   "x": 872,
+   "y": 750,
+   "photo": "reading-0017"
+  },
+  {
+   "q": "easy-worth",
+   "t": "tent",
+   "label": "one night\nin a tent",
+   "x": 588,
+   "y": 898,
+   "photo": "lifestyle-0029"
+  },
+  {
+   "q": "easy-worth",
+   "t": "stretch",
+   "label": "a 5 minute\nstretch",
+   "x": 732,
+   "y": 912,
+   "photo": "discipline-0005"
+  },
+  {
+   "q": "easy-worth",
+   "t": "bath",
+   "label": "a bath and\na book",
+   "x": 876,
+   "y": 898,
+   "photo": "self-care-0025"
+  },
+  {
+   "q": "easy-worth",
+   "t": "sunset",
+   "label": "watching\nthe sunset",
+   "x": 596,
+   "y": 1040,
+   "photo": "discipline-0007"
+  },
+  {
+   "q": "easy-worth",
+   "t": "journal",
+   "label": "a page of\njournaling",
+   "x": 720,
+   "y": 1056,
+   "photo": "journaling-0020"
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning a skill\n(apps like iro)",
+   "x": 856,
+   "y": 1048
+  }
+ ],
+ "cover_size": 124,
+ "title_size": 80
+}
