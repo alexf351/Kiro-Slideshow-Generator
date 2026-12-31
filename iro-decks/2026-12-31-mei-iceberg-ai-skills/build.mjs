@@ -6,7 +6,7 @@ const LINES=[352,608,864,1120];
 const T=[
  [62,176,[[160,'type.png',160,'writing<br>emails'],[412,'sciss.png',122,'summarizing'],[664,'globe.png',178,'translating'],[908,'gogh.png',172,'making<br>images']]],
  [364,142,[[158,'lamp.png',92,'prompting'],[414,'mag.png',150,'fact-checking'],[668,'phones.png',150,'vibe coding'],[906,'mask.png',142,'role<br>prompting']]],
- [618,152,[[166,'robot.png',158,'AI agents'],[392,'film.png',146,'few-shot<br>prompting'],[622,'iro.png',138,'apps like iro'],[854,'chain.png',84,'prompt<br>chaining']]],
+ [618,152,[[166,'robot.png',158,'AI agents'],[380,'film.png',146,'few-shot<br>prompting'],[628,'iro.png',138,'daily practice<br>(apps like iro)'],[866,'chain.png',78,'prompt<br>chaining']]],
  [874,152,[[290,'dog.png',164,'RAG'],[538,'tape.png',130,'evals'],[782,'horse.png',176,'red teaming']]]];
 const BOTTOM=[540,1128,'think.png',150,'knowing when<br>not to use it'];
 const item=(cx,top,box,n,h,lab)=>`<img src="${src(n)}" style="left:${cx}px;top:${top+box-h+(h>box?h-box:0)}px;height:${h}px;transform:translateX(-50%);${n==='iro.png'?'border-radius:30px;':''}filter:drop-shadow(0 2px 5px rgba(10,40,70,.28))"><div class="l" style="left:${cx-160}px;top:${top+Math.max(box,h)+2}px">${lab}</div>`;
