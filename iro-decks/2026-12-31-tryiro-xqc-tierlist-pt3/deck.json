@@ -1,0 +1,187 @@
+{
+ "cover": [
+  "things xQc said",
+  "to his AI, part 3",
+  "yes, I found accelerate"
+ ],
+ "sizes": [
+  132,
+  118,
+  74
+ ],
+ "base": [
+  175,
+  1100,
+  1212
+ ],
+ "person_h": 608,
+ "person_top": 350,
+ "person_cx": 541,
+ "header": "third time, prove me wrong",
+ "legend": "S+ = a genuinely good prompt     F = pure rage",
+ "footer": "what did I miss this time?",
+ "subs": [
+  "elite prompt",
+  "it works",
+  "AI gets it",
+  "too vague",
+  "does nothing",
+  "pure rage"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "car",
+    "q": [
+     "Swarm, push, divert,",
+     "expand, accelerate."
+    ],
+    "note": "(you were right)"
+   },
+   {
+    "icon": "loop",
+    "q": [
+     "loop that over and over",
+     "again until it looks as",
+     "good as the reference"
+    ],
+    "size": 23
+   },
+   {
+    "icon": "lie",
+    "q": [
+     "Prove to me that",
+     "you're not lying"
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "knob",
+    "q": [
+     "If there's a setting,",
+     "turn it up. If there's",
+     "a knob, crank it!"
+    ]
+   },
+   {
+    "icon": "board",
+    "q": [
+     "Give me a live",
+     "update board of",
+     "everybody's progress."
+    ],
+    "size": 24
+   },
+   {
+    "icon": "office",
+    "q": [
+     "Send researchers to",
+     "the Severance TV",
+     "show office."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "shush",
+    "q": [
+     "If you hear me say",
+     "Sonnet, I didn't say it."
+    ]
+   },
+   {
+    "icon": "no",
+    "q": [
+     "whatever you're",
+     "doing... do...",
+     "NOT that."
+    ]
+   },
+   {
+    "icon": "ninja",
+    "q": [
+     "just look at it and",
+     "just steal it.",
+     "I'm just kidding."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "mage",
+    "q": [
+     "I'm the spellcaster",
+     "and you're the book."
+    ]
+   },
+   {
+    "icon": "thought",
+    "q": [
+     "It's not a place.",
+     "It's a dream."
+    ],
+    "note": "(about a game map)"
+   },
+   {
+    "icon": "bunny",
+    "q": [
+     "We want things that",
+     "change the world,",
+     "not bunnies"
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "nose",
+    "q": [
+     "Add smell",
+     "to the carpet."
+    ]
+   },
+   {
+    "icon": "duck",
+    "q": [
+     "We're draining the",
+     "local pond. I",
+     "understand that."
+    ]
+   },
+   {
+    "icon": "sad",
+    "q": [
+     "I am a terrible",
+     "prompter. I failed",
+     "you as a human."
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "mad",
+    "q": [
+     "I'm not mad right now,",
+     "but I'm very, very",
+     "getting mad."
+    ],
+    "size": 24
+   },
+   {
+    "icon": "crown",
+    "q": [
+     "Why me?",
+     "I am the prompter!"
+    ]
+   },
+   {
+    "icon": "fire",
+    "q": [
+     "Melt some CPUs or I'm",
+     "going to melt yours."
+    ],
+    "size": 23
+   }
+  ]
+ ]
+}

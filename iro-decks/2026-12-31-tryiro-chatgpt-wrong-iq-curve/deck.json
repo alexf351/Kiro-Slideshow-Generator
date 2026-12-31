@@ -1,0 +1,14 @@
+{
+ "cover": ["what you say when", "ChatGPT is wrong", "says about your IQ"],
+ "cover_left": "omg thank\nyou so much!!", "cover_right": "bro",
+ "left": "IQ 70", "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [[77.5, "didn't\nnotice"], [100, "types in all caps"], [122.5, "checks\nthe math"], [148, "opens a new chat"]],
+ "items": [
+  ["omg thank\nyou so much!!", 170, 282], ["posting this\nright now", 158, 390], ["wow i never\nknew that", 154, 498], ["my bad", 128, 600], ["but you\npromised", 146, 672], ["i'm telling\nclaude", 146, 774], ["do you even\nlike me", 156, 1020],
+  ["NO. READ IT.", 404, 392],
+  ["that's not\nwhat i said", 374, 512], ["one more time", 374, 624], ["YOU DID IT AGAIN", 374, 706], ["please focus", 374, 788], ["you literally\njust said", 292, 870], ["are you\nserious", 462, 870], ["ugh", 374, 976],
+  ["check\nline 4", 566, 452], ["it's 2026", 578, 624], ["how sure\nare you?", 592, 712], ["which part is\na guess?", 548, 1026],
+  ["show me where\nit says that", 762, 500], ["prove yourself\nwrong", 826, 612], ["interesting", 761, 726], ["hm", 896, 726], ["never mind,\ni'll do it", 806, 816], ["new chat", 706, 934], ["bro", 866, 934]
+ ]
+}

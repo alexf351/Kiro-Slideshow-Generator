@@ -1,0 +1,15 @@
+{
+ "cover": {"bg": [244, 238, 228], "size": 126, "lines": ["why AI words", "make zero sense"],
+  "art": [["tumbler-glass", 290, 620, 250], ["face-with-thermometer", 760, 620, 270], ["sponge", 290, 1010, 260], ["face-with-spiral-eyes", 760, 1010, 270]],
+  "words": [["few-shot", 290, 775], ["temperature", 760, 775], ["RAG", 290, 1165], ["hallucination", 760, 1165]]},
+ "slides": [
+  {"word": "few-shot", "bg": [253, 236, 214], "art": [["tumbler-glass", 245, 510, 250, 8], ["tumbler-glass", 775, 510, 250, -8], ["tumbler-glass", 510, 500, 290]], "sounds": "three tequilas deep", "means": ["you show the AI a few", "examples before you ask"]},
+  {"word": "iro", "bg": [233, 226, 250], "art": [["artist-palette", 510, 500, 340]], "sounds": "\"color\" in Japanese", "means": ["an app that teaches you", "AI, 5 minutes a day"], "icon": true},
+  {"word": "hallucination", "bg": [226, 240, 226], "art": [["mushroom", 270, 520, 250, 10], ["face-with-spiral-eyes", 560, 500, 330]], "sounds": "that one music festival", "means": ["it makes something up and", "says it like it's a fact"]},
+  {"word": "token", "bg": [252, 241, 205], "art": [["joystick", 330, 500, 320], ["coin", 700, 440, 200, 12], ["coin", 760, 590, 200, -10]], "sounds": "arcade money", "means": ["a small chunk of text.", "AI reads in chunks, not words"]},
+  {"word": "temperature", "bg": [251, 224, 222], "art": [["face-with-thermometer", 510, 500, 350]], "sounds": "you have a fever", "means": ["how random its answers get.", "low = predictable, high = weird"]},
+  {"word": "RAG", "bg": [218, 236, 248], "art": [["sponge", 510, 500, 340]], "sounds": "something under the sink", "means": ["it looks things up in your", "files first, then answers"]},
+  {"word": "transformer", "bg": [232, 232, 238], "art": [["delivery-truck", 280, 510, 310], ["robot", 760, 490, 290]], "arrow": [510, 505], "sounds": "a truck that's a robot", "means": ["the design ChatGPT runs on.", "it's the T in GPT"]},
+  {"word": "grounding", "bg": [240, 232, 220], "art": [["door", 320, 500, 340], ["pleading-face", 680, 520, 290]], "sounds": "you snuck out again", "means": ["tying its answer to real", "sources, so it makes up less"], "ask": "which one is the worst name?"}
+ ]
+}
