@@ -1,0 +1,28 @@
+{
+ "title": "8 skills that will humble you immediately, part 2",
+ "hook_text": "8 skills that will humble you immediately (part 2, with difficulty scores)",
+ "format": "list, one idea per slide",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [
+  1080,
+  1440
+ ],
+ "language": "en",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg",
+  "slide-09.jpg"
+ ],
+ "caption": "listening is harder than landing on a ship. at least pilots know when they've missed.\n\n#skills #selfimprovement #college #niche",
+ "build": "build.mjs",
+ "created_at": "2027-01-01T09:24:41Z",
+ "face": "Meme Man"
+}

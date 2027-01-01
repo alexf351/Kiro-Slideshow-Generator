@@ -1,0 +1,27 @@
+{
+ "title": "7 paradoxes that get worse when you explain them out loud, part 2",
+ "hook_text": "7 paradoxes that get worse when you explain them out loud (part 2. sorry again)",
+ "format": "list, one idea per slide",
+ "account": "mei.learns.ai",
+ "platform": "tiktok",
+ "aspect_ratio": "3:4",
+ "size": [
+  1080,
+  1440
+ ],
+ "language": "en",
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "caption": "a green apple is evidence that all ravens are black. the logic is airtight, which is the problem.\n\n#philosophy #paradox #logic #niche",
+ "build": "build.mjs",
+ "created_at": "2027-01-01T09:24:39Z",
+ "face": "Meme Man"
+}
