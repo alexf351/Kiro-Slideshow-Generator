@@ -1,0 +1,256 @@
+{
+ "cover": [
+  "30 ways to",
+  "get over your",
+  "ex, ranked"
+ ],
+ "left": "stuck till june",
+ "right": "over it",
+ "title": "Getting over your ex",
+ "subtitle": "30 ways ranked by effort and payoff",
+ "x_left": "Stuck till June",
+ "x_right": "Over it",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "friends",
+   "label": "staying friends\nright away",
+   "x": 138,
+   "y": 296,
+   "photo": "corporate-tv-0040"
+  },
+  {
+   "q": "hard-waste",
+   "t": "thriving",
+   "label": "posting like\nyou're thriving",
+   "x": 282,
+   "y": 318,
+   "photo": "luxury-0006"
+  },
+  {
+   "q": "hard-waste",
+   "t": "winning",
+   "label": "winning the\nbreakup",
+   "x": 420,
+   "y": 290,
+   "photo": "discipline-0034"
+  },
+  {
+   "q": "hard-waste",
+   "t": "letter",
+   "label": "a 12 page\nletter",
+   "x": 142,
+   "y": 486,
+   "photo": "discipline-0036"
+  },
+  {
+   "q": "hard-waste",
+   "t": "closure",
+   "label": "one last talk\nfor closure",
+   "x": 290,
+   "y": 512,
+   "photo": "corporate-tv-0064"
+  },
+  {
+   "q": "hard-waste",
+   "t": "cities",
+   "label": "moving cities\nto forget them",
+   "x": 426,
+   "y": 462,
+   "photo": "surrealist-0012"
+  },
+  {
+   "q": "hard-worth",
+   "t": "nocontact",
+   "label": "no contact\nfor 60 days",
+   "x": 682,
+   "y": 274,
+   "photo": "iphone-screen-blank-0006"
+  },
+  {
+   "q": "hard-worth",
+   "t": "block",
+   "label": "blocking\nthem",
+   "x": 850,
+   "y": 280,
+   "photo": "iphone-back-hands-0015"
+  },
+  {
+   "q": "hard-worth",
+   "t": "hoodie",
+   "label": "giving back\nthe hoodie",
+   "x": 576,
+   "y": 404,
+   "photo": "faceless-selfies-0013"
+  },
+  {
+   "q": "hard-worth",
+   "t": "therapist",
+   "label": "a therapist",
+   "x": 740,
+   "y": 410,
+   "photo": "work-career-0040"
+  },
+  {
+   "q": "hard-worth",
+   "t": "trip",
+   "label": "the trip\nanyway",
+   "x": 872,
+   "y": 414,
+   "photo": "luxury-0025"
+  },
+  {
+   "q": "hard-worth",
+   "t": "admit",
+   "label": "admitting it\nwasn't working",
+   "x": 616,
+   "y": 538,
+   "photo": "entrepreneur-0051"
+  },
+  {
+   "q": "hard-worth",
+   "t": "dinner",
+   "label": "dinner alone",
+   "x": 784,
+   "y": 542,
+   "photo": "reading-0032"
+  },
+  {
+   "q": "easy-waste",
+   "t": "follow",
+   "label": "checking who\nthey follow",
+   "x": 134,
+   "y": 752,
+   "photo": "iphone-hands-0005"
+  },
+  {
+   "q": "easy-waste",
+   "t": "mutuals",
+   "label": "asking mutual\nfriends",
+   "x": 276,
+   "y": 768,
+   "photo": "entrepreneur-0060"
+  },
+  {
+   "q": "easy-waste",
+   "t": "texts",
+   "label": "rereading\nold texts",
+   "x": 416,
+   "y": 750,
+   "photo": "iphone-hands-0006"
+  },
+  {
+   "q": "easy-waste",
+   "t": "skincare",
+   "label": "panic buying\nskincare",
+   "x": 142,
+   "y": 900,
+   "photo": "self-care-0012"
+  },
+  {
+   "q": "easy-waste",
+   "t": "quotes",
+   "label": "posting\nsad quotes",
+   "x": 288,
+   "y": 914,
+   "photo": "study-0021"
+  },
+  {
+   "q": "easy-waste",
+   "t": "hny",
+   "label": "texting \"happy\nnew year\"",
+   "x": 424,
+   "y": 898,
+   "photo": "iphone-gold-0005"
+  },
+  {
+   "q": "easy-waste",
+   "t": "apps",
+   "label": "redownloading\nthe dating apps",
+   "x": 206,
+   "y": 1052,
+   "photo": "iphone-hands-0011"
+  },
+  {
+   "q": "easy-waste",
+   "t": "drive",
+   "label": "driving past\ntheir place",
+   "x": 366,
+   "y": 1052,
+   "photo": "luxury-0012"
+  },
+  {
+   "q": "easy-worth",
+   "t": "cry",
+   "label": "a good cry\nin the shower",
+   "x": 580,
+   "y": 752,
+   "photo": "self-care-0021"
+  },
+  {
+   "q": "easy-worth",
+   "t": "bestie",
+   "label": "telling your\nbest friend",
+   "x": 726,
+   "y": 766,
+   "photo": "lifestyle-0031"
+  },
+  {
+   "q": "easy-worth",
+   "t": "sheets",
+   "label": "fresh\nbed sheets",
+   "x": 872,
+   "y": 750,
+   "photo": "reading-0026"
+  },
+  {
+   "q": "easy-worth",
+   "t": "mute",
+   "label": "muting\ntheir story",
+   "x": 588,
+   "y": 898,
+   "photo": "iphone-lifestyle-0004"
+  },
+  {
+   "q": "easy-worth",
+   "t": "cook",
+   "label": "cooking what\nthey hated",
+   "x": 732,
+   "y": 912,
+   "photo": "discipline-0018"
+  },
+  {
+   "q": "easy-worth",
+   "t": "mask",
+   "label": "a face mask\nnight",
+   "x": 876,
+   "y": 898,
+   "photo": "self-care-0022"
+  },
+  {
+   "q": "easy-worth",
+   "t": "latte",
+   "label": "a new\ncoffee spot",
+   "x": 596,
+   "y": 1040,
+   "photo": "entrepreneur-0032"
+  },
+  {
+   "q": "easy-worth",
+   "t": "list",
+   "label": "listing\nevery ick",
+   "x": 712,
+   "y": 1056,
+   "photo": "journaling-0007"
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning a skill\n(apps like iro)",
+   "x": 856,
+   "y": 1048
+  }
+ ],
+ "cover_size": 124,
+ "title_size": 80
+}

@@ -1,0 +1,139 @@
+{
+ "cover": [
+  "first date",
+  "ideas",
+  "ranked honestly"
+ ],
+ "person_h": 560,
+ "person_top": 296,
+ "person_cx": 545,
+ "base": [
+  245,
+  1020,
+  1155
+ ],
+ "sizes": [
+  170,
+  196,
+  120
+ ],
+ "tag": "part 2",
+ "tag_base": 1232,
+ "tag_size": 60,
+ "header": "prove me wrong",
+ "footer": "what did i miss?",
+ "subs": [
+  "marry them",
+  "second date",
+  "safe",
+  "fine",
+  "awkward",
+  "never again"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f32e",
+    "label": "tacos,\nthen a walk"
+   },
+   {
+    "icon": "1f4f8",
+    "label": "a photo\nbooth"
+   },
+   {
+    "icon": "1f3fa",
+    "label": "a pottery\nclass"
+   },
+   {
+    "icon": "1f366",
+    "label": "late night\nice cream"
+   }
+  ],
+  [
+   {
+    "icon": "1f4bf",
+    "label": "a record\nstore"
+   },
+   {
+    "icon": "1f3b1",
+    "label": "a game\nof pool"
+   },
+   {
+    "icon": "1f6fc",
+    "label": "roller skating"
+   },
+   {
+    "icon": "26f4-fe0f",
+    "label": "a ferry ride"
+   }
+  ],
+  [
+   {
+    "icon": "1f9cb",
+    "label": "boba"
+   },
+   {
+    "icon": "1f5bc-fe0f",
+    "label": "an art\ngallery"
+   },
+   {
+    "icon": "1f3d3",
+    "label": "ping pong"
+   },
+   {
+    "icon": "1f3a1",
+    "label": "a street\nfair"
+   }
+  ],
+  [
+   {
+    "icon": "1f363",
+    "label": "sushi"
+   },
+   {
+    "icon": "1f35c",
+    "label": "a food hall"
+   },
+   {
+    "icon": "1f6cd-fe0f",
+    "label": "window\nshopping"
+   },
+   {
+    "icon": "1f3be",
+    "label": "tennis"
+   }
+  ],
+  [
+   {
+    "icon": "1f3d6-fe0f",
+    "label": "a beach day"
+   },
+   {
+    "icon": "1f3c3",
+    "label": "a 6am run"
+   },
+   {
+    "icon": "1f969",
+    "label": "a fancy\nsteakhouse"
+   },
+   {
+    "icon": "1f3a7",
+    "label": "a silent\ndisco"
+   }
+  ],
+  [
+   {
+    "icon": "1f9f3",
+    "label": "a weekend\ntrip"
+   },
+   {
+    "icon": "1f3ae",
+    "label": "watching\nthem game"
+   },
+   {
+    "icon": "1f9fe",
+    "label": "running their\nerrands"
+   }
+  ]
+ ]
+}

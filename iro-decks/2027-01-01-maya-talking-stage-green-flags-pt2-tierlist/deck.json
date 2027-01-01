@@ -1,0 +1,139 @@
+{
+ "cover": [
+  "talking stage",
+  "green flags",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1150
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "tag": "part 2",
+ "tag_base": 1222,
+ "tag_size": 60,
+ "header": "prove me wrong",
+ "footer": "what won you over?",
+ "subs": [
+  "lock it in",
+  "great sign",
+  "good sign",
+  "cute",
+  "means nothing",
+  "red flag"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "23f0",
+    "label": "texts when\nthey said"
+   },
+   {
+    "icon": "1f4cd",
+    "label": "picks a day\nand a place"
+   },
+   {
+    "icon": "1f64b",
+    "label": "asks follow up\nquestions"
+   },
+   {
+    "icon": "1f970",
+    "label": "tells you they\nhad fun"
+   }
+  ],
+  [
+   {
+    "icon": "1f5d3-fe0f",
+    "label": "reschedules with\na new date"
+   },
+   {
+    "icon": "1f319",
+    "label": "takes \"not\ntonight\" well"
+   },
+   {
+    "icon": "1f4dd",
+    "label": "answers every\nquestion"
+   },
+   {
+    "icon": "1f54a-fe0f",
+    "label": "speaks kindly\nof their ex"
+   }
+  ],
+  [
+   {
+    "icon": "1f436",
+    "label": "knows your\npet's name"
+   },
+   {
+    "icon": "1f340",
+    "label": "wishes you luck\nbefore work"
+   },
+   {
+    "icon": "1fae3",
+    "label": "admits they're\nnervous"
+   },
+   {
+    "icon": "1f373",
+    "label": "sends a recipe\nto try together"
+   }
+  ],
+  [
+   {
+    "icon": "2764-fe0f",
+    "label": "hearts every\nmessage"
+   },
+   {
+    "icon": "1f3ac",
+    "label": "starts your\nfavorite show"
+   },
+   {
+    "icon": "1f438",
+    "label": "a meme\nat lunch"
+   },
+   {
+    "icon": "1f475",
+    "label": "texts like\na grandma"
+   }
+  ],
+  [
+   {
+    "icon": "1f491",
+    "label": "\"we'd be\nso cute\""
+   },
+   {
+    "icon": "1f923",
+    "label": "a really\nfunny bio"
+   },
+   {
+    "icon": "1f382",
+    "label": "same\nbirth month"
+   },
+   {
+    "icon": "1f4dc",
+    "label": "paragraphs\nat 1am"
+   }
+  ],
+  [
+   {
+    "icon": "23f3",
+    "label": "says \"soon\"\nfor a month"
+   },
+   {
+    "icon": "1f4f8",
+    "label": "asks for\npics first"
+   },
+   {
+    "icon": "1f6aa",
+    "label": "only free at\nyour place"
+   }
+  ]
+ ]
+}
