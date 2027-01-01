@@ -1,0 +1,220 @@
+{
+ "cover": {
+  "bg": [
+   244,
+   238,
+   228
+  ],
+  "lines": [
+   "one of these",
+   "AI answers is",
+   "made up"
+  ],
+  "size": 128,
+  "sub": "guess before the last slide",
+  "art": [
+   [
+    "octopus",
+    215,
+    760,
+    230
+   ],
+   [
+    "venus",
+    510,
+    760,
+    220
+   ],
+   [
+    "brain",
+    805,
+    760,
+    230
+   ],
+   [
+    "banana",
+    350,
+    1070,
+    220
+   ],
+   [
+    "pile-of-poo",
+    670,
+    1070,
+    220
+   ]
+  ],
+  "letters": [
+   [
+    "A",
+    215,
+    915
+   ],
+   [
+    "B",
+    510,
+    915
+   ],
+   [
+    "C",
+    805,
+    915
+   ],
+   [
+    "D",
+    350,
+    1220
+   ],
+   [
+    "E",
+    670,
+    1220
+   ]
+  ]
+ },
+ "slides": [
+  {
+   "tag": "A",
+   "bg": [
+    251,
+    224,
+    222
+   ],
+   "art": [
+    [
+     "octopus",
+     510,
+     455,
+     330
+    ]
+   ],
+   "q": "how many hearts do octopuses have?",
+   "a": "Three. Two pump blood through the gills, and one pumps it to the rest of the body."
+  },
+  {
+   "tag": "B",
+   "bg": [
+    252,
+    241,
+    205
+   ],
+   "art": [
+    [
+     "venus",
+     510,
+     455,
+     310
+    ]
+   ],
+   "q": "which planet spins backwards?",
+   "a": "Venus. It turns the opposite way to Earth, so the sun rises in the west there."
+  },
+  {
+   "tag": "hint",
+   "bg": [
+    233,
+    226,
+    250
+   ],
+   "art": [
+    [
+     "iro-icon",
+     510,
+     455,
+     270
+    ]
+   ],
+   "q": "how do i catch a made-up answer?",
+   "a": "Ask where it got that, then open the source. Apps like iro teach you AI, 5 minutes a day."
+  },
+  {
+   "tag": "C",
+   "bg": [
+    218,
+    236,
+    248
+   ],
+   "art": [
+    [
+     "brain",
+     510,
+     455,
+     330
+    ]
+   ],
+   "q": "was einstein good at school?",
+   "a": "Not at math. He failed it as a kid, then went on to win the Nobel Prize in physics."
+  },
+  {
+   "tag": "D",
+   "bg": [
+    226,
+    240,
+    226
+   ],
+   "art": [
+    [
+     "banana",
+     385,
+     455,
+     290
+    ],
+    [
+     "strawberry",
+     665,
+     465,
+     250
+    ]
+   ],
+   "q": "is a strawberry a berry?",
+   "a": "Not to a botanist. But a banana is. A berry has to grow from one ovary."
+  },
+  {
+   "tag": "E",
+   "bg": [
+    253,
+    236,
+    214
+   ],
+   "art": [
+    [
+     "pile-of-poo",
+     390,
+     455,
+     290
+    ],
+    [
+     "ice",
+     675,
+     470,
+     240
+    ]
+   ],
+   "q": "which animal poops cubes?",
+   "a": "The wombat. It's the only species we know of that does.",
+   "ask": "comment your letter, then swipe"
+  }
+ ],
+ "reveal": {
+  "bg": [
+   22,
+   21,
+   26
+  ],
+  "big": "C",
+  "lines": [
+   "Einstein never",
+   "failed math."
+  ],
+  "body": [
+   "He was shown a news story that said he did.",
+   "His answer: “Before I was 15 I had mastered",
+   "differential and integral calculus.”"
+  ],
+  "rest": [
+   "A, B, D and E are all real.",
+   "Yes, even the wombat."
+  ],
+  "ask": "did it get you?"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "cover": [
+  "things streamers said",
+  "to their AI",
+  "ranked honestly"
+ ],
+ "sizes": [
+  106,
+  118,
+  108
+ ],
+ "base": [
+  175,
+  1095,
+  1218
+ ],
+ "person_h": 650,
+ "person_top": 300,
+ "person_cx": 541,
+ "header": "prove me wrong",
+ "legend": "S+ = a genuinely good prompt     F = pure rage",
+ "footer": "who did I miss?",
+ "subs": [
+  "elite prompt",
+  "it works",
+  "AI gets it",
+  "too vague",
+  "does nothing",
+  "pure rage"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "joker",
+    "q": [
+     "I need you to say",
+     "eight cards every time"
+    ],
+    "note": "Jynxzi",
+    "size": 23
+   },
+   {
+    "icon": "magnifying-glass-tilted-left",
+    "q": [
+     "Look up everything",
+     "you need to know"
+    ],
+    "note": "YourRAGE",
+    "size": 25
+   },
+   {
+    "icon": "hourglass-not-done",
+    "q": [
+     "Give me every minute",
+     "a percentage update"
+    ],
+    "note": "Asmongold",
+    "size": 24
+   }
+  ],
+  [
+   {
+    "icon": "cigarette",
+    "q": [
+     "like you would hold a",
+     "bayonet in World War I"
+    ],
+    "note": "Asmongold",
+    "size": 23
+   },
+   {
+    "icon": "top-hat",
+    "q": [
+     "a man voice with",
+     "a British accent"
+    ],
+    "note": "Lacy",
+    "size": 25
+   },
+   {
+    "icon": "video-game",
+    "q": [
+     "analyze this whole",
+     "gameplay"
+    ],
+    "note": "StableRonaldo",
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "running-shoe",
+    "q": [
+     "Play like a",
+     "speedrunner."
+    ],
+    "note": "YourRAGE",
+    "size": 25
+   },
+   {
+    "icon": "flexed-biceps",
+    "q": [
+     "I need you to coach",
+     "me through this, man."
+    ],
+    "note": "xQc",
+    "size": 24
+   },
+   {
+    "icon": "chess-pawn",
+    "q": [
+     "Be the better AI."
+    ],
+    "note": "StableRonaldo, at chess",
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "fire",
+    "q": [
+     "hit the timeline",
+     "and go viral"
+    ],
+    "note": "Lacy",
+    "size": 25
+   },
+   {
+    "icon": "stopwatch",
+    "q": [
+     "do it faster and",
+     "do it better"
+    ],
+    "note": "Asmongold",
+    "size": 25
+   },
+   {
+    "icon": "repeat-button",
+    "q": [
+     "Do it again, but",
+     "without cheating"
+    ],
+    "note": "StableRonaldo",
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "burrito",
+    "q": [
+     "Jarvis, this could",
+     "change humanity."
+    ],
+    "note": "Lacy, ordering a burrito",
+    "size": 25
+   },
+   {
+    "icon": "beer-mug",
+    "q": [
+     "Have you been",
+     "drinking?"
+    ],
+    "note": "Jynxzi",
+    "size": 25
+   },
+   {
+    "icon": "dove",
+    "q": [
+     "I’m not mad at you,",
+     "by the way."
+    ],
+    "note": "YourRAGE",
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "loudly-crying-face",
+    "q": [
+     "Do your decks just",
+     "suck or do I suck?"
+    ],
+    "note": "Jynxzi",
+    "size": 25
+   },
+   {
+    "icon": "bomb",
+    "q": [
+     "Complete this level",
+     "right now or else."
+    ],
+    "note": "YourRAGE",
+    "size": 25
+   },
+   {
+    "icon": "zipper-mouth-face",
+    "q": [
+     "I thought you said you",
+     "were going to keep quiet."
+    ],
+    "note": "Asmongold",
+    "size": 21
+   }
+  ]
+ ]
+}

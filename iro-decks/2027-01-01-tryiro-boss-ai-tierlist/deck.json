@@ -1,0 +1,182 @@
+{
+ "cover": [
+  "things your boss says",
+  "about AI",
+  "ranked honestly"
+ ],
+ "sizes": [
+  108,
+  122,
+  108
+ ],
+ "base": [
+  175,
+  1095,
+  1218
+ ],
+ "person_h": 690,
+ "person_top": 260,
+ "person_cx": 541,
+ "header": "prove me wrong",
+ "legend": "S+ = never quit     F = start applying",
+ "footer": "what does your boss say?",
+ "subs": [
+  "never quit",
+  "good boss",
+  "fair enough",
+  "oh no",
+  "update resume",
+  "start applying"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "iro",
+    "q": [
+     "Learn AI on the clock,",
+     "5 min a day."
+    ],
+    "note": "(apps like iro)",
+    "size": 24
+   },
+   {
+    "icon": "house",
+    "q": [
+     "You automated it?",
+     "Go home early."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "handshake",
+    "q": [
+     "It’s your idea.",
+     "You present it."
+    ],
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "woman-teacher",
+    "q": [
+     "Show the whole team",
+     "how you did that."
+    ],
+    "size": 24
+   },
+   {
+    "icon": "credit-card",
+    "q": [
+     "We’ll pay for",
+     "the good version."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "abacus",
+    "q": [
+     "Use it. Just check",
+     "the numbers."
+    ],
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "locked",
+    "q": [
+     "No client data",
+     "in there, please."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "balance-scale",
+    "q": [
+     "Let’s ask legal first."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "eyes",
+    "q": [
+     "Wait, how did you",
+     "do that so fast?"
+    ],
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "spiral-calendar",
+    "q": [
+     "We need an AI",
+     "strategy by Friday."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "graduation-cap",
+    "q": [
+     "My kid uses it.",
+     "How hard can it be?"
+    ],
+    "size": 25
+   },
+   {
+    "icon": "speech-balloon",
+    "q": [
+     "ChatGPT said you’re",
+     "wrong about this."
+    ],
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "party-popper",
+    "q": [
+     "We’re an AI-first",
+     "company now."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "briefcase",
+    "q": [
+     "It saved you 3 hours?",
+     "Here’s 3 more projects."
+    ],
+    "size": 23
+   },
+   {
+    "icon": "detective",
+    "q": [
+     "This is too good.",
+     "Did AI write it?"
+    ],
+    "size": 25
+   }
+  ],
+  [
+   {
+    "icon": "robot",
+    "q": [
+     "Train the AI to",
+     "do your job."
+    ],
+    "size": 25
+   },
+   {
+    "icon": "door",
+    "q": [
+     "So what do we",
+     "need you for?"
+    ],
+    "size": 25
+   },
+   null
+  ]
+ ]
+}
