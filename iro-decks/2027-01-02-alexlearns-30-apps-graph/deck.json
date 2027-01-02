@@ -1,0 +1,238 @@
+{
+ "cover": [
+  "30 apps ranked",
+  "by effort",
+  "and payoff"
+ ],
+ "left": "wastes your time",
+ "right": "worth your time",
+ "title": "The apps on your phone",
+ "subtitle": "30 apps ranked by effort and payoff",
+ "x_left": "Wastes your time",
+ "x_right": "Worth your time",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "linkedin",
+   "label": "LinkedIn",
+   "x": 132,
+   "y": 300
+  },
+  {
+   "q": "hard-waste",
+   "t": "duolingo",
+   "label": "Duolingo",
+   "x": 270,
+   "y": 322
+  },
+  {
+   "q": "hard-waste",
+   "t": "tinder",
+   "label": "Tinder",
+   "x": 412,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "clashroyale",
+   "label": "Clash Royale",
+   "x": 140,
+   "y": 482
+  },
+  {
+   "q": "hard-waste",
+   "t": "robinhood",
+   "label": "Robinhood",
+   "x": 284,
+   "y": 506
+  },
+  {
+   "q": "hard-waste",
+   "t": "notion",
+   "label": "Notion",
+   "x": 424,
+   "y": 478
+  },
+  {
+   "q": "hard-worth",
+   "t": "strava",
+   "label": "Strava",
+   "x": 684,
+   "y": 272
+  },
+  {
+   "q": "hard-worth",
+   "t": "ynab",
+   "label": "YNAB",
+   "x": 852,
+   "y": 290
+  },
+  {
+   "q": "hard-worth",
+   "t": "kindle",
+   "label": "Kindle",
+   "x": 578,
+   "y": 400
+  },
+  {
+   "q": "hard-worth",
+   "t": "garageband",
+   "label": "GarageBand",
+   "x": 716,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "alltrails",
+   "label": "AllTrails",
+   "x": 864,
+   "y": 422
+  },
+  {
+   "q": "hard-worth",
+   "t": "khan",
+   "label": "Khan Academy",
+   "x": 646,
+   "y": 538
+  },
+  {
+   "q": "hard-worth",
+   "t": "chess",
+   "label": "Chess.com",
+   "x": 804,
+   "y": 547
+  },
+  {
+   "q": "easy-waste",
+   "t": "tiktok",
+   "label": "TikTok",
+   "x": 132,
+   "y": 758
+  },
+  {
+   "q": "easy-waste",
+   "t": "instagram",
+   "label": "Instagram",
+   "x": 268,
+   "y": 774
+  },
+  {
+   "q": "easy-waste",
+   "t": "snapchat",
+   "label": "Snapchat",
+   "x": 412,
+   "y": 756
+  },
+  {
+   "q": "easy-waste",
+   "t": "x",
+   "label": "X",
+   "x": 140,
+   "y": 906
+  },
+  {
+   "q": "easy-waste",
+   "t": "temu",
+   "label": "Temu",
+   "x": 282,
+   "y": 922
+  },
+  {
+   "q": "easy-waste",
+   "t": "candycrush",
+   "label": "Candy Crush",
+   "x": 412,
+   "y": 904
+  },
+  {
+   "q": "easy-waste",
+   "t": "facebook",
+   "label": "Facebook",
+   "x": 204,
+   "y": 1058
+  },
+  {
+   "q": "easy-waste",
+   "t": "netflix",
+   "label": "Netflix",
+   "x": 356,
+   "y": 1064
+  },
+  {
+   "q": "easy-worth",
+   "t": "libby",
+   "label": "Libby",
+   "x": 580,
+   "y": 756
+  },
+  {
+   "q": "easy-worth",
+   "t": "chatgpt",
+   "label": "ChatGPT",
+   "x": 722,
+   "y": 772
+  },
+  {
+   "q": "easy-worth",
+   "t": "googlemaps",
+   "label": "Google Maps",
+   "x": 857,
+   "y": 756
+  },
+  {
+   "q": "easy-worth",
+   "t": "shazam",
+   "label": "Shazam",
+   "x": 584,
+   "y": 900
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "Iro AI",
+   "x": 726,
+   "y": 916
+  },
+  {
+   "q": "easy-worth",
+   "t": "findmy",
+   "label": "Find My",
+   "x": 868,
+   "y": 902
+  },
+  {
+   "q": "easy-worth",
+   "t": "youtube",
+   "label": "YouTube",
+   "x": 652,
+   "y": 1046
+  },
+  {
+   "q": "easy-worth",
+   "t": "notes",
+   "label": "Notes",
+   "x": 766,
+   "y": 1062
+  },
+  {
+   "q": "easy-worth",
+   "t": "wikipedia",
+   "label": "Wikipedia",
+   "x": 880,
+   "y": 1044
+  }
+ ],
+ "cover_size": 106,
+ "cover_left": [
+  "tiktok",
+  "instagram",
+  "temu",
+  "linkedin"
+ ],
+ "cover_right": [
+  "googlemaps",
+  "libby",
+  "strava",
+  "shazam"
+ ]
+}

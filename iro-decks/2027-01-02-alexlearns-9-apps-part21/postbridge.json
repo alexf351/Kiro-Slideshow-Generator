@@ -1,0 +1,23 @@
+{
+  "post_id": "9c2c85ca-c75a-4a00-8137-538457fe3f29",
+  "platform": "tiktok",
+  "account": "alexlearns.ai",
+  "account_id": 116349,
+  "tiktok_draft": true,
+  "draft_verified_with_get_post": true,
+  "draft_check": "get_post read after scheduling and before delivery: tiktok.draft true, status scheduled",
+  "uploaded_at": "2027-01-02T09:31:05Z",
+  "scheduled_at": "2027-01-02T14:50:00Z",
+  "media_ids": [
+    "3a25001d-2291-4d57-95e6-36a30a0a735f",
+    "97db9396-ee6f-4aa3-90bf-48cc394fcf41",
+    "18df2132-f7c2-4e81-88cd-e60c9a0f7682",
+    "2744802a-fd0b-4c85-841b-eab77d37896d",
+    "9b0f5cbe-a8e3-46ee-b756-b2256af9188c",
+    "f91d09fc-0229-4c2f-8c71-eb9b79702e3d",
+    "5557c8b7-cadd-42b2-a6bf-768ffdc9a313",
+    "d47429ad-a91e-42d9-be42-9bef9a2ec74e",
+    "a8eb7cde-827f-48bf-a071-d08a60dc5d44",
+    "1c677b56-3b14-4681-b6a1-553263b673a7"
+  ]
+}
