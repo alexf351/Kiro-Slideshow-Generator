@@ -1,0 +1,136 @@
+{
+ "cover": [
+  "signs they're",
+  "losing interest",
+  "ranked honestly"
+ ],
+ "person_h": 650,
+ "person_top": 262,
+ "person_cx": 541,
+ "base": [
+  212,
+  1040,
+  1150
+ ],
+ "sizes": [
+  140,
+  140,
+  92
+ ],
+ "header": "prove me wrong",
+ "footer": "which one hurts most?",
+ "subs": [
+  "it's over",
+  "bad sign",
+  "pay attention",
+  "maybe tired",
+  "means nothing",
+  "overthinking"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f4ac",
+    "label": "stops asking\nabout your day"
+   },
+   {
+    "icon": "1f4c6",
+    "label": "never picks\nthe next date"
+   },
+   {
+    "icon": "1f4bc",
+    "label": "\"i've just been\nso busy\""
+   },
+   {
+    "icon": "1f60c",
+    "label": "relieved when\nyou cancel"
+   }
+  ],
+  [
+   {
+    "icon": "1f4f1",
+    "label": "on their phone\nthe whole time"
+   },
+   {
+    "icon": "1f4f0",
+    "label": "stops telling\nyou good news"
+   },
+   {
+    "icon": "1fae5",
+    "label": "forgets what\nyou told them"
+   },
+   {
+    "icon": "people_hugging",
+    "label": "hugs you like\na coworker"
+   }
+  ],
+  [
+   {
+    "icon": "zipper-mouth-face",
+    "label": "one word\nanswers"
+   },
+   {
+    "icon": "23f3",
+    "label": "dates keep\ngetting shorter"
+   },
+   {
+    "icon": "1f937",
+    "label": "\"we'll see\"\nto every plan"
+   },
+   {
+    "icon": "1f3ad",
+    "label": "no more\ninside jokes"
+   }
+  ],
+  [
+   {
+    "icon": "1f634",
+    "label": "falls asleep\non facetime"
+   },
+   {
+    "icon": "1f31e",
+    "label": "fewer good\nmorning texts"
+   },
+   {
+    "icon": "1f4fa",
+    "label": "watches ahead\nwithout you"
+   },
+   {
+    "icon": "1f3ac",
+    "label": "stops sending\nyou reels"
+   }
+  ],
+  [
+   {
+    "icon": "1f642",
+    "label": "uses fewer\nemojis"
+   },
+   {
+    "icon": "1f6c1",
+    "label": "wants a\nnight alone"
+   },
+   {
+    "icon": "telephone_receiver",
+    "label": "misses\none call"
+   },
+   {
+    "icon": "1f48c",
+    "label": "didn't like\nyour story"
+   }
+  ],
+  [
+   {
+    "icon": "1f50b",
+    "label": "their phone\ndied"
+   },
+   {
+    "icon": "beer_mug",
+    "label": "sees their\nfriends"
+   },
+   {
+    "icon": "french_fries",
+    "label": "ate the\nlast fry"
+   }
+  ]
+ ]
+}

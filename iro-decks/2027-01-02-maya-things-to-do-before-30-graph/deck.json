@@ -1,0 +1,258 @@
+{
+ "cover": [
+  "30 things to",
+  "do before 30,",
+  "ranked"
+ ],
+ "left": "forgotten by 31",
+ "right": "glad you did",
+ "title": "Before you turn 30",
+ "subtitle": "30 things ranked by effort and payoff",
+ "x_left": "Forgotten by 31",
+ "x_right": "Glad you did",
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "award",
+   "label": "a 30 under 30\naward",
+   "x": 138,
+   "y": 296,
+   "photo": "corporate-tv-0017"
+  },
+  {
+   "q": "hard-waste",
+   "t": "countries",
+   "label": "visiting 30\ncountries",
+   "x": 282,
+   "y": 318,
+   "photo": "surrealist-0006"
+  },
+  {
+   "q": "hard-waste",
+   "t": "wedding",
+   "label": "a wedding to\nimpress people",
+   "x": 420,
+   "y": 290,
+   "photo": "corporate-tv-0007"
+  },
+  {
+   "q": "hard-waste",
+   "t": "house",
+   "label": "a house just\nto say it",
+   "x": 142,
+   "y": 486,
+   "photo": "lifestyle-0009"
+  },
+  {
+   "q": "hard-waste",
+   "t": "grid",
+   "label": "a perfect\ninstagram grid",
+   "x": 290,
+   "y": 512,
+   "photo": "faceless-selfies-0019"
+  },
+  {
+   "q": "hard-waste",
+   "t": "partner",
+   "label": "making partner\nby 29",
+   "x": 414,
+   "y": 462,
+   "photo": "corporate-tv-0003"
+  },
+  {
+   "q": "hard-worth",
+   "t": "race",
+   "label": "running one\nreal race",
+   "x": 682,
+   "y": 274,
+   "photo": "discipline-0031"
+  },
+  {
+   "q": "hard-worth",
+   "t": "hometown",
+   "label": "leaving your\nhometown",
+   "x": 850,
+   "y": 280,
+   "photo": "surrealist-0016"
+  },
+  {
+   "q": "hard-worth",
+   "t": "parents",
+   "label": "forgiving\nyourself",
+   "x": 576,
+   "y": 404,
+   "photo": "philosophy-0012"
+  },
+  {
+   "q": "hard-worth",
+   "t": "savings",
+   "label": "3 months\nof savings",
+   "x": 740,
+   "y": 410,
+   "photo": "iphone-desk-0010"
+  },
+  {
+   "q": "hard-worth",
+   "t": "stage",
+   "label": "talking to a\nfull room",
+   "x": 872,
+   "y": 414,
+   "photo": "work-career-0006"
+  },
+  {
+   "q": "hard-worth",
+   "t": "friendship",
+   "label": "ending a one\nsided friendship",
+   "x": 616,
+   "y": 538,
+   "photo": "work-career-0099"
+  },
+  {
+   "q": "hard-worth",
+   "t": "swim",
+   "label": "swim lessons",
+   "x": 784,
+   "y": 542,
+   "photo": "male-aesthetics-0010"
+  },
+  {
+   "q": "easy-waste",
+   "t": "list",
+   "label": "a 30 before\n30 list",
+   "x": 134,
+   "y": 752,
+   "photo": "journaling-0009"
+  },
+  {
+   "q": "easy-waste",
+   "t": "behind",
+   "label": "googling\n\"am i behind\"",
+   "x": 276,
+   "y": 768,
+   "photo": "entrepreneur-0013"
+  },
+  {
+   "q": "easy-waste",
+   "t": "bottle",
+   "label": "bottle service\nonce",
+   "x": 416,
+   "y": 750,
+   "photo": "lifestyle-0021"
+  },
+  {
+   "q": "easy-waste",
+   "t": "dump",
+   "label": "a \"last year of\nmy 20s\" post",
+   "x": 142,
+   "y": 900,
+   "photo": "fashion-0023"
+  },
+  {
+   "q": "easy-waste",
+   "t": "hair",
+   "label": "a panic\nbleach job",
+   "x": 288,
+   "y": 914,
+   "photo": "reading-0001"
+  },
+  {
+   "q": "easy-waste",
+   "t": "selfhelp",
+   "label": "one more\nself-help book",
+   "x": 424,
+   "y": 898,
+   "photo": "reading-0025"
+  },
+  {
+   "q": "easy-waste",
+   "t": "classmates",
+   "label": "stalking your\nold classmates",
+   "x": 206,
+   "y": 1052,
+   "photo": "entrepreneur-0011"
+  },
+  {
+   "q": "easy-waste",
+   "t": "candle",
+   "label": "a $40\ncandle",
+   "x": 366,
+   "y": 1052,
+   "photo": "study-0012"
+  },
+  {
+   "q": "easy-worth",
+   "t": "friend",
+   "label": "calling an\nold friend",
+   "x": 580,
+   "y": 752,
+   "photo": "corporate-tv-0052"
+  },
+  {
+   "q": "easy-worth",
+   "t": "sunrise",
+   "label": "watching one\nsunrise",
+   "x": 726,
+   "y": 766,
+   "photo": "discipline-0006"
+  },
+  {
+   "q": "easy-worth",
+   "t": "pillow",
+   "label": "buying a\nproper pillow",
+   "x": 872,
+   "y": 750,
+   "photo": "luxury-0024"
+  },
+  {
+   "q": "easy-worth",
+   "t": "lake",
+   "label": "jumping in\na cold lake",
+   "x": 588,
+   "y": 898,
+   "photo": "lifestyle-0001"
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "self improvement\n(apps like iro)",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "letter",
+   "label": "a letter to\nfuture you",
+   "x": 876,
+   "y": 898,
+   "photo": "journaling-0018"
+  },
+  {
+   "q": "easy-worth",
+   "t": "cook",
+   "label": "cooking for\nyour parents",
+   "x": 586,
+   "y": 1040,
+   "photo": "lifestyle-0023"
+  },
+  {
+   "q": "easy-worth",
+   "t": "bookstore",
+   "label": "an hour in\na bookstore",
+   "x": 728,
+   "y": 1056,
+   "photo": "reading-0021"
+  },
+  {
+   "q": "easy-worth",
+   "t": "beach",
+   "label": "a beach day,\nno phone",
+   "x": 864,
+   "y": 1048,
+   "photo": "lifestyle-0003"
+  }
+ ],
+ "cover_size": 124,
+ "title_size": 80,
+ "left_h": 250,
+ "right_h": 500
+}

@@ -1,0 +1,139 @@
+{
+ "cover": [
+  "places to",
+  "meet someone",
+  "in 2027",
+  "ranked honestly"
+ ],
+ "person_h": 620,
+ "person_top": 250,
+ "person_cx": 541,
+ "base": [
+  212,
+  990,
+  1110,
+  1210
+ ],
+ "sizes": [
+  140,
+  128,
+  110,
+  84
+ ],
+ "header": "prove me wrong",
+ "footer": "where did you meet yours?",
+ "subs": [
+  "go tonight",
+  "great odds",
+  "worth a try",
+  "takes luck",
+  "good luck",
+  "please don't"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "1f37d-fe0f",
+    "label": "a friend's\ndinner party"
+   },
+   {
+    "icon": "1faa9",
+    "label": "a weekly\ndance class"
+   },
+   {
+    "icon": "amphora",
+    "label": "a pottery\nclass"
+   },
+   {
+    "icon": "1f64c",
+    "label": "volunteering"
+   }
+  ],
+  [
+   {
+    "icon": "ring",
+    "label": "a friend's\nwedding"
+   },
+   {
+    "icon": "mountain",
+    "label": "a climbing\ngym"
+   },
+   {
+    "icon": "1f436",
+    "label": "the dog\npark"
+   },
+   {
+    "icon": "1f3be",
+    "label": "a tennis\nleague"
+   }
+  ],
+  [
+   {
+    "icon": "1f4da",
+    "label": "a bookstore"
+   },
+   {
+    "icon": "1f4a1",
+    "label": "trivia night"
+   },
+   {
+    "icon": "2615",
+    "label": "the same\ncoffee shop"
+   },
+   {
+    "icon": "1f3b8",
+    "label": "a small\nconcert"
+   }
+  ],
+  [
+   {
+    "icon": "1f4f1",
+    "label": "dating apps"
+   },
+   {
+    "icon": "party-popper",
+    "label": "a house\nparty"
+   },
+   {
+    "icon": "2708-fe0f",
+    "label": "an airport\nbar"
+   },
+   {
+    "icon": "1f9fa",
+    "label": "the farmers\nmarket"
+   }
+  ],
+  [
+   {
+    "icon": "1f378",
+    "label": "a nightclub"
+   },
+   {
+    "icon": "1f6d2",
+    "label": "the grocery\nstore"
+   },
+   {
+    "icon": "balance-scale",
+    "label": "jury duty"
+   },
+   {
+    "icon": "lotus",
+    "label": "a silent\nretreat"
+   }
+  ],
+  [
+   {
+    "icon": "person_lifting_weights",
+    "label": "the gym,\nmid-set"
+   },
+   {
+    "icon": "1f4bc",
+    "label": "linkedin"
+   },
+   {
+    "icon": "1f382",
+    "label": "your ex's\nbirthday"
+   }
+  ]
+ ]
+}
