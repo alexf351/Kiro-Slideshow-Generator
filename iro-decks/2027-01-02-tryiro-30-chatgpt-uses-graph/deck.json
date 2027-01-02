@@ -1,0 +1,226 @@
+{
+ "cover": [
+  "30 things people",
+  "use ChatGPT for,",
+  "ranked"
+ ],
+ "left": "wastes your time",
+ "right": "worth your time",
+ "title": "What people ask ChatGPT",
+ "subtitle": "30 uses ranked by effort and payoff",
+ "x_left": "Wastes your time",
+ "x_right": "Worth your time",
+ "cover_size": 112,
+ "items": [
+  {
+   "q": "hard-waste",
+   "t": "novel",
+   "label": "writing a\nwhole novel",
+   "x": 138,
+   "y": 296
+  },
+  {
+   "q": "hard-waste",
+   "t": "notion",
+   "label": "a 40 page\nlife plan",
+   "x": 286,
+   "y": 318
+  },
+  {
+   "q": "hard-waste",
+   "t": "stocks",
+   "label": "stock\npicks",
+   "x": 420,
+   "y": 290
+  },
+  {
+   "q": "hard-waste",
+   "t": "reddit",
+   "label": "winning a\nreddit fight",
+   "x": 142,
+   "y": 486
+  },
+  {
+   "q": "hard-waste",
+   "t": "argue",
+   "label": "arguing\nwith it",
+   "x": 290,
+   "y": 512
+  },
+  {
+   "q": "hard-waste",
+   "t": "chatgpt",
+   "label": "a custom gpt\nused once",
+   "x": 426,
+   "y": 462
+  },
+  {
+   "q": "hard-worth",
+   "t": "language",
+   "label": "learning a\nlanguage",
+   "x": 668,
+   "y": 266
+  },
+  {
+   "q": "hard-worth",
+   "t": "app",
+   "label": "building a\nsmall app",
+   "x": 850,
+   "y": 270
+  },
+  {
+   "q": "hard-worth",
+   "t": "exam",
+   "label": "quizzing you\nfor an exam",
+   "x": 582,
+   "y": 402
+  },
+  {
+   "q": "hard-worth",
+   "t": "budget",
+   "label": "a budget you\ncan stick to",
+   "x": 730,
+   "y": 406
+  },
+  {
+   "q": "hard-worth",
+   "t": "career",
+   "label": "planning a\njob change",
+   "x": 872,
+   "y": 408
+  },
+  {
+   "q": "hard-worth",
+   "t": "talk",
+   "label": "practicing a\nhard talk",
+   "x": 626,
+   "y": 540
+  },
+  {
+   "q": "hard-worth",
+   "t": "run",
+   "label": "your first 5k",
+   "x": 804,
+   "y": 544
+  },
+  {
+   "q": "easy-waste",
+   "t": "morning",
+   "label": "saying good\nmorning",
+   "x": 134,
+   "y": 752
+  },
+  {
+   "q": "easy-waste",
+   "t": "instagram",
+   "label": "instagram\ncaptions",
+   "x": 276,
+   "y": 768
+  },
+  {
+   "q": "easy-waste",
+   "t": "bill",
+   "label": "splitting\nthe bill",
+   "x": 416,
+   "y": 750
+  },
+  {
+   "q": "easy-waste",
+   "t": "painting",
+   "label": "you as an\noil painting",
+   "x": 142,
+   "y": 900
+  },
+  {
+   "q": "easy-waste",
+   "t": "linkedin",
+   "label": "linkedin\ncomments",
+   "x": 288,
+   "y": 914
+  },
+  {
+   "q": "easy-waste",
+   "t": "outfit",
+   "label": "picking an\noutfit",
+   "x": 424,
+   "y": 898
+  },
+  {
+   "q": "easy-waste",
+   "t": "spotify",
+   "label": "naming a\nplaylist",
+   "x": 206,
+   "y": 1052
+  },
+  {
+   "q": "easy-waste",
+   "t": "tiktok",
+   "label": "explaining\na tiktok",
+   "x": 366,
+   "y": 1052
+  },
+  {
+   "q": "easy-worth",
+   "t": "recipe",
+   "label": "recipe\nswaps",
+   "x": 580,
+   "y": 752
+  },
+  {
+   "q": "easy-worth",
+   "t": "gmail",
+   "label": "summing up a\nlong email",
+   "x": 726,
+   "y": 766
+  },
+  {
+   "q": "easy-worth",
+   "t": "menu",
+   "label": "translating\na menu",
+   "x": 872,
+   "y": 750
+  },
+  {
+   "q": "easy-worth",
+   "t": "excel",
+   "label": "fixing a\nformula",
+   "x": 588,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "notes",
+   "label": "cleaning up\nmessy notes",
+   "x": 732,
+   "y": 912
+  },
+  {
+   "q": "easy-worth",
+   "t": "goodreads",
+   "label": "your next\nbook",
+   "x": 876,
+   "y": 898
+  },
+  {
+   "q": "easy-worth",
+   "t": "packing",
+   "label": "a packing\nlist",
+   "x": 608,
+   "y": 1040
+  },
+  {
+   "q": "easy-worth",
+   "t": "grocery",
+   "label": "a grocery\nlist",
+   "x": 742,
+   "y": 1056
+  },
+  {
+   "q": "easy-worth",
+   "t": "iro",
+   "label": "learning AI\n(apps like iro)",
+   "x": 866,
+   "y": 1048
+  }
+ ]
+}

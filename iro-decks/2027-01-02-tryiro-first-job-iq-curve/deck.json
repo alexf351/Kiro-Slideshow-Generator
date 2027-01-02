@@ -1,0 +1,186 @@
+{
+ "cover": [
+  "what your",
+  "first job says",
+  "about your IQ"
+ ],
+ "left": "IQ 70",
+ "right": "IQ 160",
+ "header": "prove me wrong",
+ "bands": [
+  [
+   77.5,
+   "ceo in\ntheir bio"
+  ],
+  [
+   100,
+   "still says\n\"my bad\""
+  ],
+  [
+   122.5,
+   "never\nlate"
+  ],
+  [
+   148,
+   "scared of nobody"
+  ]
+ ],
+ "items": [
+  {
+   "icon": "dad",
+   "label": "dad's\ncompany",
+   "x": 112,
+   "y": 776
+  },
+  {
+   "icon": "box",
+   "label": "dropshipping",
+   "x": 136,
+   "y": 640
+  },
+  {
+   "icon": "shirt",
+   "label": "ceo of a\nclothing brand",
+   "x": 190,
+   "y": 494
+  },
+  {
+   "icon": "game",
+   "label": "full time\ngamer",
+   "x": 186,
+   "y": 340
+  },
+  {
+   "icon": "shoe",
+   "label": "reselling\nsneakers",
+   "x": 170,
+   "y": 976
+  },
+  {
+   "icon": "book",
+   "label": "bookstore",
+   "x": 318,
+   "y": 322
+  },
+  {
+   "icon": "mall",
+   "label": "the mall",
+   "x": 446,
+   "y": 330
+  },
+  {
+   "icon": "golf",
+   "label": "golf caddy",
+   "x": 374,
+   "y": 506
+  },
+  {
+   "icon": "bowl",
+   "label": "bowling\nalley",
+   "x": 318,
+   "y": 622
+  },
+  {
+   "icon": "guard",
+   "label": "lifeguard",
+   "x": 440,
+   "y": 622
+  },
+  {
+   "icon": "camp",
+   "label": "camp\ncounselor",
+   "x": 312,
+   "y": 756
+  },
+  {
+   "icon": "ice",
+   "label": "ice cream\nshop",
+   "x": 440,
+   "y": 756
+  },
+  {
+   "icon": "dog",
+   "label": "dog walker",
+   "x": 312,
+   "y": 902
+  },
+  {
+   "icon": "wash",
+   "label": "car wash",
+   "x": 440,
+   "y": 902
+  },
+  {
+   "icon": "coffee",
+   "label": "barista",
+   "x": 566,
+   "y": 416
+  },
+  {
+   "icon": "tutor",
+   "label": "tutoring",
+   "x": 588,
+   "y": 548
+  },
+  {
+   "icon": "pizza",
+   "label": "pizza delivery",
+   "x": 632,
+   "y": 680
+  },
+  {
+   "icon": "lawn",
+   "label": "mowing\nlawns",
+   "x": 654,
+   "y": 820
+  },
+  {
+   "icon": "paper",
+   "label": "paper\nroute",
+   "x": 566,
+   "y": 976
+  },
+  {
+   "icon": "cart",
+   "label": "grocery\nstore",
+   "x": 762,
+   "y": 536
+  },
+  {
+   "icon": "baby",
+   "label": "babysitting\n3 kids",
+   "x": 876,
+   "y": 656
+  },
+  {
+   "icon": "tag",
+   "label": "retail on\nblack friday",
+   "x": 760,
+   "y": 682
+  },
+  {
+   "icon": "dish",
+   "label": "dishwasher",
+   "x": 768,
+   "y": 830
+  },
+  {
+   "icon": "phone",
+   "label": "call center",
+   "x": 884,
+   "y": 800
+  },
+  {
+   "icon": "fries",
+   "label": "fast food\ndrive thru",
+   "x": 760,
+   "y": 968
+  },
+  {
+   "icon": "film",
+   "label": "movie\ntheater",
+   "x": 886,
+   "y": 940
+  }
+ ]
+}

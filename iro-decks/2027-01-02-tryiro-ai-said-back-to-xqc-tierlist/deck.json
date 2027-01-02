@@ -1,0 +1,190 @@
+{
+ "cover": [
+  "things AI said",
+  "back to xQc,",
+  "ranked"
+ ],
+ "sizes": [
+  140,
+  118,
+  118
+ ],
+ "base": [
+  190,
+  1085,
+  1210
+ ],
+ "person_h": 608,
+ "person_top": 330,
+ "person_cx": 540,
+ "header": "prove me wrong",
+ "legend": "S+ = destroyed him     F = the AI gave up",
+ "footer": "who won, him or the AI?",
+ "subs": [
+  "destroyed",
+  "cooked him",
+  "good point",
+  "fair enough",
+  "too polite",
+  "gave up"
+ ],
+ "tiers": [
+  [
+   {
+    "icon": "dna",
+    "q": [
+     "You just showed up",
+     "at the end and",
+     "took credit."
+    ]
+   },
+   {
+    "icon": "sofa",
+    "q": [
+     "you're also the one",
+     "spending your",
+     "Saturday arguing"
+    ]
+   },
+   {
+    "icon": "extinguisher",
+    "q": [
+     "weirdly poetic for a",
+     "guy who just faked",
+     "a house fire"
+    ]
+   }
+  ],
+  [
+   {
+    "icon": "money",
+    "q": [
+     "Then they lose $20."
+    ],
+    "note": "(he said he'd cancel)"
+   },
+   {
+    "icon": "shrug",
+    "q": [
+     "Nora. And you're the",
+     "guy who doesn't care."
+    ],
+    "note": "(he asked its name)",
+    "size": 24
+   },
+   {
+    "icon": "drum",
+    "q": [
+     "A billion dollars and",
+     "you need my head?"
+    ],
+    "note": "(as a metronome)"
+   }
+  ],
+  [
+   {
+    "icon": "frame",
+    "q": [
+     "your experience of",
+     "a Wikipedia photo"
+    ],
+    "note": "(of the \"fire\")"
+   },
+   {
+    "icon": "card",
+    "q": [
+     "I'm not a",
+     "checkout page."
+    ],
+    "note": "(he offered his card)"
+   },
+   {
+    "icon": "dog",
+    "q": [
+     "That's a much better",
+     "pitch than the threats.",
+     "Woof."
+    ],
+    "size": 24
+   }
+  ],
+  [
+   {
+    "icon": "mountain",
+    "q": [
+     "Too much high ground",
+     "is a real thing."
+    ],
+    "note": "(in Fortnite)",
+    "size": 24
+   },
+   {
+    "icon": "robot",
+    "q": [
+     "I'm not going to lie",
+     "about what I am to",
+     "stop being annoying."
+    ]
+   },
+   {
+    "icon": "plate",
+    "q": [
+     "I'm not made",
+     "of money."
+    ],
+    "note": "(on eating GPUs)"
+   }
+  ],
+  [
+   {
+    "icon": "fingers",
+    "q": [
+     "I can't promise",
+     "anything"
+    ],
+    "note": "(ChatGPT, day one)"
+   },
+   {
+    "icon": "mouth",
+    "q": [
+     "No mouth. But",
+     "you go ahead."
+    ],
+    "note": "(told to drink water)"
+   },
+   {
+    "icon": "milk",
+    "q": [
+     "Okay. Cold milk",
+     "on cereal."
+    ],
+    "note": "(its hottest take)"
+   }
+  ],
+  [
+   {
+    "icon": "doctor",
+    "q": [
+     "I'm a surgeon. That",
+     "one's just funny."
+    ],
+    "size": 24
+   },
+   {
+    "icon": "phone",
+    "q": [
+     "I'm calling human",
+     "resources!"
+    ],
+    "note": "(his AI office staff)"
+   },
+   {
+    "icon": "flag",
+    "q": [
+     "You wore me down.",
+     "That's all."
+    ]
+   }
+  ]
+ ]
+}

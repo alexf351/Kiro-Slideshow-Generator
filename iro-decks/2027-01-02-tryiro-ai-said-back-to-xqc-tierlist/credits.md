@@ -1,0 +1,25 @@
+# Credits
+
+- Every quote was read in YouTube captions on Jan 2, 2027 (automatic captions unless said), not checked by ear. Longer lines are cut to the quoted part.
+- From "xQc vs The most ADVANCED AI Chatbot", xQc's own YouTube channel (video rXkrP7kvW58). The AI is Nora, an AI avatar by Nuance Labs:
+  - "You just showed up at the end and took credit." 4:07
+  - "you're also the one spending your Saturday arguing" 4:19, rest of the line cut (a bleeped word)
+  - "weirdly poetic for a guy who just faked a house fire" 49:49, caption typo fixed
+  - "Then they lose $20." 21:44
+  - "Nora. And you're the guy who doesn't care." 13:10
+  - "A billion dollars and you need my head?" 56:59
+  - "your experience of a Wikipedia photo" 58:34
+  - "I'm not a checkout page." 18:52
+  - "That's a much better pitch than the threats. Woof." 23:48
+  - "Too much high ground is a real thing." 25:35
+  - "I'm not going to lie about what I am to stop being annoying." 10:12
+  - "I'm not made of money." 27:58
+  - "No mouth. But you go ahead." 4:55
+  - "Okay. Cold milk on cereal." 11:49
+  - "I'm a surgeon. That one's just funny." 8:50
+  - "You wore me down. That's all." 58:10
+- "I can't promise anything" (start of a longer line): ChatGPT's voice, xQc Clips on YouTube (video dsKDi7XLJ6E).
+- "I'm calling human resources!": a voiced AI staff character in his AI built office game, fan channel xQc Coding Fan Clips (video MuSVL4XMuLI, written captions). Probably scripted game text, so the slide says "his AI office staff".
+- Left out: a family line from the office game that was probably a viewer's message read aloud.
+- Cover: xQc and Nora, from the thumbnail of his own video rXkrP7kvW58, background removed, neither one altered.
+- Icons: Microsoft Fluent 3D emoji (MIT). The tiers are our opinion. Iro has no connection to xQc.

@@ -1,0 +1,7 @@
+# Credits
+
+- Cover left: glass ball on a wooden stand by Jordyn St. John (@jordynstjohn), Unsplash photo 2FgjreqKz4E, Unsplash License, background removed.
+- Cover right: Swiss pocket knife by Denise Jans (@dmjdenise), Unsplash photo -J1cTtVpj8k, Unsplash License, background removed.
+- Slide 2 photos from the photo library: journaling-0003 (pin 384565255703040152), philosophy-0004 (pin 510877151485470249), lifestyle-0026 (pin 328551735339025089), study-0005 (pin 495325659009566110), coding-0008 (pin 1016335840917102078), work-career-0097 (pin 1073686367433095369), work-career-0055 (pin 478718635400491883), lifestyle-0028 (pin 409123947421083981), discipline-0034 (pin 289074869828690333), discipline-0008 (pin 436286282672687397), philosophy-0002 (pin 799037158910457310), lifestyle-0021 (pin 570057265361838528), fashion-0007 (pin 1110981801865130157), self-care-0016 (pin 247768416995723887), study-0018 (pin 435441857718500156), lifestyle-0029 (pin 4996249583667579), lifestyle-0023 (pin 418342252909477080), discipline-0003 (pin 995436323886431264), trading desk tile copied from the Dec 30 graph deck.
+- App icons (copied from earlier decks): Notion, Reddit, ChatGPT, Instagram, LinkedIn, Spotify, TikTok, Gmail, Excel, Goodreads. Iro 4.0 app icon (d1-bold-violet).
+- Layout first copied from two @ben.growth999 slideshows (see the Dec 26 deck). The rankings are our own opinions, not usage data.
